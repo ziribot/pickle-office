@@ -1,0 +1,51 @@
+# 🏢 피히클 비서실
+
+지희 님의 하루를 대신 챙기는 개인 비서실 대시보드입니다.
+매일 아침 7시 루틴(브리핑 · 뉴스 · 비즈니스 영어 · 명언)과 8시 모닝콜, 평일 영어 전화 회화,
+주간·월간 리포트가 한 화면에 모여 있습니다.
+
+> 공개 페이지입니다. 전화번호·이메일·주소 같은 개인정보와 이력서·지원 관련 내용은 담지 않았습니다.
+
+## 구성
+
+| 파일 | 역할 |
+| --- | --- |
+| `index.html` | 대시보드 본체 (단일 페이지, 외부 프레임워크 없음) |
+| `data.json` | 화면에 뿌려지는 데이터 (루틴·영어 진도·케어 항목) |
+| `assets/room.png` | 아이소메트릭 비서실 일러스트 원본 |
+| `assets/room.webp` · `assets/room.jpg` | 웹용 경량 이미지 (페이지가 실제로 불러오는 파일) |
+| `tools/build.py` | `data.json` → `index.html` 주입 스크립트 |
+
+## 매일 갱신하는 법
+
+`data.json`만 고치고 스크립트를 돌리면 페이지 전체(날짜, Day 진도, 카드 내용)가 함께 바뀝니다.
+
+```bash
+# 1) data.json 수정 (updated, english.day, routines, care ...)
+# 2) index.html에 반영
+python3 tools/build.py
+
+# 3) 반영 확인
+python3 tools/build.py --check   # → in sync
+```
+
+주로 손대는 값:
+
+- `updated` — 마지막 업데이트 날짜 (`YYYY-MM-DD`)
+- `english.day` — 완료한 Day 수 (1~30). 진행 바와 30칸 눈금이 자동으로 따라갑니다.
+- `english.next` — 다음 회차 제목·설명
+- `routines[]` — 루틴 카드 (시간·이모지·설명·태그·`cat`: `morning` / `call` / `periodic`)
+
+## 로컬에서 보기
+
+```bash
+cd pickle-office
+python3 -m http.server 8000
+# 브라우저에서 http://localhost:8000
+```
+
+`index.html`을 파일로 바로 열어도 동작합니다(데이터가 페이지 안에 함께 들어 있습니다).
+
+## 배포
+
+GitHub Pages — `main` 브랜치 루트를 그대로 서빙합니다. 빌드 단계 없음.
