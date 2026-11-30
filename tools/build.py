@@ -21,15 +21,18 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 HTML = ROOT / "index.html"
 DATA = ROOT / "data.json"
+ARTICLES = ROOT / "articles.json"   # 본문 원문(공부자료 4편 + 데일리/월간 브리핑) — 선택
 PATTERN = re.compile(
     r'(<script type="application/json" id="pickle-data">)(.*?)(</script>)', re.S
 )
 
 # 공개 페이지에 남으면 안 되는 말들 (개인정보 · 이력/지원 관련)
 FORBIDDEN = [
-    r"\bBD\b", r"연구기획", r"포트폴리오", r"이직", r"자소서", r"이력서", r"경력",
-    r"면접", r"채용", r"입사", r"지원서", r"지원팀", r"허지희",
-    r"010[-.\s]?\d{3,4}[-.\s]?\d{4}", r"4460[-.\s]?9235",
+    r"\bBD\b", r"연구기획", r"포트폴리오", r"이직", r"자소서", r"자기소개서", r"이력서",
+    r"경력", r"경력기술서", r"면접", r"채용", r"입사", r"지원서", r"지원팀", r"지원",
+    r"차바이오텍", r"경보제약", r"알지노믹스", r"한화제약", r"제이시스메디칼",
+    r"녹십자웰빙", r"트라이얼인포매틱스", r"허지희",
+    r"(?<!\d)010[-.\s]?\d{3,4}[-.\s]?\d{4}(?!\d)", r"(?<!\d)4460[-.\s]?9235(?!\d)",
     r"[\w.+-]+@[\w-]+\.[A-Za-z]{2,}",
 ]
 FORBIDDEN_RE = [(p, re.compile(p)) for p in FORBIDDEN]
@@ -90,8 +93,42 @@ def check_forbidden(text: str, where: str) -> list:
     return hits
 
 
-def main() -> int:
+def check_articles(data: dict) -> list:
+    """articles.json 이 있으면 본문 수록 상태까지 점검한다."""
+    problems = []
+    art = data.get("articles")
+    if not art:
+        return problems
+    study_art = art.get("study") or {}
+    for d in (data.get("study") or {}).get("domains") or []:
+        a = study_art.get(d.get("id"))
+        if not a or not a.get("html"):
+            problems.append("%s: 본문(article) HTML 이 없습니다." % d.get("id"))
+            continue
+        if a.get("figures", 0) < 1:
+            problems.append("%s: 본문에 그림이 하나도 없습니다." % d.get("id"))
+        for f in d.get("figures") or []:
+            full = str(f.get("full", "")).lstrip("./")
+            if full and full not in a["html"]:
+                problems.append("%s: 본문에 %s 그림이 빠졌습니다." % (d.get("id"), full))
+    readers = art.get("readers") or {}
+    for key in ("daily-2026-12-01", "monthly-2026-11", "news-2026-12-01",
+                "english-2026-12-01", "quote-2026-12-01"):
+        r = readers.get(key)
+        if not r or not r.get("html"):
+            problems.append("브리핑 전문 누락: %s" % key)
+    return problems
+
+
+def load_payload() -> dict:
     data = json.loads(DATA.read_text(encoding="utf-8"))
+    if ARTICLES.exists():
+        data["articles"] = json.loads(ARTICLES.read_text(encoding="utf-8"))
+    return data
+
+
+def main() -> int:
+    data = load_payload()
     html = HTML.read_text(encoding="utf-8")
     m = PATTERN.search(html)
     if not m:
@@ -103,7 +140,7 @@ def main() -> int:
         print("in sync" if same else "out of sync")
         return 0 if same else 2
 
-    problems = check_study(data)
+    problems = check_study(data) + check_articles(data)
     if problems:
         print("data.json 점검 실패:", file=sys.stderr)
         for p in problems:
@@ -117,6 +154,8 @@ def main() -> int:
         hits = check_forbidden(new_html, "index.html") + check_forbidden(
             DATA.read_text(encoding="utf-8"), "data.json"
         )
+        if ARTICLES.exists():
+            hits += check_forbidden(ARTICLES.read_text(encoding="utf-8"), "articles.json")
         if hits:
             print("공개 금지어가 발견되어 반영하지 않았습니다:", file=sys.stderr)
             for h in hits:

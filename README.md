@@ -12,11 +12,12 @@
 | --- | --- |
 | `index.html` | 대시보드 본체 (단일 페이지, 외부 프레임워크 없음) |
 | `data.json` | 화면에 뿌려지는 데이터 (루틴·영어 진도·케어 항목·공부자료·데일리 피드) |
+| `articles.json` | **본문 전문** — 공부자료 4편(그림 위치 포함) + 데일리/월간 브리핑·뉴스·영어·명언 원문을 웹용 HTML로 담은 파일 |
 | `assets/room.png` | 아이소메트릭 비서실 일러스트 원본 |
 | `assets/room.webp` · `assets/room.jpg` | 웹용 경량 이미지 (페이지가 실제로 불러오는 파일) |
 | `assets/study/*.png` | 개념도 원본 8장 |
 | `assets/study/*.webp` · `*.thumb.webp` | 개념도 웹용(라이트박스용 / 카드 썸네일용) |
-| `tools/build.py` | `data.json` → `index.html` 주입 + 공개 점검 스크립트 |
+| `tools/build.py` | `data.json` + `articles.json` → `index.html` 주입 + 공개 점검 스크립트 |
 
 ## 매일 갱신하는 법
 
@@ -39,11 +40,13 @@ python3 tools/build.py --check   # → in sync
 - `routines[]` — 루틴 카드 (시간·이모지·설명·태그·`cat`: `morning` / `call` / `periodic`)
 - `study.daily` — 오늘의 데일리 업데이트 피드 (라벨·한 줄 요약·원문 링크)
 - `study.domains[].platforms` / `.facts` — 4개 주제의 세부 플랫폼·한 줄 체크
+- `articles.json` — `study.<id>.html`(공부자료 본문) 과 `readers.<key>.html`(브리핑 전문). 브리핑을 갱신할 때는 해당 `readers` 항목의 `html`·`summary`·`label`만 바꾸면 사이트의 브리핑 아카이브 카드와 리더 모달에 그대로 반영됩니다.
 
-`tools/build.py`는 반영 전에 두 가지를 점검합니다.
+`tools/build.py`는 반영 전에 세 가지를 점검합니다.
 
 1. **study 구조** — 주제 4개, 개념도 8장, 이미지 파일 존재, 노션 링크 `https`
-2. **공개 금지어** — 전화·메일 같은 개인정보와 이력/지원 관련 단어가 있으면 반영하지 않고 멈춥니다. (`--no-guard` 로 생략)
+2. **본문 수록** — 4개 주제 본문과 그림·브리핑 전문이 `articles.json`에 들어 있는지
+3. **공개 금지어** — 전화·메일 같은 개인정보와 이력/지원 관련 단어가 있으면 반영하지 않고 멈춥니다. (`--no-guard` 로 생략)
 
 ## 로컬에서 보기
 
