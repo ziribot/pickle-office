@@ -426,7 +426,8 @@
   .fact{display:flex; gap:9px; align-items:flex-start; font-size:12.6px; color:var(--ink-2); line-height:1.55}
   .fact::before{content:"✓"; flex:none; width:16px;height:16px;border-radius:50%; background:var(--green-soft); color:var(--green-deep); font-size:9px; display:grid;place-items:center; margin-top:3px; font-weight:800}
 
-  .fig-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:12px; margin-top:22px}
+  .fig-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:12px; margin-top:22px; align-items:start}
+  .fig-grid.one{grid-template-columns:minmax(0,760px)}
   @media (max-width:700px){ .fig-grid{grid-template-columns:1fr} }
   .fig{
     display:block; width:100%; padding:0; margin:0; cursor:zoom-in; text-align:left; font:inherit;
@@ -475,7 +476,7 @@
   .daily-foot a{color:var(--green-deep); font-weight:750; text-decoration:none; border-bottom:1px solid var(--green-line)}
 
   /* lightbox */
-  .lightbox{position:fixed; inset:0; z-index:120; display:none; align-items:center; justify-content:center; padding:60px 24px; background:rgba(24,27,22,.9)}
+  .lightbox{position:fixed; inset:0; z-index:120; display:none; align-items:center; justify-content:center; padding:60px 24px; background:rgba(20,22,18,.96)}
   .lightbox[data-open="true"]{display:flex}
   body.lb-open .topbar{opacity:0; pointer-events:none; transition:opacity .2s ease}
   .lb-inner{max-width:min(1120px,100%); max-height:100%; display:flex; flex-direction:column; gap:12px; align-items:center}
@@ -1656,7 +1657,7 @@
         "<p class='sp-lede'>" + esc(d.lede) + "</p>" +
         "<div class='plat-grid'>" + plats + "</div>" +
         (facts ? "<div class='facts'><div class='facts-lbl'>한 줄 체크</div>" + facts + "</div>" : "") +
-        "<div class='fig-grid'>" + figs + "</div>" +
+        "<div class='fig-grid" + ((d.figures || []).length === 1 ? " one" : "") + "'>" + figs + "</div>" +
         "<div class='fig-note'>그림을 누르면 크게 볼 수 있어요 · 원본 PNG는 <code>assets/study/</code>에 함께 있습니다.</div>";
       studyPanel.setAttribute("aria-labelledby", "stab-" + d.id);
     }
