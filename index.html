@@ -354,6 +354,141 @@
   .care li::before{content:""; flex:none; width:5px;height:5px;border-radius:50%;background:var(--green-line); margin-top:8px}
   .care .foot{margin-top:auto; padding-top:10px; border-top:1px dashed var(--line-soft); font-size:11.8px; color:var(--ink-3); font-weight:650}
 
+  /* ---------- study ---------- */
+  .study-links{display:flex; flex-wrap:wrap; gap:10px; margin-top:24px}
+  .study-link{
+    display:inline-flex; align-items:center; gap:11px; text-decoration:none; background:#fff;
+    border:1px solid var(--line); border-radius:14px; padding:10px 15px; box-shadow:var(--shadow-sm);
+    transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease; min-width:0;
+  }
+  .study-link:hover{transform:translateY(-2px); box-shadow:var(--shadow-md); border-color:var(--green-line)}
+  .study-link .ic{width:30px;height:30px;flex:none;border-radius:9px;display:grid;place-items:center;font-size:15px;background:var(--green-soft);border:1px solid var(--green-line)}
+  .study-link .tx{display:flex; flex-direction:column; line-height:1.35; min-width:0}
+  .study-link .tx b{font-size:13px; font-weight:800; letter-spacing:-.02em}
+  .study-link .tx span{font-size:11.3px; color:var(--ink-3)}
+  .study-link .ext{font-size:11px; font-weight:750; color:var(--green-deep); opacity:.75; white-space:nowrap}
+  @media (max-width:560px){ .study-link .ext{display:none} }
+
+  .study-tabs{display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-top:14px}
+  @media (max-width:900px){ .study-tabs{grid-template-columns:repeat(2,1fr)} }
+  .stab{
+    text-align:left; background:#fff; border:1px solid var(--line); border-radius:18px; padding:15px 16px;
+    cursor:pointer; display:flex; flex-direction:column; gap:5px; min-height:118px; box-shadow:var(--shadow-sm);
+    transition:transform .2s cubic-bezier(.2,.7,.2,1), box-shadow .2s ease, border-color .2s ease, background .2s ease;
+  }
+  .stab:hover{transform:translateY(-2px); box-shadow:var(--shadow-md); border-color:var(--green-line)}
+  .stab .e{font-size:22px; line-height:1.2}
+  .stab .t{font-size:14.5px; font-weight:800; letter-spacing:-.03em}
+  .stab .s{font-size:11.3px; color:var(--ink-3); line-height:1.45}
+  .stab .n{
+    margin-top:auto; align-self:flex-start; font-size:10.8px; font-weight:800; letter-spacing:.01em;
+    color:var(--ink-3); background:var(--line-soft); border-radius:6px; padding:2px 7px;
+  }
+  .stab[aria-selected="true"]{
+    border-color:var(--green); background:linear-gradient(170deg,#F4FBEE,#FFFDF7);
+    box-shadow:0 0 0 2px rgba(88,165,52,.16), var(--shadow-md);
+  }
+  .stab[aria-selected="true"] .n{background:var(--green); color:#fff}
+  .stab[aria-selected="true"] .s{color:var(--green-deep); opacity:.85}
+
+  .study-panel{
+    margin-top:16px; background:var(--paper); border:1px solid var(--line); border-radius:var(--radius-xl);
+    padding:26px; box-shadow:var(--shadow-sm);
+  }
+  @media (max-width:640px){ .study-panel{padding:20px} }
+  .sp-head{display:flex; align-items:center; gap:13px; flex-wrap:wrap}
+  .sp-emoji{width:46px;height:46px;flex:none;border-radius:14px;display:grid;place-items:center;font-size:22px;background:var(--green-soft);border:1px solid var(--green-line)}
+  .sp-tt{min-width:0}
+  .sp-tt h3{font-size:19px}
+  .sp-sub{font-size:12.3px; color:var(--ink-3); margin-top:3px}
+  .sp-notion{
+    margin-left:auto; text-decoration:none; font-size:12.3px; font-weight:800; color:#fff; background:var(--green);
+    border-radius:11px; padding:9px 14px; white-space:nowrap; box-shadow:0 10px 18px -12px rgba(88,165,52,.95);
+    transition:transform .18s ease, box-shadow .18s ease;
+  }
+  .sp-notion:hover{transform:translateY(-1px); box-shadow:0 14px 22px -12px rgba(88,165,52,1)}
+  @media (max-width:560px){ .sp-notion{margin-left:0; width:100%; text-align:center} }
+  .sp-lede{margin-top:15px; font-size:13.6px; color:var(--ink-2); line-height:1.65; max-width:62em}
+
+  .plat-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:8px; margin-top:18px}
+  @media (max-width:800px){ .plat-grid{grid-template-columns:1fr} }
+  .plat{display:flex; gap:10px; align-items:flex-start; background:#FBFAF4; border:1px solid var(--line-soft); border-radius:12px; padding:10px 13px}
+  @media (max-width:520px){ .plat{flex-direction:column; gap:6px} }
+  .plat .k{
+    flex:none; font-size:11.5px; font-weight:800; color:var(--green-deep); background:var(--green-soft);
+    border:1px solid var(--green-line); border-radius:7px; padding:3px 8px; white-space:nowrap; margin-top:1px;
+  }
+  .plat .v{font-size:12.3px; color:var(--ink-2); line-height:1.55}
+
+  .facts{margin-top:16px; display:flex; flex-direction:column; gap:7px}
+  .facts-lbl{font-size:10.8px; font-weight:800; letter-spacing:.1em; text-transform:uppercase; color:var(--green-deep); opacity:.75}
+  .fact{display:flex; gap:9px; align-items:flex-start; font-size:12.6px; color:var(--ink-2); line-height:1.55}
+  .fact::before{content:"✓"; flex:none; width:16px;height:16px;border-radius:50%; background:var(--green-soft); color:var(--green-deep); font-size:9px; display:grid;place-items:center; margin-top:3px; font-weight:800}
+
+  .fig-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:12px; margin-top:22px}
+  @media (max-width:700px){ .fig-grid{grid-template-columns:1fr} }
+  .fig{
+    display:block; width:100%; padding:0; margin:0; cursor:zoom-in; text-align:left; font:inherit;
+    background:#fff; border:1px solid var(--line); border-radius:14px; overflow:hidden; position:relative;
+    transition:transform .2s cubic-bezier(.2,.7,.2,1), box-shadow .2s ease, border-color .2s ease;
+  }
+  .fig:hover{transform:translateY(-2px); box-shadow:var(--shadow-md); border-color:var(--green-line)}
+  .fig img{width:100%; height:auto; display:block; object-fit:cover; background:#F6F1E6}
+  .fig .zoom{
+    position:absolute; top:10px; right:10px; width:28px; height:28px; border-radius:50%;
+    display:grid; place-items:center; font-size:12px; color:var(--ink-2);
+    background:rgba(255,253,247,.94); border:1px solid rgba(255,255,255,.8); box-shadow:var(--shadow-sm);
+    opacity:0; transition:opacity .2s ease;
+  }
+  .fig:hover .zoom, .fig:focus-visible .zoom{opacity:1}
+  .fig .cap{display:block; padding:10px 12px; font-size:11.6px; color:var(--ink-3); line-height:1.5; border-top:1px solid var(--line-soft); background:var(--cream-2)}
+  .fig-note{margin-top:12px; font-size:11.3px; color:var(--ink-3)}
+  .fig-note code{background:var(--line-soft); border-radius:5px; padding:1px 5px; font-size:10.8px}
+
+  /* daily feed */
+  .daily{
+    margin-top:18px; background:linear-gradient(180deg,#FFFDF7,#FBFAF4); border:1px solid var(--line);
+    border-radius:var(--radius-xl); padding:22px 24px; box-shadow:var(--shadow-sm);
+  }
+  @media (max-width:640px){ .daily{padding:18px} }
+  .daily-head{display:flex; align-items:flex-start; justify-content:space-between; gap:12px; flex-wrap:wrap}
+  .daily-head h3{font-size:16px}
+  .daily-note{font-size:11.8px; color:var(--ink-3); margin-top:4px; line-height:1.5}
+  .daily-head .date{
+    flex:none; font-size:11.8px; font-weight:800; color:var(--green-deep); background:var(--green-soft);
+    border:1px solid var(--green-line); border-radius:999px; padding:4px 11px; font-variant-numeric:tabular-nums;
+  }
+  .daily-list{list-style:none; margin:14px 0 0; padding:0}
+  .daily-list li{display:flex; flex-wrap:wrap; gap:8px; align-items:baseline; padding:9px 0; border-bottom:1px dashed var(--line-soft); font-size:12.7px; line-height:1.55}
+  .daily-list li:last-child{border-bottom:none; padding-bottom:0}
+  .kind{flex:none; font-size:10.4px; font-weight:800; border-radius:6px; padding:2px 7px; white-space:nowrap}
+  .kind.paper{background:var(--sky-soft); color:#35669B}
+  .kind.reg{background:var(--rose-soft); color:#A4513F}
+  .kind.clin{background:var(--amber-soft); color:#8A5C10}
+  .kind.deal{background:var(--green-soft); color:var(--green-deep)}
+  .kind.mkt{background:var(--line-soft); color:var(--ink-2)}
+  .dtag{flex:none; font-size:10.4px; font-weight:750; color:var(--ink-3); background:#fff; border:1px solid var(--line); border-radius:6px; padding:2px 7px; white-space:nowrap}
+  .daily-list a{color:var(--ink-2); text-decoration:none; border-bottom:1px solid var(--line); flex:1 1 18em}
+  .daily-list a:hover{color:var(--green-deep); border-color:var(--green-line)}
+  .daily-foot{margin-top:14px; padding-top:12px; border-top:1px dashed var(--line-soft); font-size:11.8px}
+  .daily-foot a{color:var(--green-deep); font-weight:750; text-decoration:none; border-bottom:1px solid var(--green-line)}
+
+  /* lightbox */
+  .lightbox{position:fixed; inset:0; z-index:120; display:none; align-items:center; justify-content:center; padding:60px 24px; background:rgba(24,27,22,.9)}
+  .lightbox[data-open="true"]{display:flex}
+  .lb-inner{max-width:min(1120px,100%); max-height:100%; display:flex; flex-direction:column; gap:12px; align-items:center}
+  .lb-img{max-width:100%; max-height:calc(100vh - 160px); width:auto; height:auto; border-radius:14px; background:#fff; box-shadow:var(--shadow-lg); display:block}
+  .lb-cap{color:#E9ECE4; font-size:12.6px; text-align:center; line-height:1.55}
+  .lb-btn{
+    position:fixed; border:none; cursor:pointer; display:grid; place-items:center; color:var(--ink);
+    background:rgba(255,255,255,.92); width:42px; height:42px; border-radius:50%; font-size:17px;
+    box-shadow:0 6px 18px rgba(0,0,0,.3); transition:background .18s ease, transform .18s ease;
+  }
+  .lb-btn:hover{background:#fff; transform:scale(1.06)}
+  .lb-close{top:16px; right:16px; font-size:15px}
+  .lb-prev{left:14px; top:50%; margin-top:-21px}
+  .lb-next{right:14px; top:50%; margin-top:-21px}
+
   /* ---------- footer ---------- */
   footer{margin-top:72px; padding:34px 0 46px; border-top:1px solid var(--line)}
   .foot-grid{display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; align-items:flex-start}
@@ -379,6 +514,7 @@
     <nav class="nav" aria-label="섹션 이동">
       <a href="#routines">루틴 보드</a>
       <a href="#english">영어 트래커</a>
+      <a href="#study">공부자료</a>
       <a href="#care">워크스페이스</a>
     </nav>
     <span class="top-date"><span class="dot"></span><span id="topDate">2026-12-01</span></span>
@@ -522,6 +658,25 @@
     </div>
   </section>
 
+  <!-- STUDY -->
+  <section id="study">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <div class="eyebrow">Study Archive</div>
+          <h2>📚 모달리티·AI 공부자료</h2>
+          <p id="studyLede">유전자치료제 · 항체치료제 · 의료기기·에스테틱 · 의약품 AI — 4개 축을 개념도 8장과 함께 정리한 스터디 아카이브예요.</p>
+        </div>
+        <span class="sec-note" id="studyNote">4개 주제 · 개념도 8장</span>
+      </div>
+
+      <div class="study-links" id="studyLinks"></div>
+      <div class="study-tabs" role="tablist" aria-label="공부자료 주제" id="studyTabs"></div>
+      <div class="study-panel" id="studyPanel" role="tabpanel"></div>
+      <div class="daily" id="dailyCard"></div>
+    </div>
+  </section>
+
   <!-- CARE -->
   <section id="care">
     <div class="wrap">
@@ -538,13 +693,24 @@
   </section>
 </main>
 
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="개념도 크게 보기" data-open="false">
+  <div class="lb-inner">
+    <img class="lb-img" id="lbImg" src="" alt="" width="1254" height="1254" />
+    <div class="lb-cap" id="lbCap"></div>
+  </div>
+  <button class="lb-btn lb-close" id="lbClose" type="button" aria-label="닫기">✕</button>
+  <button class="lb-btn lb-prev" id="lbPrev" type="button" aria-label="이전 그림">‹</button>
+  <button class="lb-btn lb-next" id="lbNext" type="button" aria-label="다음 그림">›</button>
+</div>
+
 <footer>
   <div class="wrap foot-grid">
     <div>
       <div class="fbrand"><span class="brand-mark" style="width:26px;height:26px;border-radius:8px;font-size:14px">ㅍ</span> 피히클 비서실</div>
       <p class="foot-note" style="margin-top:12px">
         <b>공개 대시보드예요.</b> 전화번호·이메일·주소 같은 개인정보는 담지 않았고,
-        루틴 운영 상태와 학습 진도만 보여줍니다. 데이터는 페이지 안의 <code>pickle-data</code> 블록 하나로 관리돼요.
+        루틴 운영 상태와 학습 진도, 공개 자료로 정리한 공부자료만 보여줍니다.
+        데이터는 페이지 안의 <code>pickle-data</code> 블록 하나로 관리돼요.
       </p>
     </div>
     <div class="foot-right">
@@ -831,7 +997,352 @@
       ],
       "foot": "요청할 때마다"
     }
-  ]
+  ],
+  "study": {
+    "updated": "2026-12-01",
+    "updatedLabel": "2026-12-01 (화)",
+    "lede": "유전자치료제 · 항체치료제 · 의료기기·에스테틱 · 의약품 AI — 4개 축을 개념도 8장과 함께 정리한 스터디 아카이브예요. 카드를 누르면 세부 플랫폼과 그림이 열립니다.",
+    "hub": {
+      "label": "공부자료 허브",
+      "url": "https://app.notion.com/p/AI-428cf299ad1a818ba345d4a8a6dee737"
+    },
+    "dailyLog": {
+      "label": "데일리 업데이트 로그",
+      "url": "https://app.notion.com/p/428cf299ad1a81b7bd83f2350c7ce64d"
+    },
+    "tabs": [
+      "전체",
+      "그림만 보기"
+    ],
+    "domains": [
+      {
+        "id": "gene",
+        "emoji": "🧬",
+        "title": "유전자치료제",
+        "sub": "pDNA · AAV · RNA · CAR-T/NK",
+        "lede": "원인 유전자를 넣거나(도입) 막거나(침묵) 고치는(편집) 축. 벡터 생산과 세포 제조 공정이 원가와 품질을 가른다.",
+        "platforms": [
+          {
+            "k": "pDNA",
+            "v": "원형 이중가닥 DNA. 백신·DNA 인코딩 항체(DMAb), AAV·mRNA·CAR-T의 출발 원료."
+          },
+          {
+            "k": "AAV",
+            "v": "단일가닥 DNA ≤4.7kb. serotype 9종의 조직 친화성(간·근육·CNS·망막) 비교."
+          },
+          {
+            "k": "mRNA",
+            "v": "플라스미드 주형 → IVT → LNP 포장 → 리보솜 번역. 콜드체인·반복투여가 숙제."
+          },
+          {
+            "k": "siRNA",
+            "v": "21~23nt 이중가닥. 6개월 1회 투여로 만성질환 순응도를 바꿨다 (Leqvio·Amvuttra)."
+          },
+          {
+            "k": "ASO",
+            "v": "단일가닥 화학수식 올리고. CNS 표적은 척수강내 투여 (Spinraza·Qalsody)."
+          },
+          {
+            "k": "circRNA · saRNA",
+            "v": "공유결합 원형 RNA / 자기증폭 레플리콘. 아직 임상 초기, 제조·정제가 관건."
+          },
+          {
+            "k": "자가 CAR-T",
+            "v": "Kymriah·Yescarta·Carvykti, 국내는 림카토주가 첫 허가(2026.4.29). CRS/ICANS 관리."
+          },
+          {
+            "k": "동종 CAR-T · CAR-NK",
+            "v": "GvHD·지속성·제조 규모가 변수. 허가 사례는 아직 없다."
+          },
+          {
+            "k": "in vivo CAR-T",
+            "v": "LNP-mRNA로 체내 T세포를 직접 형질도입. 임상 1상 단계."
+          }
+        ],
+        "facts": [
+          "AAV 승인 제품: Luxturna · Zolgensma · Hemgenix · Elevidys · Itvisma",
+          "국내 첫 CAR-T 허가: 림카토주 (2026.4.29, 식약처)",
+          "국내 축: 알지노믹스 · 큐로셀 · 에스티팜 · 진원생명과학"
+        ],
+        "figures": [
+          {
+            "no": 1,
+            "full": "./assets/study/01-aav-manufacturing.webp",
+            "thumb": "./assets/study/01-aav-manufacturing.thumb.webp",
+            "png": "./assets/study/01-aav-manufacturing.png",
+            "w": 1600,
+            "h": 800,
+            "alt": "AAV 제조 5단계 개념도 — 플라스미드, HEK293 세포 배양, AAV 캡시드 조립, 정제 컬럼, 바이알 충전",
+            "caption": "그림 1 · AAV CMC — 플라스미드 → HEK293 배양 → 캡시드 → 정제 컬럼 → 바이알"
+          },
+          {
+            "no": 2,
+            "full": "./assets/study/02-aav-tropism.webp",
+            "thumb": "./assets/study/02-aav-tropism.thumb.webp",
+            "png": "./assets/study/02-aav-tropism.png",
+            "w": 1149,
+            "h": 1369,
+            "alt": "AAV serotype별 조직 친화성 개념도 — 간, 골격근, 중추신경, 망막으로 향하는 캡시드",
+            "caption": "그림 2 · serotype 조직 친화성 — 간 · 근육 · CNS · 망막"
+          },
+          {
+            "no": 3,
+            "full": "./assets/study/03-car-t-manufacturing.webp",
+            "thumb": "./assets/study/03-car-t-manufacturing.thumb.webp",
+            "png": "./assets/study/03-car-t-manufacturing.png",
+            "w": 1254,
+            "h": 1254,
+            "alt": "CAR-T 제조와 투여 순환 개념도 — 채혈, T세포 분리, 렌티바이러스 유전자 도입, 배양, 재주입",
+            "caption": "그림 3 · CAR-T 제조 순환 — 채혈 → 분리 → 유전자 도입 → 배양 → 재주입"
+          },
+          {
+            "no": 4,
+            "full": "./assets/study/04-mrna-lnp.webp",
+            "thumb": "./assets/study/04-mrna-lnp.thumb.webp",
+            "png": "./assets/study/04-mrna-lnp.png",
+            "w": 1600,
+            "h": 840,
+            "alt": "mRNA 제조와 번역 개념도 — 플라스미드 주형, 시험관 내 전사, 지질나노입자 단면, 리보솜 번역",
+            "caption": "그림 4 · mRNA — 주형 → IVT → LNP 포장 → 리보솜 번역"
+          }
+        ],
+        "notion": "https://app.notion.com/p/1-pDNA-AAV-RNA-CAR-T-NK-428cf299ad1a8135a3d6c3e84d9557c5"
+      },
+      {
+        "id": "ab",
+        "emoji": "🎯",
+        "title": "항체치료제",
+        "sub": "단일항체 · 이중/다중항체 · ADC",
+        "lede": "결합부위를 늘리고(이중항체) 페이로드를 달아(ADC) 효능을 키우는 방향. 링커·페이로드 설계와 접합 공정이 경쟁력의 핵심.",
+        "platforms": [
+          {
+            "k": "단일항체 (mAb)",
+            "v": "IgG 하나의 결합부위. 수용체 차단·리간드 중화·ADCC/CDC. FDA 승인 100종 이상."
+          },
+          {
+            "k": "이중항체 (BsAb)",
+            "v": "2개 결합부위, T세포 engager가 주류. FDA 15종 (Blincyto·Hemlibra·Rybrevant·Tecvayli·Imdelltra)."
+          },
+          {
+            "k": "ADC",
+            "v": "항체 + 링커 + 페이로드. FDA 15종·전 세계 23개 프로그램 (Enhertu·Trodelvy·Padcev·Datroway)."
+          },
+          {
+            "k": "페이로드 · 링커",
+            "v": "미세소관 저해제·토포이소머라아제 저해제, 절단형/비절단형 링커와 DAR 설계."
+          },
+          {
+            "k": "제형 · 소형화",
+            "v": "Fc engineering으로 반감기·이펙터 조절, 피하주사(SC) 제형, scFv·nanobody."
+          },
+          {
+            "k": "CMC",
+            "v": "CHO 배양 → Protein A 정제 → 바이러스 불활성화·여과 → 접합 반응 → 충전."
+          }
+        ],
+        "facts": [
+          "국내 항체·ADC 기술수출: 2026년 상반기 8건 · 13조 1,593억 원",
+          "플랫폼 3사 누적 계약액: 알테오젠 11.7조 · 에이비엘바이오 10.59조 · 리가켐바이오 9.66조",
+          "국내 ADC 축: 리가켐바이오 · 인투셀 · 피노바이오 · 오름테라퓨틱"
+        ],
+        "figures": [
+          {
+            "no": 5,
+            "full": "./assets/study/05-antibody-adc-mechanism.webp",
+            "thumb": "./assets/study/05-antibody-adc-mechanism.thumb.webp",
+            "png": "./assets/study/05-antibody-adc-mechanism.png",
+            "w": 1536,
+            "h": 1024,
+            "alt": "항체 작용 기전 3종 개념도 — 항체의 항원 결합, 이중항체의 T세포 연결, ADC의 내재화와 페이로드 방출",
+            "caption": "그림 5 · 항체 / 이중항체 / ADC 작용 기전"
+          },
+          {
+            "no": 6,
+            "full": "./assets/study/06-adc-manufacturing.webp",
+            "thumb": "./assets/study/06-adc-manufacturing.thumb.webp",
+            "png": "./assets/study/06-adc-manufacturing.png",
+            "w": 1600,
+            "h": 800,
+            "alt": "ADC 제조 공정 개념도 — CHO 세포 배양, Protein A 정제, 바이러스 불활성화와 여과, 접합 반응조, 충전",
+            "caption": "그림 6 · ADC CMC — CHO 배양 → Protein A → 접합 → 충전"
+          }
+        ],
+        "notion": "https://app.notion.com/p/2-ADC-428cf299ad1a81b6821af93f69af644f"
+      },
+      {
+        "id": "dev",
+        "emoji": "🩺",
+        "title": "의료기기·에스테틱",
+        "sub": "톡신 · 필러 · 스킨부스터 · EBD · DTx",
+        "lede": "주사제(톡신·필러·스킨부스터)와 에너지 기반 기기(EBD), 소프트웨어 의료기기(DTx·AI 진단)의 세 갈래로 나뉜다.",
+        "platforms": [
+          {
+            "k": "보툴리눔 톡신",
+            "v": "SNAP-25 절단으로 신경근 신호를 차단. 3~4개월 지속, 제품 간 역가(unit)는 교환 불가."
+          },
+          {
+            "k": "HA 필러",
+            "v": "가교 히알루론산을 진피에 주입. 성숙 시장이라 가격·제형 경쟁."
+          },
+          {
+            "k": "스킨부스터",
+            "v": "PN/PDRN · PDLLA/PLLA · ECM. 재생·콜라겐 자극형 주사."
+          },
+          {
+            "k": "EBD",
+            "v": "HIFU·RF·레이저. 장비 판매 + 소모품 반복 매출 구조."
+          },
+          {
+            "k": "DTx · AI 진단",
+            "v": "SleepQ·Somzz 같은 디지털 치료제, 루닛·뷰노의 AI 영상·예후 진단."
+          },
+          {
+            "k": "CMC · 인허가",
+            "v": "무균 충전·역가 시험, 의료기기 허가(식약처)·FDA 510(k) 경로 차이."
+          }
+        ],
+        "facts": [
+          "국내 톡신: 15개사 19품목, 미국·중국 수출이 성장축 (나보타 3Q26 1,163억 원)",
+          "국내 스킨부스터 시장: 2024년 8,770만 달러 → 2030년 2.13억 달러 전망",
+          "2025년 허가: DTx 10건 · AI 의료기기 153건"
+        ],
+        "figures": [
+          {
+            "no": 7,
+            "full": "./assets/study/07-aesthetic-injection-ebd.webp",
+            "thumb": "./assets/study/07-aesthetic-injection-ebd.thumb.webp",
+            "png": "./assets/study/07-aesthetic-injection-ebd.png",
+            "w": 1536,
+            "h": 1024,
+            "alt": "피부 단면 3D 개념도 — 필러를 진피에 주입하는 주사기, 스킨부스터 입자가 퍼지는 층, HIFU 초음파가 집속되는 지점",
+            "caption": "그림 7 · 피부 단면 — 필러 · 스킨부스터 · HIFU 집속"
+          }
+        ],
+        "notion": "https://app.notion.com/p/3-428cf299ad1a8130a9b2f1e108acef7b"
+      },
+      {
+        "id": "ai",
+        "emoji": "🤖",
+        "title": "의약품 AI",
+        "sub": "AI 신약 · 임상 · RWD · CMC",
+        "lede": "각 단계의 탐색 공간을 압축하는 '가설 생성기'. 구조 예측은 이미 실무 표준, 제조(GMP) 쪽은 도입 초기다.",
+        "platforms": [
+          {
+            "k": "타깃 발굴",
+            "v": "오믹스·실사용 데이터에서 질병 원인 유전자·경로를 추론."
+          },
+          {
+            "k": "구조 예측",
+            "v": "AlphaFold·IsoDDE. 단백질·복합체 3D 구조 예측이 실무 표준이 됐다."
+          },
+          {
+            "k": "생성형 설계",
+            "v": "확산모델로 저분자·항체·단백질을 de novo 설계. 일부는 임상 단계."
+          },
+          {
+            "k": "임상 최적화",
+            "v": "프로토콜 설계·환자 매칭·digital twin으로 실패 확률을 줄인다."
+          },
+          {
+            "k": "RWD/RWE",
+            "v": "실사용 근거 생성. 규제 수용이 확대되는 영역."
+          },
+          {
+            "k": "CMC AI",
+            "v": "soft sensor·모델예측제어·비전검사·이상감지. GMP 도입은 아직 초기."
+          },
+          {
+            "k": "모델 검증",
+            "v": "MLOps·변경관리. FDA/EMA 가이던스가 정비되는 중."
+          }
+        ],
+        "facts": [
+          "rentosertib(INS018_055): Nature Medicine 2025년 2a상 → 3상 GENESIS-IPF-3 첫 환자 투여(2026.9)",
+          "AI는 상관관계를 학습한다 — 결국 wet-lab과 임상에서 검증돼야 한다",
+          "국내 축: 온코크로스 등 타깃 발굴, 루닛·뷰노는 AI 진단"
+        ],
+        "figures": [
+          {
+            "no": 8,
+            "full": "./assets/study/08-ai-drug-discovery.webp",
+            "thumb": "./assets/study/08-ai-drug-discovery.thumb.webp",
+            "png": "./assets/study/08-ai-drug-discovery.png",
+            "w": 1254,
+            "h": 1254,
+            "alt": "AI 신약개발 폐쇄 루프 개념도 — 신경망, 단백질 3D 구조, 분자 도킹, 실험 검증, 임상이 순환하는 모습",
+            "caption": "그림 8 · AI 신약개발의 폐쇄 루프"
+          }
+        ],
+        "notion": "https://app.notion.com/p/4-AI-428cf299ad1a81df9bddf9a40b82ba9c"
+      }
+    ],
+    "daily": {
+      "label": "2026-12-01 (화)",
+      "note": "매일 아침 7시, 새로 확인된 논문·규제·임상·딜만 한 줄씩 쌓입니다.",
+      "items": [
+        {
+          "kind": "논문",
+          "tag": "AI신약",
+          "text": "Xu Z, et al. 생성형 AI가 찾은 TNIK 저해제, 특발성 폐섬유증 2a상 — Nat Med 2025",
+          "url": "https://doi.org/10.1038/s41591-025-03743-2"
+        },
+        {
+          "kind": "임상",
+          "tag": "AI신약",
+          "text": "Insilico, rentosertib 3상(GENESIS-IPF-3) 첫 환자 투여 — 320명 · 중국 47개 기관",
+          "url": "https://insilico.com/news/isn1009261-insilico-medicine-doses-first-patient-genesis-ipf-3"
+        },
+        {
+          "kind": "논문",
+          "tag": "mRNA",
+          "text": "ARCT-154(saRNA) 1/2/3a/3b상 통합 분석 — Nat Commun 2024",
+          "url": "https://doi.org/10.1038/s41467-024-47905-1"
+        },
+        {
+          "kind": "규제",
+          "tag": "CAR-T",
+          "text": "식약처, 국내 첫 CAR-T '림카토주' 정식 허가 (2026.4.29)",
+          "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=49932"
+        },
+        {
+          "kind": "규제",
+          "tag": "ADC",
+          "text": "FDA, pivekimab sunirine(Decnupaz) BPDCN 적응증 승인 (2026.5.27)",
+          "url": "https://www.fda.gov/drugs/cancer-approvals/oncology-cancerhematologic-malignancies-approval-notifications"
+        },
+        {
+          "kind": "딜",
+          "tag": "circRNA",
+          "text": "Eli Lilly, Orna Therapeutics 인수 — 최대 24억 달러 (2026.2)",
+          "url": "https://www.meticulousresearch.com/meticulous-next/circular-rna-outlook-2026-2038"
+        },
+        {
+          "kind": "딜",
+          "tag": "ADC",
+          "text": "Gilead, Tubulis 인수 — 최대 50억 달러 (2026)",
+          "url": "https://www.sedaily.com/article/20053110"
+        },
+        {
+          "kind": "시장",
+          "tag": "톡신",
+          "text": "대웅 나보타 3Q26 매출 1,163억 원(분기 최대), 수출 +127.9%",
+          "url": "https://www.etnews.com/20261113000138"
+        },
+        {
+          "kind": "시장",
+          "tag": "DTx",
+          "text": "국내 디지털 치료제 누적 허가 17건 (2026.7.28 기준)",
+          "url": "https://www.medigatenews.com/news/1166556216"
+        },
+        {
+          "kind": "논문",
+          "tag": "CMC-AI",
+          "text": "Nakka G, et al. 제약 제조에서의 AI와 GxP 적용 — J Pharm Sci 2026",
+          "url": "https://doi.org/10.1016/j.xphs.2026.104240"
+        }
+      ]
+    }
+  }
 }</script>
 
 <script>
@@ -1059,6 +1570,202 @@
     careGrid.appendChild(card);
   });
   $("#careNote").textContent = DATA.care.length + "개 영역 운영 중";
+
+  /* ---------- study ---------- */
+  var S = DATA.study;
+  if (S && S.domains && S.domains.length) {
+    var DOMAINS = S.domains;
+    var FIGS = [];
+    DOMAINS.forEach(function (d) {
+      (d.figures || []).forEach(function (f) {
+        FIGS.push({
+          full: f.full, thumb: f.thumb, png: f.png, w: f.w, h: f.h,
+          alt: f.alt, caption: f.caption, domain: d.title
+        });
+        f.__i = FIGS.length - 1;
+      });
+    });
+
+    if (S.lede) $("#studyLede").textContent = S.lede;
+    $("#studyNote").textContent = DOMAINS.length + "개 주제 · 개념도 " + FIGS.length + "장";
+
+    var linksBox = $("#studyLinks");
+    [
+      [S.hub, "📚", "전체 목차·큐레이션"],
+      [S.dailyLog, "📅", "날짜별 논문·규제·임상·딜"]
+    ].forEach(function (x) {
+      if (!x[0] || !x[0].url) return;
+      var a = document.createElement("a");
+      a.className = "study-link";
+      a.href = x[0].url;
+      a.target = "_blank";
+      a.rel = "noopener";
+      a.innerHTML =
+        "<span class='ic' aria-hidden='true'>" + x[1] + "</span>" +
+        "<span class='tx'><b>" + esc(x[0].label) + "</b><span>" + esc(x[2]) + "</span></span>" +
+        "<span class='ext' aria-hidden='true'>노션 ↗</span>";
+      linksBox.appendChild(a);
+    });
+
+    var studyTabs = $("#studyTabs");
+    var studyPanel = $("#studyPanel");
+
+    DOMAINS.forEach(function (d, i) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "stab";
+      b.id = "stab-" + d.id;
+      b.setAttribute("role", "tab");
+      b.setAttribute("aria-controls", "studyPanel");
+      b.setAttribute("aria-selected", i === 0 ? "true" : "false");
+      b.tabIndex = i === 0 ? 0 : -1;
+      b.dataset.i = String(i);
+      b.innerHTML =
+        "<span class='e' aria-hidden='true'>" + esc(d.emoji) + "</span>" +
+        "<span class='t'>" + esc(d.title) + "</span>" +
+        "<span class='s'>" + esc(d.sub) + "</span>" +
+        "<span class='n'>개념도 " + (d.figures || []).length + "장</span>";
+      studyTabs.appendChild(b);
+    });
+
+    function renderDomain(i) {
+      var d = DOMAINS[i];
+      if (!d) return;
+      var plats = (d.platforms || []).map(function (p) {
+        return "<div class='plat'><span class='k'>" + esc(p.k) + "</span><span class='v'>" + esc(p.v) + "</span></div>";
+      }).join("");
+      var facts = (d.facts || []).map(function (f) {
+        return "<div class='fact'>" + esc(f) + "</div>";
+      }).join("");
+      var figs = (d.figures || []).map(function (f) {
+        return "<button class='fig' type='button' data-fig='" + f.__i + "' aria-label='그림 크게 보기 — " + esc(f.caption) + "'>" +
+            "<img src='" + esc(f.thumb) + "' width='" + f.w + "' height='" + f.h + "' alt='" + esc(f.alt) + "' loading='lazy' decoding='async' style='aspect-ratio:" + f.w + " / " + f.h + "' />" +
+            "<span class='zoom' aria-hidden='true'>⤢</span>" +
+            "<span class='cap'>" + esc(f.caption) + "</span>" +
+          "</button>";
+      }).join("");
+
+      studyPanel.innerHTML =
+        "<div class='sp-head'>" +
+          "<span class='sp-emoji' aria-hidden='true'>" + esc(d.emoji) + "</span>" +
+          "<div class='sp-tt'><h3>" + esc(d.title) + "</h3><div class='sp-sub'>" + esc(d.sub) + "</div></div>" +
+          "<a class='sp-notion' href='" + esc(d.notion) + "' target='_blank' rel='noopener'>노션에서 전체 보기 ↗</a>" +
+        "</div>" +
+        "<p class='sp-lede'>" + esc(d.lede) + "</p>" +
+        "<div class='plat-grid'>" + plats + "</div>" +
+        (facts ? "<div class='facts'><div class='facts-lbl'>한 줄 체크</div>" + facts + "</div>" : "") +
+        "<div class='fig-grid'>" + figs + "</div>" +
+        "<div class='fig-note'>그림을 누르면 크게 볼 수 있어요 · 원본 PNG는 <code>assets/study/</code>에 함께 있습니다.</div>";
+      studyPanel.setAttribute("aria-labelledby", "stab-" + d.id);
+    }
+
+    function selectTab(i) {
+      var tabs = $$(".stab", studyTabs);
+      tabs.forEach(function (b, k) {
+        var on = k === i;
+        b.setAttribute("aria-selected", on ? "true" : "false");
+        b.tabIndex = on ? 0 : -1;
+      });
+      renderDomain(i);
+    }
+
+    studyTabs.addEventListener("click", function (e) {
+      var b = e.target.closest(".stab");
+      if (!b) return;
+      selectTab(Number(b.dataset.i));
+    });
+    studyTabs.addEventListener("keydown", function (e) {
+      var step = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+      if (!step) return;
+      e.preventDefault();
+      var tabs = $$(".stab", studyTabs);
+      var cur = tabs.indexOf(document.activeElement);
+      if (cur < 0) cur = 0;
+      var next = (cur + step + tabs.length) % tabs.length;
+      tabs[next].focus();
+      selectTab(next);
+    });
+
+    selectTab(0);
+
+    /* daily feed */
+    var D = S.daily;
+    if (D) {
+      var KIND = { "논문": "paper", "규제": "reg", "임상": "clin", "딜": "deal", "시장": "mkt" };
+      var rows = (D.items || []).map(function (it) {
+        return "<li>" +
+          "<span class='kind " + (KIND[it.kind] || "mkt") + "'>" + esc(it.kind) + "</span>" +
+          "<span class='dtag'>" + esc(it.tag) + "</span>" +
+          (it.url
+            ? "<a href='" + esc(it.url) + "' target='_blank' rel='noopener'>" + esc(it.text) + "</a>"
+            : "<span>" + esc(it.text) + "</span>") +
+        "</li>";
+      }).join("");
+      $("#dailyCard").innerHTML =
+        "<div class='daily-head'>" +
+          "<div><h3>📅 오늘의 데일리 업데이트</h3><div class='daily-note'>" + esc(D.note) + "</div></div>" +
+          "<span class='date'>" + esc(D.label) + "</span>" +
+        "</div>" +
+        "<ul class='daily-list'>" + rows + "</ul>" +
+        (S.dailyLog && S.dailyLog.url
+          ? "<div class='daily-foot'><a href='" + esc(S.dailyLog.url) + "' target='_blank' rel='noopener'>로그에서 날짜별로 보기 ↗</a></div>"
+          : "");
+    }
+
+    /* lightbox */
+    var lb = $("#lightbox");
+    var lbImg = $("#lbImg");
+    var lbCap = $("#lbCap");
+    var lbCur = 0;
+    var lbReturn = null;
+
+    function paintLb() {
+      var f = FIGS[lbCur];
+      if (!f) return;
+      lbImg.src = f.full;
+      lbImg.alt = f.alt;
+      lbImg.width = f.w;
+      lbImg.height = f.h;
+      lbCap.textContent = f.caption + " · " + f.domain;
+    }
+    function lbMove(step) {
+      if (!FIGS.length) return;
+      lbCur = (lbCur + step + FIGS.length) % FIGS.length;
+      paintLb();
+    }
+    function openLb(i) {
+      if (!FIGS.length) return;
+      lbCur = i;
+      paintLb();
+      lb.dataset.open = "true";
+      lb.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+      $("#lbClose").focus();
+    }
+    function closeLb() {
+      lb.dataset.open = "false";
+      lb.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+      if (lbReturn && lbReturn.focus) lbReturn.focus();
+    }
+
+    studyPanel.addEventListener("click", function (e) {
+      var b = e.target.closest(".fig");
+      if (!b) return;
+      lbReturn = b;
+      openLb(Number(b.dataset.fig));
+    });
+    $("#lbClose").addEventListener("click", closeLb);
+    $("#lbPrev").addEventListener("click", function () { lbMove(-1); });
+    $("#lbNext").addEventListener("click", function () { lbMove(1); });
+    lb.addEventListener("click", function (e) { if (e.target === lb) closeLb(); });
+    document.addEventListener("keydown", function (e) {
+      if (lb.dataset.open !== "true") return;
+      if (e.key === "Escape") { e.preventDefault(); closeLb(); }
+      else if (e.key === "ArrowLeft") lbMove(-1);
+      else if (e.key === "ArrowRight") lbMove(1);
+    });
+  }
 
   /* ---------- reveal ---------- */
   var revs = $$(".reveal");

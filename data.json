@@ -270,5 +270,350 @@
       ],
       "foot": "요청할 때마다"
     }
-  ]
+  ],
+  "study": {
+    "updated": "2026-12-01",
+    "updatedLabel": "2026-12-01 (화)",
+    "lede": "유전자치료제 · 항체치료제 · 의료기기·에스테틱 · 의약품 AI — 4개 축을 개념도 8장과 함께 정리한 스터디 아카이브예요. 카드를 누르면 세부 플랫폼과 그림이 열립니다.",
+    "hub": {
+      "label": "공부자료 허브",
+      "url": "https://app.notion.com/p/AI-428cf299ad1a818ba345d4a8a6dee737"
+    },
+    "dailyLog": {
+      "label": "데일리 업데이트 로그",
+      "url": "https://app.notion.com/p/428cf299ad1a81b7bd83f2350c7ce64d"
+    },
+    "tabs": [
+      "전체",
+      "그림만 보기"
+    ],
+    "domains": [
+      {
+        "id": "gene",
+        "emoji": "🧬",
+        "title": "유전자치료제",
+        "sub": "pDNA · AAV · RNA · CAR-T/NK",
+        "lede": "원인 유전자를 넣거나(도입) 막거나(침묵) 고치는(편집) 축. 벡터 생산과 세포 제조 공정이 원가와 품질을 가른다.",
+        "platforms": [
+          {
+            "k": "pDNA",
+            "v": "원형 이중가닥 DNA. 백신·DNA 인코딩 항체(DMAb), AAV·mRNA·CAR-T의 출발 원료."
+          },
+          {
+            "k": "AAV",
+            "v": "단일가닥 DNA ≤4.7kb. serotype 9종의 조직 친화성(간·근육·CNS·망막) 비교."
+          },
+          {
+            "k": "mRNA",
+            "v": "플라스미드 주형 → IVT → LNP 포장 → 리보솜 번역. 콜드체인·반복투여가 숙제."
+          },
+          {
+            "k": "siRNA",
+            "v": "21~23nt 이중가닥. 6개월 1회 투여로 만성질환 순응도를 바꿨다 (Leqvio·Amvuttra)."
+          },
+          {
+            "k": "ASO",
+            "v": "단일가닥 화학수식 올리고. CNS 표적은 척수강내 투여 (Spinraza·Qalsody)."
+          },
+          {
+            "k": "circRNA · saRNA",
+            "v": "공유결합 원형 RNA / 자기증폭 레플리콘. 아직 임상 초기, 제조·정제가 관건."
+          },
+          {
+            "k": "자가 CAR-T",
+            "v": "Kymriah·Yescarta·Carvykti, 국내는 림카토주가 첫 허가(2026.4.29). CRS/ICANS 관리."
+          },
+          {
+            "k": "동종 CAR-T · CAR-NK",
+            "v": "GvHD·지속성·제조 규모가 변수. 허가 사례는 아직 없다."
+          },
+          {
+            "k": "in vivo CAR-T",
+            "v": "LNP-mRNA로 체내 T세포를 직접 형질도입. 임상 1상 단계."
+          }
+        ],
+        "facts": [
+          "AAV 승인 제품: Luxturna · Zolgensma · Hemgenix · Elevidys · Itvisma",
+          "국내 첫 CAR-T 허가: 림카토주 (2026.4.29, 식약처)",
+          "국내 축: 알지노믹스 · 큐로셀 · 에스티팜 · 진원생명과학"
+        ],
+        "figures": [
+          {
+            "no": 1,
+            "full": "./assets/study/01-aav-manufacturing.webp",
+            "thumb": "./assets/study/01-aav-manufacturing.thumb.webp",
+            "png": "./assets/study/01-aav-manufacturing.png",
+            "w": 1600,
+            "h": 800,
+            "alt": "AAV 제조 5단계 개념도 — 플라스미드, HEK293 세포 배양, AAV 캡시드 조립, 정제 컬럼, 바이알 충전",
+            "caption": "그림 1 · AAV CMC — 플라스미드 → HEK293 배양 → 캡시드 → 정제 컬럼 → 바이알"
+          },
+          {
+            "no": 2,
+            "full": "./assets/study/02-aav-tropism.webp",
+            "thumb": "./assets/study/02-aav-tropism.thumb.webp",
+            "png": "./assets/study/02-aav-tropism.png",
+            "w": 1149,
+            "h": 1369,
+            "alt": "AAV serotype별 조직 친화성 개념도 — 간, 골격근, 중추신경, 망막으로 향하는 캡시드",
+            "caption": "그림 2 · serotype 조직 친화성 — 간 · 근육 · CNS · 망막"
+          },
+          {
+            "no": 3,
+            "full": "./assets/study/03-car-t-manufacturing.webp",
+            "thumb": "./assets/study/03-car-t-manufacturing.thumb.webp",
+            "png": "./assets/study/03-car-t-manufacturing.png",
+            "w": 1254,
+            "h": 1254,
+            "alt": "CAR-T 제조와 투여 순환 개념도 — 채혈, T세포 분리, 렌티바이러스 유전자 도입, 배양, 재주입",
+            "caption": "그림 3 · CAR-T 제조 순환 — 채혈 → 분리 → 유전자 도입 → 배양 → 재주입"
+          },
+          {
+            "no": 4,
+            "full": "./assets/study/04-mrna-lnp.webp",
+            "thumb": "./assets/study/04-mrna-lnp.thumb.webp",
+            "png": "./assets/study/04-mrna-lnp.png",
+            "w": 1600,
+            "h": 840,
+            "alt": "mRNA 제조와 번역 개념도 — 플라스미드 주형, 시험관 내 전사, 지질나노입자 단면, 리보솜 번역",
+            "caption": "그림 4 · mRNA — 주형 → IVT → LNP 포장 → 리보솜 번역"
+          }
+        ],
+        "notion": "https://app.notion.com/p/1-pDNA-AAV-RNA-CAR-T-NK-428cf299ad1a8135a3d6c3e84d9557c5"
+      },
+      {
+        "id": "ab",
+        "emoji": "🎯",
+        "title": "항체치료제",
+        "sub": "단일항체 · 이중/다중항체 · ADC",
+        "lede": "결합부위를 늘리고(이중항체) 페이로드를 달아(ADC) 효능을 키우는 방향. 링커·페이로드 설계와 접합 공정이 경쟁력의 핵심.",
+        "platforms": [
+          {
+            "k": "단일항체 (mAb)",
+            "v": "IgG 하나의 결합부위. 수용체 차단·리간드 중화·ADCC/CDC. FDA 승인 100종 이상."
+          },
+          {
+            "k": "이중항체 (BsAb)",
+            "v": "2개 결합부위, T세포 engager가 주류. FDA 15종 (Blincyto·Hemlibra·Rybrevant·Tecvayli·Imdelltra)."
+          },
+          {
+            "k": "ADC",
+            "v": "항체 + 링커 + 페이로드. FDA 15종·전 세계 23개 프로그램 (Enhertu·Trodelvy·Padcev·Datroway)."
+          },
+          {
+            "k": "페이로드 · 링커",
+            "v": "미세소관 저해제·토포이소머라아제 저해제, 절단형/비절단형 링커와 DAR 설계."
+          },
+          {
+            "k": "제형 · 소형화",
+            "v": "Fc engineering으로 반감기·이펙터 조절, 피하주사(SC) 제형, scFv·nanobody."
+          },
+          {
+            "k": "CMC",
+            "v": "CHO 배양 → Protein A 정제 → 바이러스 불활성화·여과 → 접합 반응 → 충전."
+          }
+        ],
+        "facts": [
+          "국내 항체·ADC 기술수출: 2026년 상반기 8건 · 13조 1,593억 원",
+          "플랫폼 3사 누적 계약액: 알테오젠 11.7조 · 에이비엘바이오 10.59조 · 리가켐바이오 9.66조",
+          "국내 ADC 축: 리가켐바이오 · 인투셀 · 피노바이오 · 오름테라퓨틱"
+        ],
+        "figures": [
+          {
+            "no": 5,
+            "full": "./assets/study/05-antibody-adc-mechanism.webp",
+            "thumb": "./assets/study/05-antibody-adc-mechanism.thumb.webp",
+            "png": "./assets/study/05-antibody-adc-mechanism.png",
+            "w": 1536,
+            "h": 1024,
+            "alt": "항체 작용 기전 3종 개념도 — 항체의 항원 결합, 이중항체의 T세포 연결, ADC의 내재화와 페이로드 방출",
+            "caption": "그림 5 · 항체 / 이중항체 / ADC 작용 기전"
+          },
+          {
+            "no": 6,
+            "full": "./assets/study/06-adc-manufacturing.webp",
+            "thumb": "./assets/study/06-adc-manufacturing.thumb.webp",
+            "png": "./assets/study/06-adc-manufacturing.png",
+            "w": 1600,
+            "h": 800,
+            "alt": "ADC 제조 공정 개념도 — CHO 세포 배양, Protein A 정제, 바이러스 불활성화와 여과, 접합 반응조, 충전",
+            "caption": "그림 6 · ADC CMC — CHO 배양 → Protein A → 접합 → 충전"
+          }
+        ],
+        "notion": "https://app.notion.com/p/2-ADC-428cf299ad1a81b6821af93f69af644f"
+      },
+      {
+        "id": "dev",
+        "emoji": "🩺",
+        "title": "의료기기·에스테틱",
+        "sub": "톡신 · 필러 · 스킨부스터 · EBD · DTx",
+        "lede": "주사제(톡신·필러·스킨부스터)와 에너지 기반 기기(EBD), 소프트웨어 의료기기(DTx·AI 진단)의 세 갈래로 나뉜다.",
+        "platforms": [
+          {
+            "k": "보툴리눔 톡신",
+            "v": "SNAP-25 절단으로 신경근 신호를 차단. 3~4개월 지속, 제품 간 역가(unit)는 교환 불가."
+          },
+          {
+            "k": "HA 필러",
+            "v": "가교 히알루론산을 진피에 주입. 성숙 시장이라 가격·제형 경쟁."
+          },
+          {
+            "k": "스킨부스터",
+            "v": "PN/PDRN · PDLLA/PLLA · ECM. 재생·콜라겐 자극형 주사."
+          },
+          {
+            "k": "EBD",
+            "v": "HIFU·RF·레이저. 장비 판매 + 소모품 반복 매출 구조."
+          },
+          {
+            "k": "DTx · AI 진단",
+            "v": "SleepQ·Somzz 같은 디지털 치료제, 루닛·뷰노의 AI 영상·예후 진단."
+          },
+          {
+            "k": "CMC · 인허가",
+            "v": "무균 충전·역가 시험, 의료기기 허가(식약처)·FDA 510(k) 경로 차이."
+          }
+        ],
+        "facts": [
+          "국내 톡신: 15개사 19품목, 미국·중국 수출이 성장축 (나보타 3Q26 1,163억 원)",
+          "국내 스킨부스터 시장: 2024년 8,770만 달러 → 2030년 2.13억 달러 전망",
+          "2025년 허가: DTx 10건 · AI 의료기기 153건"
+        ],
+        "figures": [
+          {
+            "no": 7,
+            "full": "./assets/study/07-aesthetic-injection-ebd.webp",
+            "thumb": "./assets/study/07-aesthetic-injection-ebd.thumb.webp",
+            "png": "./assets/study/07-aesthetic-injection-ebd.png",
+            "w": 1536,
+            "h": 1024,
+            "alt": "피부 단면 3D 개념도 — 필러를 진피에 주입하는 주사기, 스킨부스터 입자가 퍼지는 층, HIFU 초음파가 집속되는 지점",
+            "caption": "그림 7 · 피부 단면 — 필러 · 스킨부스터 · HIFU 집속"
+          }
+        ],
+        "notion": "https://app.notion.com/p/3-428cf299ad1a8130a9b2f1e108acef7b"
+      },
+      {
+        "id": "ai",
+        "emoji": "🤖",
+        "title": "의약품 AI",
+        "sub": "AI 신약 · 임상 · RWD · CMC",
+        "lede": "각 단계의 탐색 공간을 압축하는 '가설 생성기'. 구조 예측은 이미 실무 표준, 제조(GMP) 쪽은 도입 초기다.",
+        "platforms": [
+          {
+            "k": "타깃 발굴",
+            "v": "오믹스·실사용 데이터에서 질병 원인 유전자·경로를 추론."
+          },
+          {
+            "k": "구조 예측",
+            "v": "AlphaFold·IsoDDE. 단백질·복합체 3D 구조 예측이 실무 표준이 됐다."
+          },
+          {
+            "k": "생성형 설계",
+            "v": "확산모델로 저분자·항체·단백질을 de novo 설계. 일부는 임상 단계."
+          },
+          {
+            "k": "임상 최적화",
+            "v": "프로토콜 설계·환자 매칭·digital twin으로 실패 확률을 줄인다."
+          },
+          {
+            "k": "RWD/RWE",
+            "v": "실사용 근거 생성. 규제 수용이 확대되는 영역."
+          },
+          {
+            "k": "CMC AI",
+            "v": "soft sensor·모델예측제어·비전검사·이상감지. GMP 도입은 아직 초기."
+          },
+          {
+            "k": "모델 검증",
+            "v": "MLOps·변경관리. FDA/EMA 가이던스가 정비되는 중."
+          }
+        ],
+        "facts": [
+          "rentosertib(INS018_055): Nature Medicine 2025년 2a상 → 3상 GENESIS-IPF-3 첫 환자 투여(2026.9)",
+          "AI는 상관관계를 학습한다 — 결국 wet-lab과 임상에서 검증돼야 한다",
+          "국내 축: 온코크로스 등 타깃 발굴, 루닛·뷰노는 AI 진단"
+        ],
+        "figures": [
+          {
+            "no": 8,
+            "full": "./assets/study/08-ai-drug-discovery.webp",
+            "thumb": "./assets/study/08-ai-drug-discovery.thumb.webp",
+            "png": "./assets/study/08-ai-drug-discovery.png",
+            "w": 1254,
+            "h": 1254,
+            "alt": "AI 신약개발 폐쇄 루프 개념도 — 신경망, 단백질 3D 구조, 분자 도킹, 실험 검증, 임상이 순환하는 모습",
+            "caption": "그림 8 · AI 신약개발의 폐쇄 루프"
+          }
+        ],
+        "notion": "https://app.notion.com/p/4-AI-428cf299ad1a81df9bddf9a40b82ba9c"
+      }
+    ],
+    "daily": {
+      "label": "2026-12-01 (화)",
+      "note": "매일 아침 7시, 새로 확인된 논문·규제·임상·딜만 한 줄씩 쌓입니다.",
+      "items": [
+        {
+          "kind": "논문",
+          "tag": "AI신약",
+          "text": "Xu Z, et al. 생성형 AI가 찾은 TNIK 저해제, 특발성 폐섬유증 2a상 — Nat Med 2025",
+          "url": "https://doi.org/10.1038/s41591-025-03743-2"
+        },
+        {
+          "kind": "임상",
+          "tag": "AI신약",
+          "text": "Insilico, rentosertib 3상(GENESIS-IPF-3) 첫 환자 투여 — 320명 · 중국 47개 기관",
+          "url": "https://insilico.com/news/isn1009261-insilico-medicine-doses-first-patient-genesis-ipf-3"
+        },
+        {
+          "kind": "논문",
+          "tag": "mRNA",
+          "text": "ARCT-154(saRNA) 1/2/3a/3b상 통합 분석 — Nat Commun 2024",
+          "url": "https://doi.org/10.1038/s41467-024-47905-1"
+        },
+        {
+          "kind": "규제",
+          "tag": "CAR-T",
+          "text": "식약처, 국내 첫 CAR-T '림카토주' 정식 허가 (2026.4.29)",
+          "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=49932"
+        },
+        {
+          "kind": "규제",
+          "tag": "ADC",
+          "text": "FDA, pivekimab sunirine(Decnupaz) BPDCN 적응증 승인 (2026.5.27)",
+          "url": "https://www.fda.gov/drugs/cancer-approvals/oncology-cancerhematologic-malignancies-approval-notifications"
+        },
+        {
+          "kind": "딜",
+          "tag": "circRNA",
+          "text": "Eli Lilly, Orna Therapeutics 인수 — 최대 24억 달러 (2026.2)",
+          "url": "https://www.meticulousresearch.com/meticulous-next/circular-rna-outlook-2026-2038"
+        },
+        {
+          "kind": "딜",
+          "tag": "ADC",
+          "text": "Gilead, Tubulis 인수 — 최대 50억 달러 (2026)",
+          "url": "https://www.sedaily.com/article/20053110"
+        },
+        {
+          "kind": "시장",
+          "tag": "톡신",
+          "text": "대웅 나보타 3Q26 매출 1,163억 원(분기 최대), 수출 +127.9%",
+          "url": "https://www.etnews.com/20261113000138"
+        },
+        {
+          "kind": "시장",
+          "tag": "DTx",
+          "text": "국내 디지털 치료제 누적 허가 17건 (2026.7.28 기준)",
+          "url": "https://www.medigatenews.com/news/1166556216"
+        },
+        {
+          "kind": "논문",
+          "tag": "CMC-AI",
+          "text": "Nakka G, et al. 제약 제조에서의 AI와 GxP 적용 — J Pharm Sci 2026",
+          "url": "https://doi.org/10.1016/j.xphs.2026.104240"
+        }
+      ]
+    }
+  }
 }
