@@ -409,6 +409,7 @@
   .sp-notion:hover{transform:translateY(-1px); box-shadow:0 14px 22px -12px rgba(88,165,52,1)}
   @media (max-width:560px){ .sp-notion{margin-left:0; width:100%; text-align:center} }
   .sp-lede{margin-top:15px; font-size:13.6px; color:var(--ink-2); line-height:1.65; max-width:62em}
+  #studyLede{max-width:72ch}
 
   .plat-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:8px; margin-top:18px}
   @media (max-width:800px){ .plat-grid{grid-template-columns:1fr} }
@@ -476,6 +477,7 @@
   /* lightbox */
   .lightbox{position:fixed; inset:0; z-index:120; display:none; align-items:center; justify-content:center; padding:60px 24px; background:rgba(24,27,22,.9)}
   .lightbox[data-open="true"]{display:flex}
+  body.lb-open .topbar{opacity:0; pointer-events:none; transition:opacity .2s ease}
   .lb-inner{max-width:min(1120px,100%); max-height:100%; display:flex; flex-direction:column; gap:12px; align-items:center}
   .lb-img{max-width:100%; max-height:calc(100vh - 160px); width:auto; height:auto; border-radius:14px; background:#fff; box-shadow:var(--shadow-lg); display:block}
   .lb-cap{color:#E9ECE4; font-size:12.6px; text-align:center; line-height:1.55}
@@ -1739,12 +1741,14 @@
       paintLb();
       lb.dataset.open = "true";
       lb.setAttribute("aria-hidden", "false");
+      document.body.classList.add("lb-open");
       document.body.style.overflow = "hidden";
       $("#lbClose").focus();
     }
     function closeLb() {
       lb.dataset.open = "false";
       lb.setAttribute("aria-hidden", "true");
+      document.body.classList.remove("lb-open");
       document.body.style.overflow = "";
       if (lbReturn && lbReturn.focus) lbReturn.focus();
     }
