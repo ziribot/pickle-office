@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01",
-  "updatedLabel": "12월 1일 화요일",
+  "updated": "2026-12-02",
+  "updatedLabel": "12월 2일 수요일",
   "status": {
     "label": "피히클 출근 중",
     "state": "working"
@@ -272,8 +272,8 @@
     }
   ],
   "study": {
-    "updated": "2026-12-01",
-    "updatedLabel": "2026-12-01 (화)",
+    "updated": "2026-12-02",
+    "updatedLabel": "2026-12-02 (수)",
     "lede": "유전자치료제 · 항체치료제 · 의료기기·에스테틱 · 의약품 AI — 4개 축을 개념도 8장과 함께 정리한 스터디 아카이브예요. 카드를 누르면 세부 플랫폼과 그림이 열립니다.",
     "hub": {
       "label": "공부자료 허브",
@@ -550,9 +550,39 @@
       }
     ],
     "daily": {
-      "label": "2026-12-01 (화) 07:00 업데이트",
+      "label": "2026-12-02 (수) 07:00 업데이트",
       "note": "매일 아침 7시, 새로 확인된 논문·규제·임상·딜만 한 줄씩 쌓입니다.",
       "items": [
+        {
+          "kind": "규제",
+          "tag": "CAR-T",
+          "text": "Everest 'EVM18003' in vivo CAR-T, 중국 최초 FDA IND 승인 — tLNP mRNA로 체내 CAR-T 생성",
+          "url": "https://www.prnewswire.com/apac/news-releases/everest-medicines-announces-fda-clearance-of-ind-application-for-in-vivo-car-t-evm18003-injection-302953545.html"
+        },
+        {
+          "kind": "규제",
+          "tag": "CAR-T",
+          "text": "Lyell 'ronde-cel'(CD19/CD20 이중타깃) FDA 혁신치료제(BTD) 지정 — LBCL ORR 91%",
+          "url": "https://www.onclive.com/view/ronde-cel-earns-breakthrough-therapy-designation-in-relapsed-refractory-lbcl"
+        },
+        {
+          "kind": "딜",
+          "tag": "유전자치료",
+          "text": "Sanofi ↔ Seawolf, 비바이러스 DNA 전달 플랫폼 혈우병 치료제 협업 — 최대 12억 달러",
+          "url": "https://www.prnewswire.com/news-releases/seawolf-therapeutics-sanofi-partnership-highlights-promise-of-next-generation-therapies-for-bleeding-disorders-302950124.html"
+        },
+        {
+          "kind": "딜",
+          "tag": "AI항체",
+          "text": "Eli Lilly ↔ Biolojic, AI '멀티바디' 항체 플랫폼 협업 — 마일스톤 10억 달러 초과",
+          "url": "https://www.fiercebiotech.com/biotech/eli-lilly-arms-itself-biolojic-designs-multibodies-1b-pact"
+        },
+        {
+          "kind": "임상",
+          "tag": "ADC",
+          "text": "한소제약 B7-H3 ADC 'HS-20093' 3상 ARTEMIS-008, 《The Lancet》 게재 — mOS 18.5 vs 10.3개월",
+          "url": "https://www.hansoh.cn/en/news/news-detail-514123.htm"
+        },
         {
           "kind": "규제",
           "tag": "CAR-T",
