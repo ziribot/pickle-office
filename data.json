@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02",
-  "updatedLabel": "12월 2일 수요일",
+  "updated": "2026-12-03",
+  "updatedLabel": "12월 3일 목요일",
   "status": {
     "label": "피히클 출근 중",
     "state": "working"
@@ -550,9 +550,39 @@
       }
     ],
     "daily": {
-      "label": "2026-12-02 (수) 07:00 업데이트",
+      "label": "2026-12-03 (목) 07:00 업데이트",
       "note": "매일 아침 7시, 새로 확인된 논문·규제·임상·딜만 한 줄씩 쌓입니다.",
       "items": [
+        {
+          "kind": "규제",
+          "tag": "유전자치료",
+          "text": "FDA 세포·유전자치료제(CGT) 역가 보증(Potency Assurance) 최종 가이드라인 — 2011년 지침 대체, 원료 변동성·공정 중 시험 포함 전주기 전략 권고",
+          "url": "https://www.pharmtech.com/view/regulatory-roundup-november-2026-fda-leadership-changes-cgt-potency-guidance-glp-1s-scrutiny-in-europe"
+        },
+        {
+          "kind": "규제",
+          "tag": "ADC",
+          "text": "길리어드 '트로델비'(Trop-2 ADC), 식약처 전이성 삼중음성 유방암 1차 치료 허가 — ASCENT-03 mPFS 9.7 vs 6.9개월",
+          "url": "https://www.pharmnews.com/news/articleView.html?idxno=308529"
+        },
+        {
+          "kind": "딜",
+          "tag": "ADC",
+          "text": "피노바이오 ↔ 알렌티스, 'PINOT-ADC' 링커·페이로드 + 클라우딘-1 항체 공동연구·라이선스 — 알렌티스 독점 옵션",
+          "url": "https://www.newspim.com/news/view/20261202000098"
+        },
+        {
+          "kind": "딜",
+          "tag": "AI신약",
+          "text": "길리어드 ↔ 제네시스 몰레큘러 AI, 저분자 난공략 타깃 2개 추가(총 5개) — 마일스톤 최대 13억 달러",
+          "url": "https://www.fiercebiotech.com/biotech/gilead-adds-targets-genesis-ai-alliance-expanded-13b-deal"
+        },
+        {
+          "kind": "규제",
+          "tag": "의약품AI",
+          "text": "식약처 AI 심사보조 '심비' 첫 가동 — 신약 심사 420일→240일 단축 목표 · 이노보테라퓨틱스 '딥제마' IPO 간담회(후보물질 10개 도출)",
+          "url": "https://www.mt.co.kr/thebio/2026/12/02/2026120214522566201"
+        },
         {
           "kind": "규제",
           "tag": "CAR-T",
