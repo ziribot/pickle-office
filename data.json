@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03",
-  "updatedLabel": "12월 3일 목요일",
+  "updated": "2026-12-04",
+  "updatedLabel": "12월 4일 금요일",
   "status": {
     "label": "피히클 출근 중",
     "state": "working"
@@ -560,9 +560,39 @@
       }
     ],
     "daily": {
-      "label": "2026-12-03 (목) 07:00 업데이트",
+      "label": "2026-12-04 (금) 07:00 업데이트",
       "note": "매일 아침 7시, 새로 확인된 논문·규제·임상·딜만 한 줄씩 쌓입니다.",
       "items": [
+        {
+          "kind": "딜",
+          "tag": "이중항체",
+          "text": "J&J ↔ 올린 바이오사이언스(Ollin Biosciences) 인수 — 선급 22억 달러 + 마일스톤 최대 11.25억 달러, 안과 VEGF×Ang-2 이중항체 'OLN324'(습성 황반변성·DME) 확보 · 블랙스톤이 3상 개발비 7.5억 달러 별도 펀딩",
+          "url": "https://www.bigmoleculewatch.com/2026/12/03/johnson-johnson-agrees-to-acquire-ollin-biosciences-and-announces-related-funding-agreement-with-blackstone-life-sciences-for-bispecific-antibody/"
+        },
+        {
+          "kind": "임상",
+          "tag": "자가면역",
+          "text": "바이오젠 '리티필리맙'(litifilimab, BDCA2 단일항체) 피부 홍반성 루푸스(CLE) 3상 AMETHYST 성공 — 24주 CLASI-70 1차 지표 위약 대비 유의(p=0.0001), 2차 지표도 모두 충족",
+          "url": "https://investors.biogen.com/news-releases/news-release-details/biogen-announces-topline-phase-3-results-litifilimab-program"
+        },
+        {
+          "kind": "학회",
+          "tag": "ADC",
+          "text": "SABCS 2026(12/8~11) 프리뷰 — trastuzumab rezetecan(HORIZON-Breast07)·신보조 T-DXd(ARIADNE)·삼중음성 sac-TMT(OptiTROP-Breast03) 등 유방암 ADC 3상 데이터 공개 예고",
+          "url": "https://www.targetedonc.com/view/sabcs-2026-preview-breast-cancer-data-to-watch"
+        },
+        {
+          "kind": "규제",
+          "tag": "의료기기",
+          "text": "파마리서치, 첫 에너지 기반 의료기기 '리:이넥스'(RE:INEX) 식약처 허가 — 3등급 마이크로니들 고주파(RF), 2MHz·6.78MHz 듀얼 주파수로 고주파 조사와 약액 주입을 한 팁에 구현",
+          "url": "https://www.pharmnews.com/news/articleView.html?idxno=308570"
+        },
+        {
+          "kind": "특허",
+          "tag": "의료기기",
+          "text": "아이엠지티, 마이크로버블 없이 집속초음파 캐비테이션으로 약물을 전달하는 기술 국내 특허 등록 결정 — 미국 췌장암 확증임상 'SonoPAN III'(n=366) 진행 중인 'IMD10' 적용 기술",
+          "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01846646645674912"
+        },
         {
           "kind": "규제",
           "tag": "유전자치료",
