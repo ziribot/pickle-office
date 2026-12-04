@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04",
-  "updatedLabel": "12월 4일 금요일",
+  "updated": "2026-12-05",
+  "updatedLabel": "12월 5일 토요일",
   "status": {
     "label": "피히클 출근 중",
     "state": "working"
@@ -560,9 +560,39 @@
       }
     ],
     "daily": {
-      "label": "2026-12-04 (금) 07:00 업데이트",
+      "label": "2026-12-05 (토) 07:00 업데이트",
       "note": "매일 아침 7시, 새로 확인된 논문·규제·임상·딜만 한 줄씩 쌓입니다.",
       "items": [
+        {
+          "kind": "규제",
+          "tag": "바이오시밀러",
+          "text": "알보텍 'JYELEI'(AVT06, 애플리버셉트 바이오시밀러) FDA 상호교환가능(interchangeable) 승인 — 아일리아 2mg 적응증(습성 황반변성 등), 테바가 미국 판매, 리제네론 특허 합의에 맞춘 2026년 4분기 미국 진입",
+          "url": "https://www.alvotech.com/newsroom/alvotech-receives-u-s-fda-approval-for-avt06-its-biosimilar-to-eylea"
+        },
+        {
+          "kind": "임상",
+          "tag": "이중항체",
+          "text": "서밋 '이보네시맙'(PD-1×VEGF) 3상 HARMONi-3 편평 비소세포폐암 1차, 키트루다+화학요법 대비 mPFS 4.0개월 연장(HR 0.7) — 다만 이상반응 관련 사망이 더 많이 보고돼 전체생존(OS)·유익성-위해성 검증이 관건",
+          "url": "https://www.rttnews.com/3720656/weekly-buzz-jnj-abt-win-fda-nod-ardx-cut-jobs-kmda-gh-enter-deals-argx-urgn-post-trial-data.aspx"
+        },
+        {
+          "kind": "딜",
+          "tag": "삼중항체",
+          "text": "브라베라 ↔ 맙웍스, BCMA/GPRC5D/CD3 삼중항체 'MBS314' 라이선스 인 — 총 최대 11억 9,500만 달러, 다발성골수종 등 혈액암에서 이중항체를 넘어선 삼중항체 경쟁",
+          "url": "https://www.mmm-online.com/news/rx-rundown-jazz-pharmaceuticals-johnson-johnson-summit-therapeutics-and-more/"
+        },
+        {
+          "kind": "임상",
+          "tag": "의료기기",
+          "text": "J&J '에르다피티닙' 방광 내 약물방출시스템(erda-iDRS), 3상 MoonRISe-1 조기 성공 — FGFR 변이 중간위험 비근침윤성 방광암(NMIBC) 무질병생존(DFS) 유의 개선, IDMC 맹검 해제 권고",
+          "url": "https://www.rttnews.com/3720656/weekly-buzz-jnj-abt-win-fda-nod-ardx-cut-jobs-kmda-gh-enter-deals-argx-urgn-post-trial-data.aspx"
+        },
+        {
+          "kind": "딜",
+          "tag": "M&A",
+          "text": "지투지바이오, 메타바이오메드 적대적 공개매수(주당 4,500원·지분 26~40%·최대 489억 원, 12/3~12/22) — 주사제 미립구 'InnoLAMP' PLA/PLGA와 봉합사 PGA가 같은 생분해성 폴리에스터 계열이라는 원료 내재화 구상",
+          "url": "https://www.hankyung.com/article/2026120382741"
+        },
         {
           "kind": "딜",
           "tag": "이중항체",
