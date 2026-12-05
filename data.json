@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05",
-  "updatedLabel": "12월 5일 토요일",
+  "updated": "2026-12-06",
+  "updatedLabel": "12월 6일 일요일",
   "status": {
     "label": "피히클 출근 중",
     "state": "working"
@@ -560,9 +560,51 @@
       }
     ],
     "daily": {
-      "label": "2026-12-05 (토) 07:00 업데이트",
+      "label": "2026-12-06 (일) 07:00 업데이트",
       "note": "매일 아침 7시, 새로 확인된 논문·규제·임상·딜만 한 줄씩 쌓입니다.",
       "items": [
+        {
+          "kind": "규제",
+          "tag": "항CD20",
+          "text": "로슈 'Gazyva'(오비누투주맙) FDA 전신홍반루푸스(SLE) 승인 — SLE 최초의 항-CD20 치료제, 3상 ALLEGORY 52주 SRI-4 반응률 76.7% vs 위약 53.5%(p<0.001), 첫해 4회 투여 후 연 2회 유지투여",
+          "url": "https://www.roche.com/investors/updates/inv-update-2026-12-04"
+        },
+        {
+          "kind": "임상",
+          "tag": "이중특이항체",
+          "text": "애브비·젠맙 'Epkinly'(엡코리타맙) 1차 DLBCL 미국 허가 신청 순연 — FDA 사전미팅 피드백에 따라 3상 EPCORE DLBCL-2 데이터를 독립 재평가한 뒤 제출, 거절(CRL)은 아님",
+          "url": "https://pressreach.com/abbvie-and-genmab-provide-update-on-epcoritamab-regulatory-timeline"
+        },
+        {
+          "kind": "특허",
+          "tag": "ADC",
+          "text": "동아에스티·앱티스, CLDN18.2×HER2 이중항체 ADC 'DA-3502' 도출 — 위치특이적 링커 '앱클릭(AbClick)' 적용, 아지노모토가 낸 한국 특허 무효심판도 기각돼 미국 PTAB에 이어 한·미 모두 승소",
+          "url": "https://www.inews24.com/view/2034142"
+        },
+        {
+          "kind": "임상",
+          "tag": "RNAi",
+          "text": "올릭스, 탈모 RNAi 치료제 'OLX104C' 글로벌 2a상 첫 환자 투약 — 안드로겐 수용체(AR) 발현 억제 두피 피내주사, 호주·뉴질랜드 1b·2상(목표 158명, 3개 용량군 vs 위약)",
+          "url": "https://pharm.edaily.co.kr/news/read?newsId=01548166645675568"
+        },
+        {
+          "kind": "학회",
+          "tag": "이중항체",
+          "text": "ASH 2026(12/12~15) 프리뷰 — J&J 'MonumenTAL-6' 테크베일리+탈베이 3상(진행·사망 위험 89% 감소, HR 0.11), 길리어드·카이트 'anito-cel'(PDUFA 12/23) 18개월 추적 데이터·간접비교 공개 예고",
+          "url": "https://www.onclive.com/view/onclive-polls-spotlight-hematologic-malignancy-abstracts-to-watch-at-ash-2026"
+        },
+        {
+          "kind": "규제",
+          "tag": "국내 허가",
+          "text": "식약처 GIFT 신속심사 4년 — 혁신의약품 62개 허가, 84%가 중증·희귀질환 치료제, 평균 심사 66근무일 · 이니바이오 보툴리눔 톡신 '이니보주200단위' 품목 허가",
+          "url": "https://www.yna.co.kr/view/AKR20261204154300017"
+        },
+        {
+          "kind": "규제",
+          "tag": "신경보호",
+          "text": "오큘리스 'Privosegtor'(뇌혈관장벽 통과 펩토이드) 급성 다발성경화증(MS) 재발 FDA IND 승인 — 시신경염 2상 ACUITY 데이터를 교차 참조해 적응증 확장, 12/8 R&D Day에서 개발 일정 공개",
+          "url": "https://coinsinsight.com/1111966613/Oculis-Announces-FDA-IND-Clearance-Enabling-Acceleration-Of-Privosegtor-Development-Program-In-Acute-Multiple-Sclerosis-Relapses"
+        },
         {
           "kind": "규제",
           "tag": "바이오시밀러",
