@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06",
-  "updatedLabel": "12월 6일 일요일",
+  "updated": "2026-12-07",
+  "updatedLabel": "12월 7일 월요일",
   "status": {
     "label": "피히클 출근 중",
     "state": "working"
@@ -426,7 +426,9 @@
         "facts": [
           "국내 항체·ADC 기술수출: 2026년 상반기 8건 · 13조 1,593억 원",
           "플랫폼 3사 누적 계약액: 알테오젠 11.7조 · 에이비엘바이오 10.59조 · 리가켐바이오 9.66조",
-          "국내 ADC 축: 리가켐바이오 · 인투셀 · 피노바이오 · 오름테라퓨틱"
+          "국내 ADC 축: 리가켐바이오 · 인투셀 · 피노바이오 · 오름테라퓨틱",
+          "SABCS 2026(12/8~11): 리가켐바이오 IKS014(엔허투 경험 HER2+ 유방암 10명 중 5명 PR) · 에이비엘바이오 ABL103(B7-H4×4-1BB, ORR 66.7%) · 보로노이 VRN10(DCR 88.9%, mPFS 4.2개월)",
+          "국내 TPD 오픈이노베이션: 삼성에피스홀딩스가 중국 이노타 테라퓨틱스(표적단백질분해)를 첫 해외 파트너로 선정(2026-11-27)"
         ],
         "figures": [
           {
@@ -560,9 +562,57 @@
       }
     ],
     "daily": {
-      "label": "2026-12-06 (일) 07:00 업데이트",
+      "label": "2026-12-07 (월) 07:00 업데이트",
       "note": "매일 아침 7시, 새로 확인된 논문·규제·임상·딜만 한 줄씩 쌓입니다.",
       "items": [
+        {
+          "kind": "학회",
+          "tag": "ADC",
+          "text": "리가켐바이오 'IKS014(LCB14)' SABCS 2026 초록 공개 — 엔허투 투약 경험 HER2 양성 유방암 10명 중 5명 부분반응(ORR 50%), 12/8~11 샌안토니오 발표",
+          "url": "https://news.mtn.co.kr/article/2026120416363587153"
+        },
+        {
+          "kind": "학회",
+          "tag": "이중항체",
+          "text": "에이비엘바이오 'ABL103'(B7-H4×4-1BB) 1b/2상 — 키트루다+탁산 병용 평가 가능 9명 중 6명 부분반응(ORR 66.7%), 8명에서 종양 크기 감소",
+          "url": "https://news.mtn.co.kr/article/2026120416363587153"
+        },
+        {
+          "kind": "학회",
+          "tag": "TKI",
+          "text": "보로노이 'VRN10'(HER2 TKI) 1a상 — 엔허투 경험 환자 9명 중 PR 1·SD 7로 질병통제율 88.9%, mPFS 4.2개월, MTD 확정 후 병용임상 추진",
+          "url": "https://news.mtn.co.kr/article/2026120416363587153"
+        },
+        {
+          "kind": "임상",
+          "tag": "ADC",
+          "text": "에임드바이오 'AMB302'(FGFR3 ADC) 1상 항암 반응 확인 — FGFR3 변이 없는 환자군에서도 반응, 바이오헤이븐이 2027년 상반기 요로상피암 가속승인 임상 진입 계획",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01128326645675896"
+        },
+        {
+          "kind": "규제",
+          "tag": "국내 허가",
+          "text": "11월 식약처 허가 111품목 결산 — 한국얀센 '아이코타이드'(세계 최초 경구 IL-23 수용체 펩타이드), 보령 '팔보랜스'(입랜스 염변경 개량신약), 디쿠아포솔 고농도 점안제(1일 6회→3회)",
+          "url": "https://www.dailypharm.com/user/news/345411"
+        },
+        {
+          "kind": "딜",
+          "tag": "M&A",
+          "text": "젬백스, 환경오염제어사업을 카엘에 3,200억 원(EBITDA 연동 최대 3,400억 원)에 매각 — 2027-02-17 종결 예정, 매각대금 1,000억 원을 PSP 치료제 'GV1001' 글로벌 임상에 투입",
+          "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01144726645675896"
+        },
+        {
+          "kind": "딜",
+          "tag": "오픈이노베이션",
+          "text": "K-바이오 중국 오픈이노베이션 확산 — 삼성에피스홀딩스 첫 해외 파트너로 이노타 테라퓨틱스(TPD) 선정, 셀트리온 쑤저우 BioBAY 센터 개소 · 1~11월 기술수출 약 25조 원 역대 최대",
+          "url": "https://www.chosun.com/economy/science/2026/12/07/GQ2GMMBZGJRDKZLFMNRWEOBUHA/"
+        },
+        {
+          "kind": "학회",
+          "tag": "혈액암",
+          "text": "ASH 2026 후기 초록 오늘(12/7) 밤 23시 공개 — BeOne '브루킨사'+리툭시맙 MANGROVE 3상(미치료 외투세포림프종, n=510) 플레너리, Incyte 'Monjuvi' frontMIND 3상 등 12/12~15",
+          "url": "https://www.onclive.com/view/onclive-polls-spotlight-hematologic-malignancy-abstracts-to-watch-at-ash-2026"
+        },
         {
           "kind": "규제",
           "tag": "항CD20",
