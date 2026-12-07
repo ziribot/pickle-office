@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07",
-  "updatedLabel": "12월 7일 월요일",
+  "updated": "2026-12-08",
+  "updatedLabel": "12월 8일 화요일",
   "status": {
     "label": "피히클 출근 중",
     "state": "working"
@@ -428,7 +428,9 @@
           "플랫폼 3사 누적 계약액: 알테오젠 11.7조 · 에이비엘바이오 10.59조 · 리가켐바이오 9.66조",
           "국내 ADC 축: 리가켐바이오 · 인투셀 · 피노바이오 · 오름테라퓨틱",
           "SABCS 2026(12/8~11): 리가켐바이오 IKS014(엔허투 경험 HER2+ 유방암 10명 중 5명 PR) · 에이비엘바이오 ABL103(B7-H4×4-1BB, ORR 66.7%) · 보로노이 VRN10(DCR 88.9%, mPFS 4.2개월)",
-          "국내 TPD 오픈이노베이션: 삼성에피스홀딩스가 중국 이노타 테라퓨틱스(표적단백질분해)를 첫 해외 파트너로 선정(2026-11-27)"
+          "국내 TPD 오픈이노베이션: 삼성에피스홀딩스가 중국 이노타 테라퓨틱스(표적단백질분해)를 첫 해외 파트너로 선정(2026-11-27)",
+          "DLL3 ADC 최전선: 자이랩 Zoci(ZL-1310) 폐외 신경내분비암 FDA BTD(2026-12-07, ORR 39.0%·ILD 1.5%) vs 암젠 타를라타맙(DLL3×CD3, SCLC 승인)",
+          "ASH 2026 LBA: 화이자 엘라나타맙 MagnetisMM-32(mPFS HR 0.41) · 로슈 모수네투주맙 CELESTIMO(HR 0.70) / SABCS 2026 항서 트라스투주맙 레제테칸(HR 0.23·ILD 1.7%)"
         ],
         "figures": [
           {
@@ -562,9 +564,69 @@
       }
     ],
     "daily": {
-      "label": "2026-12-07 (월) 07:00 업데이트",
+      "label": "2026-12-08 (화) 07:00 업데이트",
       "note": "매일 아침 7시, 새로 확인된 논문·규제·임상·딜만 한 줄씩 쌓입니다.",
       "items": [
+        {
+          "kind": "규제",
+          "tag": "ADC",
+          "text": "자이랩 '조시루르타투그 펠리테칸(Zoci, ZL-1310)' DLL3 ADC — FDA 혁신치료제(BTD) 지정, 백금 전치료 폐외 신경내분비암 확정 ORR 39.0%·ILD 1.5%",
+          "url": "https://zailab.gcs-web.com/news-releases/news-release-details/zai-lab-receives-us-fda-breakthrough-therapy-designation"
+        },
+        {
+          "kind": "규제",
+          "tag": "유럽",
+          "text": "EU 의약품 규제 20년 만 전면 개편 — CHMP 심사 210→180일(가속 150일)·5개 과학위원회 2개로, 12/23 발효·2028-12-24 적용",
+          "url": "https://www.ema.europa.eu/en/news/ema-welcomes-publication-new-eu-pharmaceutical-legislation"
+        },
+        {
+          "kind": "규제",
+          "tag": "국내",
+          "text": "식약처, 12/9 'NEXT-G' 워크숍에서 AI 신약개발·ADC·ASO 비임상 평가·마이크로니들 품질 등 가이드라인 32건 공개",
+          "url": "https://www.etnews.com/20261207000193"
+        },
+        {
+          "kind": "규제",
+          "tag": "바이오시밀러",
+          "text": "FDA, 암젠 프롤리아·엑스지바(데노수맙) 바이오시밀러 2종 승인 — 알보텍 개발·제조, 닥터레디가 미국 상업화",
+          "url": "https://www.alvotech.com/newsroom/u-s-fda-approves-alvotech-s-avt03-biosimilars-to-prolia-and-xgeva"
+        },
+        {
+          "kind": "딜",
+          "tag": "바이오시밀러",
+          "text": "인도 지더스, 게데온 리히터의 롬리플로스팀 바이오시밀러 'RGB-17' 글로벌 권리 인수 — 오리지널 엔플레이트 2025년 매출 약 15억 달러",
+          "url": "https://www.gedeonrichter.com/en/news/261207"
+        },
+        {
+          "kind": "학회",
+          "tag": "다발성골수종",
+          "text": "화이자 '엘라나타맙(엘렉스피오)' ASH 2026 LBA-5 MagnetisMM-32 — mPFS 미도달 vs 11.4개월(HR 0.41), ≥CR 42.6% vs 7.7%",
+          "url": "https://www.targetedonc.com/view/ash-2026-late-breaking-abstracts-phase-3-results"
+        },
+        {
+          "kind": "학회",
+          "tag": "림프종",
+          "text": "로슈 '모수네투주맙+레날리도마이드' ASH 2026 LBA-1 CELESTIMO — mPFS 미도달 vs 41.1개월(HR 0.70), CR 88.2% vs 64.0%",
+          "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=695631"
+        },
+        {
+          "kind": "학회",
+          "tag": "겸상적혈구",
+          "text": "노보 노디스크 '에타보피바트' ASH 2026 LBA-2 HIBISCUS — 52주 혈관폐쇄위기 27% 감소, 24주 Hb 반응 48.7% vs 7.2%",
+          "url": "https://www.targetedonc.com/view/ash-2026-late-breaking-abstracts-phase-3-results"
+        },
+        {
+          "kind": "학회",
+          "tag": "ADC",
+          "text": "항서제약 '트라스투주맙 레제테칸+퍼투주맙' SABCS 2026 HORIZON-Breast07 — 1차 HER2+ 전이성 유방암 ORR 91.0%·24개월 PFS 76.1%(HR 0.23), ILD 1.7%",
+          "url": "https://clin.larvol.com/abstract-detail/SABCS%202026/86168231"
+        },
+        {
+          "kind": "학회",
+          "tag": "ADC",
+          "text": "TRADE-DXd Arm E — T-DXd 진행 후 같은 DXd 페이로드 '다토-DXd'로 타깃만 바꿔도 ORR 0%·mPFS 2.1개월, 페이로드 교차내성 확인",
+          "url": "https://oncologytube.com/enhertu-trade-dxd-breast/"
+        },
         {
           "kind": "학회",
           "tag": "ADC",
