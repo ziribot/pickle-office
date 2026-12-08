@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08",
-  "updatedLabel": "12월 8일 화요일",
+  "updated": "2026-12-09",
+  "updatedLabel": "12월 9일 수요일",
   "status": {
     "label": "피히클 출근 중",
     "state": "working"
@@ -430,7 +430,9 @@
           "SABCS 2026(12/8~11): 리가켐바이오 IKS014(엔허투 경험 HER2+ 유방암 10명 중 5명 PR) · 에이비엘바이오 ABL103(B7-H4×4-1BB, ORR 66.7%) · 보로노이 VRN10(DCR 88.9%, mPFS 4.2개월)",
           "국내 TPD 오픈이노베이션: 삼성에피스홀딩스가 중국 이노타 테라퓨틱스(표적단백질분해)를 첫 해외 파트너로 선정(2026-11-27)",
           "DLL3 ADC 최전선: 자이랩 Zoci(ZL-1310) 폐외 신경내분비암 FDA BTD(2026-12-07, ORR 39.0%·ILD 1.5%) vs 암젠 타를라타맙(DLL3×CD3, SCLC 승인)",
-          "ASH 2026 LBA: 화이자 엘라나타맙 MagnetisMM-32(mPFS HR 0.41) · 로슈 모수네투주맙 CELESTIMO(HR 0.70) / SABCS 2026 항서 트라스투주맙 레제테칸(HR 0.23·ILD 1.7%)"
+          "ASH 2026 LBA: 화이자 엘라나타맙 MagnetisMM-32(mPFS HR 0.41) · 로슈 모수네투주맙 CELESTIMO(HR 0.70) / SABCS 2026 항서 트라스투주맙 레제테칸(HR 0.23·ILD 1.7%)",
+          "SABCS 2026 Day1: PATINA 팔보시클립 병용 mPFS 44.3 vs 29.8개월(HR 0.74) · ARIADNE TCHP pCR 77.3% vs T-DXd 51.2% · ASCENT-07·KEYNOTE-B49는 OS 미달",
+          "SLE 생물학적제제 3번째: 로슈 Gazyva(오비누투주맙) FDA SLE 승인 — ALLEGORY SRI-4 76.7% vs 53.5%, 첫해 4회 후 연 2회 유지"
         ],
         "figures": [
           {
@@ -491,7 +493,8 @@
         "facts": [
           "국내 톡신: 15개사 19품목, 미국·중국 수출이 성장축 (나보타 3Q26 1,163억 원)",
           "국내 스킨부스터 시장: 2024년 8,770만 달러 → 2030년 2.13억 달러 전망",
-          "2025년 허가: DTx 10건 · AI 의료기기 153건"
+          "2025년 허가: DTx 10건 · AI 의료기기 153건",
+          "안과 서방형 임플란트: 오큘러스 AXPAXLI(아시티닙 유리체내 하이드로겔) FDA Fast Track·505(b)(2) 순차 NDA 개시(2026-12-08)"
         ],
         "figures": [
           {
@@ -564,9 +567,74 @@
       }
     ],
     "daily": {
-      "label": "2026-12-08 (화) 07:00 업데이트",
+      "label": "2026-12-09 (수) 07:00 업데이트",
       "note": "매일 아침 7시, 새로 확인된 논문·규제·임상·딜만 한 줄씩 쌓입니다.",
       "items": [
+        {
+          "kind": "규제",
+          "tag": "BTK",
+          "text": "오노·데시페라 'Velexbru'(티라브루티닙) FDA 원발성 중추신경계 림프종(PCNSL) 가속승인 — 미국 최초 PCNSL 대상 BTK 저해제, PROSPECT A ORR 68%·CR 45%·DOR 9.3개월(고용량 메토트렉세이트 후 재발·불응)",
+          "url": "https://www.deciphera.com/news/us-fda-approves-deciphera-and-ono-pharmas-velexbrutm-tirabrutinib-treatment-primary-central"
+        },
+        {
+          "kind": "규제",
+          "tag": "안과",
+          "text": "오큘러스 'AXPAXLI'(아시티닙 탑재 유리체내 하이드로겔) FDA Fast Track·505(b)(2) 순차 NDA 개시 — SOL-1 36주 시력유지 74.1%(위약 대비 +17.5%p, p=0.0006)·52주 65.9%, 6개월 단위 재투여",
+          "url": "https://www.globenewswire.com/news-release/2026/12/08/3417066/0/en/ocular-therapeutix-announces-fda-fast-track-designation-and-initiation-of-nda-submission-process-for-axpaxli-in-wet-amd.html"
+        },
+        {
+          "kind": "규제",
+          "tag": "국내",
+          "text": "식약처 '생물학적제제 등의 품목허가·심사 규정' 일부개정고시(안) 행정예고(공고 제2026-589호) — 12/9 NEXT-G 워크숍 가이드라인 32건과 함께 국내 바이오의약품 심사 체계 현대화"
+        },
+        {
+          "kind": "딜",
+          "tag": "M&A",
+          "text": "시오노기, 영국 F2G 지분 100% 인수 — 선급 8억 달러 + 조건부 최대 7.5억 달러(총 15.5억 달러), 경구 First-in-class 진균 DHODH 저해제 '올로로핌' 글로벌 권리 확보(2027년 1분기 클로징)",
+          "url": "https://f2g.com/press-release/f2g-to-be-acquired-by-shionogi/"
+        },
+        {
+          "kind": "딜",
+          "tag": "상업화",
+          "text": "사이토키네틱스 ↔ 메디슨, 폐색성 비대성 심근병증 'MYQORZO'(아피캄텐) 'Fourth Territory' 독점 상업화 — 선급 1억 달러 + 마일스톤 최대 4.85억 달러 + 순매출 로열티",
+          "url": "https://ir.cytokinetics.com/press-releases/press-release-details/2026/Cytokinetics-and-Medison-Announce-Transformative-Commercialization-Collaboration-to-Bring-MYQORZO-aficamten-to-Patients-Across-Global-Markets/default.aspx"
+        },
+        {
+          "kind": "딜",
+          "tag": "L/O",
+          "text": "일라이 릴리 → 코라 테라퓨틱스, 뇌투과성 공유결합 이중변이 IDH1/IDH2 저해제 '크렐로시데닙(LY3410738)' 글로벌 개발·상업화 독점 이전(금액 비공개, IDH 변이 교종 선도)",
+          "url": "https://www.kirkland.com/news/press-release/2026/12/kirkland-advises-lilly-on-exclusive-license-of-worldwide-rights-to-crelosidenib"
+        },
+        {
+          "kind": "딜",
+          "tag": "국내",
+          "text": "메디포스트, 자회사 이뮤니크 흡수합병(합병기일 2027-02-11) — PRIME-NK·IMMUNOKINE·AUTO-Treg 내재화, '카티스템' 일본 2027년 1분기 품목허가 신청·미국 3상 600→300명 축소"
+        },
+        {
+          "kind": "학회",
+          "tag": "유방암",
+          "text": "SABCS 2026 PATINA(RF1-6) — HR+/HER2+ 진행성 유방암 항HER2+내분비 유지요법에 팔보시클립 추가, mPFS 44.3 vs 29.8개월(HR 0.74, p=0.01)"
+        },
+        {
+          "kind": "학회",
+          "tag": "유방암",
+          "text": "DESTINY-Breast11 ctDNA 탐색분석 — 고위험 HER2+ 조기 유방암 수술 전 T-DXd→THP가 ddAC→THP 대비 빠른 ctDNA 소실 67.9% vs 44.3%"
+        },
+        {
+          "kind": "학회",
+          "tag": "HER2",
+          "text": "ARIADNE(n=117) — HER2-enriched 조기 유방암 pCR이 TCHP 77.3% vs T-DXd 51.2%, 표준 화학+이중항체 병용의 우위 재확인"
+        },
+        {
+          "kind": "학회",
+          "tag": "ADC",
+          "text": "ASCENT-07·KEYNOTE-B49 — HR+/HER2- 진행성 유방암 OS 개선 실패: 트로델비 mOS 31.0 vs 27.1개월(HR 0.88, p=0.283), 키트루다+화학 최종 OS HR 1.04"
+        },
+        {
+          "kind": "학회",
+          "tag": "경구SERD",
+          "text": "SABCS 2026 — 로슈·제넨텍 경구 SERD 'Wilserdly'(기레데스트란트) 아베마시클립 병용 중단율 5%·evERA ESR1 변이 ctDNA 감소 / 아닉사 α-락트알부민 TNBC 예방백신 1상 74% 항원 특이 면역반응"
+        },
         {
           "kind": "규제",
           "tag": "ADC",
