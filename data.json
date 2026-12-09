@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09",
-  "updatedLabel": "12월 9일 수요일",
+  "updated": "2026-12-10",
+  "updatedLabel": "12월 10일 목요일",
   "status": {
     "label": "피히클 출근 중",
     "state": "working"
@@ -345,7 +345,9 @@
         "facts": [
           "AAV 승인 제품: Luxturna · Zolgensma · Hemgenix · Elevidys · Itvisma",
           "국내 첫 CAR-T 허가: 림카토주 (2026.4.29, 식약처)",
-          "국내 축: 큐로셀 · 에스티팜 · 진원생명과학 · 글루진테라퓨틱스"
+          "국내 축: 큐로셀 · 에스티팜 · 진원생명과학 · 글루진테라퓨틱스",
+          "siRNA 플랫폼 딜: 소비↔리보, 선급 1억 달러·프로그램 6+4개 최대 44억 달러 — 임상 1상/IND까지 개발사가 비용 부담하는 옵션 구조",
+          "국내 첨단재생의료 1호 투여: 바이젠셀 VT-EBV-N(EBV 양성 NK/T세포 림프종, 2상 2년 DFS 95%) — 조건부 품목허가 병행"
         ],
         "figures": [
           {
@@ -432,7 +434,9 @@
           "DLL3 ADC 최전선: 자이랩 Zoci(ZL-1310) 폐외 신경내분비암 FDA BTD(2026-12-07, ORR 39.0%·ILD 1.5%) vs 암젠 타를라타맙(DLL3×CD3, SCLC 승인)",
           "ASH 2026 LBA: 화이자 엘라나타맙 MagnetisMM-32(mPFS HR 0.41) · 로슈 모수네투주맙 CELESTIMO(HR 0.70) / SABCS 2026 항서 트라스투주맙 레제테칸(HR 0.23·ILD 1.7%)",
           "SABCS 2026 Day1: PATINA 팔보시클립 병용 mPFS 44.3 vs 29.8개월(HR 0.74) · ARIADNE TCHP pCR 77.3% vs T-DXd 51.2% · ASCENT-07·KEYNOTE-B49는 OS 미달",
-          "SLE 생물학적제제 3번째: 로슈 Gazyva(오비누투주맙) FDA SLE 승인 — ALLEGORY SRI-4 76.7% vs 53.5%, 첫해 4회 후 연 2회 유지"
+          "SLE 생물학적제제 3번째: 로슈 Gazyva(오비누투주맙) FDA SLE 승인 — ALLEGORY SRI-4 76.7% vs 53.5%, 첫해 4회 후 연 2회 유지",
+          "SABCS 2026 Day2 1차 TNBC: sac-TMT mPFS 12.1 vs 6.0개월(위험 59%↓·ORR 68.9%) — 트로델비(위험 38%↓)·다토-DXd(43%↓)보다 PFS 이득 크고 3등급 설사 0.3%, 대신 구내염 72%·안구 표면 이상반응 31.5% 관리가 관건",
+          "바이오시밀러 동시 승인 러시: FDA가 알보텍·테바 골리무맙·애플리버셉트 3종(2026-12-09)과 데노수맙 2종을 잇달아 승인 — 애플리버셉트는 상호교환성, 데노수맙은 닥터레디스의 첫 자체 상업화"
         ],
         "figures": [
           {
@@ -549,7 +553,8 @@
         "facts": [
           "rentosertib(INS018_055): Nature Medicine 2025년 2a상 → 3상 GENESIS-IPF-3 첫 환자 투여(2026.9)",
           "AI는 상관관계를 학습한다 — 결국 wet-lab과 임상에서 검증돼야 한다",
-          "국내 축: 온코크로스 등 타깃 발굴, 루닛·뷰노는 AI 진단"
+          "국내 축: 온코크로스 등 타깃 발굴, 루닛·뷰노는 AI 진단",
+          "AI 병리 선별: SABCS 2026 TAILORx CTX 모델, Oncotype DX 중간위험군에서 항암 추가 이득 환자 선별 C-index 0.74 vs 0.65"
         ],
         "figures": [
           {
@@ -567,9 +572,93 @@
       }
     ],
     "daily": {
-      "label": "2026-12-09 (수) 07:00 업데이트",
+      "label": "2026-12-10 (목) 07:00 업데이트",
       "note": "매일 아침 7시, 새로 확인된 논문·규제·임상·딜만 한 줄씩 쌓입니다.",
       "items": [
+        {
+          "kind": "규제",
+          "tag": "바이오시밀러",
+          "text": "FDA, 알보텍·테바 바이오시밀러 3종 동시 승인 — 골리무맙 'Gomosdi'(SC)·'Gomosdi Vici'(IV, 심포니·심포니아리아) + 애플리버셉트 'Jyelei'(아일리아 2mg 상호교환성), 테바가 미국 독점 판매. Jyelei는 특허 합의로 2026년 4분기 미국 출시 예정",
+          "url": "https://www.centerforbiosimilars.com/view/fda-clears-simponi-simponi-aria-and-eylea-biosimilars"
+        },
+        {
+          "kind": "규제",
+          "tag": "바이오시밀러",
+          "text": "FDA, 닥터레디스·알보텍 데노수맙 바이오시밀러 2종 'SYBDENSI'·'FIDONCY' 승인 — 프롤리아(60mg PFS)·엑스지바(120mg 바이알) 대응, 닥터레디스가 미국 자체 인프라로 직접 판매하는 첫 바이오시밀러",
+          "url": "https://www.biopharmaboardroom.com/news/41/5516/dr-reddys-secures-us-fda-approval-for-prolia-and-xgeva-biosimilars.html"
+        },
+        {
+          "kind": "규제",
+          "tag": "국내 허가",
+          "text": "식약처, 현대약품 경구용 임신중지약 '미프지미소정' 국내 첫 품목허가 — 미페프리스톤 200mg 1정 + 미소프로스톨 200μg 4정 콤비팩(영국 라인파마 국내 판권), 임신 63일 이내 사용·내년 1분기 유통·복용 후 최대 3시간 의료기관 관찰 조건",
+          "url": "https://www.yna.co.kr/view/AKR20261209074300017"
+        },
+        {
+          "kind": "임상",
+          "tag": "세포치료",
+          "text": "바이젠셀 'VT-EBV-N', 국내 1호 첨단재생의료 치료계획 승인 기반 EBV 양성 NK/T세포 림프종 환자 첫 투여(자체 GMP '브이셀센터' 생산) — 2상 2년 DFS 95%(대조 77.58%)·4년 OS 100%, 조건부 품목허가 병행",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02594486645676880"
+        },
+        {
+          "kind": "규제",
+          "tag": "국내",
+          "text": "'레코플라본'(아주약품·지엘팜텍 공동개발 안구건조증 치료제) 공동개발 신약 지위 논란 — 후기 임상 주도 라티카(국내 44호 신약) vs 초기 1·2상 레코듀(자료제출의약품)로 갈리며 초기 개발 기여도 반영 기준 개선 요구",
+          "url": "https://biz.chosun.com/science-chosun/bio/2026/12/09/ADFMSGNHAVE7FLLQIPPLE5EF3E/"
+        },
+        {
+          "kind": "딜",
+          "tag": "RNAi",
+          "text": "소비, 중국 리보·리보큐어 siRNA 플랫폼 6개(추가 4개 지명권) 옵션·라이선스 — 선급 1억 달러, 6개 최대 27억·10개 최대 44억 달러(+로열티). 리보가 1상 완료/IND까지 비용 부담 후 소비가 옵트인하는 리스크 분산형 옵션 딜",
+          "url": "https://www.prnewswire.com/news-releases/sobi-enters-strategic-partnership-with-ribo-with-usd-100-million-upfront-to-advance-six-sirna-programmes-in-haematology-nephrology-and-cardiometabolic-diseases-302962466.html"
+        },
+        {
+          "kind": "딜",
+          "tag": "M&A",
+          "text": "로슈, 프로젠토스 테라퓨틱스 인수 최대 14.5억 달러(약 1.9조 원) — 경구 OPC 분화 유도 수초 재생제 'PRO-1562'(Phase 1, 2026-11 첫 투여), 오크레부스·페네브루티닙의 염증 억제에 이어 재수초화 축 선점",
+          "url": "https://www.fiercebiotech.com/biotech/roche-adds-ms-ledger-145b-early-stage-progentos-buy"
+        },
+        {
+          "kind": "딜",
+          "tag": "바이오시밀러",
+          "text": "자이더스, 폴파마 'PB019'(구셀쿠맙·트렘피아 바이오시밀러 후보) 미국·캐나다 독점 상업화 권리 확보 — 개발·생산 폴파마, 상업화 자이더스 구조",
+          "url": "https://www.prnewswire.com/news-releases/zydus-and-polpharma-biologics-sign-exclusive-license-supply-and-commercialization-agreement-for-proposed-guselkumab-biosimilar-in-the-us-and-canada-302962108.html"
+        },
+        {
+          "kind": "학회",
+          "tag": "ADC",
+          "text": "SABCS 2026 OptiTROP-Breast03(sac-TMT vs 화학요법, 1차 전이성 TNBC, NEJM 동시 게재) — mPFS 12.1 vs 6.0개월(진행·사망 위험 59%↓), ORR 68.9% vs 51.9%, 3등급 이상 설사 0.3%(전체 8%)·구내염 12%. 중국 단일국가·뇌전이 제외 한계",
+          "url": "https://www.ascopost.com/articles/2026/12-december/sabcs-2026-first-line-sacituzumab-tirumotecan-outperforms-chemotherapy-for-advanced-triple-negative-breast-cancer/"
+        },
+        {
+          "kind": "학회",
+          "tag": "뇌전이",
+          "text": "SABCS 2026 TUXEDO-2(다토포타맙 데룩스테칸, TNBC 뇌전이 2상) — 두개내 ORR 42.9%(CR 1·PR 5), 두개내 CBR 57.1%, mPFS 3.5·mOS 12.3개월로 사전 유효성 기준 상회",
+          "url": "https://oncodaily.com/breast-oncology/tuxedo-2"
+        },
+        {
+          "kind": "학회",
+          "tag": "AI 병리",
+          "text": "SABCS 2026 TAILORx AI 병리 모델(CTX-prognostic/CTX-benefit) — 6,735장 디지털 병리 슬라이드로 Oncotype DX 중간위험군(4,515명) 내 항암화학요법 추가 이득 환자 선별, C-index 0.74 vs 0.65(p<0.001)",
+          "url": "https://ascopost.com/articles/2026/12-december/sabcs-2026-new-ai-model-improves-prognostication-for-patients-with-intermediate-risk-hr-her2-breast-cancer/"
+        },
+        {
+          "kind": "학회",
+          "tag": "HER2",
+          "text": "SABCS 2026 I-SPY2.2 — HER2 이중항체 자니다타맙 단독 블록 A pCR 23%로 목표 40% 미달, 전체 전략 pCR 41% vs 대조군 59%",
+          "url": "https://oncodaily.com/breast-oncology/i-spy2-2"
+        },
+        {
+          "kind": "임상",
+          "tag": "ADC",
+          "text": "sac-TMT(sacituzumab tirumotecan) 글로벌 3상 3건 모집 중 — TroFuse-011(NCT06841354, 1차 TNBC, 목표 1,000명)·MK-2870-012(NCT06393374, non-pCR 보조, 1,530명)·MK-2870-032(NCT06966700, 고위험 조기 TNBC, 2,400명)",
+          "url": "https://clinicaltrials.gov/study/NCT06841354"
+        },
+        {
+          "kind": "임상",
+          "tag": "재수초화",
+          "text": "PRO-1562 Phase 1/2a(NCT07826689) 모집 중 — 재발성 MS+만성 시신경병증에서 월 1회 경구 6개월, 1차 지표 VEP P100 잠복기·뇌 MRI 미엘린, 목표 160명, 1차 완료 2028-12-01",
+          "url": "https://clinicaltrials.gov/study/NCT07826689"
+        },
         {
           "kind": "규제",
           "tag": "BTK",
