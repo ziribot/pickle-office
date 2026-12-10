@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10",
-  "updatedLabel": "12월 10일 목요일",
+  "updated": "2026-12-11",
+  "updatedLabel": "12월 11일 금요일",
   "status": {
     "label": "피히클 출근 중",
     "state": "working"
@@ -436,7 +436,8 @@
           "SABCS 2026 Day1: PATINA 팔보시클립 병용 mPFS 44.3 vs 29.8개월(HR 0.74) · ARIADNE TCHP pCR 77.3% vs T-DXd 51.2% · ASCENT-07·KEYNOTE-B49는 OS 미달",
           "SLE 생물학적제제 3번째: 로슈 Gazyva(오비누투주맙) FDA SLE 승인 — ALLEGORY SRI-4 76.7% vs 53.5%, 첫해 4회 후 연 2회 유지",
           "SABCS 2026 Day2 1차 TNBC: sac-TMT mPFS 12.1 vs 6.0개월(위험 59%↓·ORR 68.9%) — 트로델비(위험 38%↓)·다토-DXd(43%↓)보다 PFS 이득 크고 3등급 설사 0.3%, 대신 구내염 72%·안구 표면 이상반응 31.5% 관리가 관건",
-          "바이오시밀러 동시 승인 러시: FDA가 알보텍·테바 골리무맙·애플리버셉트 3종(2026-12-09)과 데노수맙 2종을 잇달아 승인 — 애플리버셉트는 상호교환성, 데노수맙은 닥터레디스의 첫 자체 상업화"
+          "바이오시밀러 동시 승인 러시: FDA가 알보텍·테바 골리무맙·애플리버셉트 3종(2026-12-09)과 데노수맙 2종을 잇달아 승인 — 애플리버셉트는 상호교환성, 데노수맙은 닥터레디스의 첫 자체 상업화",
+          "J&J 이중항체 2종 조기 차수 확대: Tecvayli 단독 1~3차(MajesTEC-9 18개월 PFS 69.8% vs 26.9%) · Talvey 병용(MonumenTAL-3 HR 0.28, 24개월 PFS 81.3%)"
         ],
         "figures": [
           {
@@ -498,7 +499,9 @@
           "국내 톡신: 15개사 19품목, 미국·중국 수출이 성장축 (나보타 3Q26 1,163억 원)",
           "국내 스킨부스터 시장: 2024년 8,770만 달러 → 2030년 2.13억 달러 전망",
           "2025년 허가: DTx 10건 · AI 의료기기 153건",
-          "안과 서방형 임플란트: 오큘러스 AXPAXLI(아시티닙 유리체내 하이드로겔) FDA Fast Track·505(b)(2) 순차 NDA 개시(2026-12-08)"
+          "안과 서방형 임플란트: 오큘러스 AXPAXLI(아시티닙 유리체내 하이드로겔) FDA Fast Track·505(b)(2) 순차 NDA 개시(2026-12-08)",
+          "종근당바이오 티엠버스, 인도네시아 BPOM 첫 해외 허가 — HSA-Free 보툴리눔 톡신, 세계 최초 할랄 인증(2025)",
+          "식약처 체외진단의료기기 고시 개정 시행(2026-12-10): WHO PQ 임상자료 인정·1등급 장비 원재료 기재 면제"
         ],
         "figures": [
           {
@@ -572,9 +575,93 @@
       }
     ],
     "daily": {
-      "label": "2026-12-10 (목) 07:00 업데이트",
+      "label": "2026-12-11 (금) 07:00 업데이트",
       "note": "매일 아침 7시, 새로 확인된 논문·규제·임상·딜만 한 줄씩 쌓입니다.",
       "items": [
+        {
+          "kind": "규제",
+          "tag": "다발성골수종",
+          "text": "FDA, J&J 'Tecvayli'(텍리스트아맙)를 1~3차 선행치료 후 단독요법으로 적응증 확대 — 3상 MajesTEC-9(n=614) 18개월 PFS 69.8% vs 26.9%(대조 PVd/Kd), 질병 진행·사망 위험 71% 감소, 18개월 OS 79.2% vs 68.6%",
+          "url": "https://www.fiercepharma.com/pharma/fda-approves-tecvayli-monotherapy-early-line-multiple-myeloma-jj-eyes-15b-trispecific"
+        },
+        {
+          "kind": "규제",
+          "tag": "다발성골수종",
+          "text": "FDA, 'Talvey'(탈케타맙) 1차 이상 선행치료 후 다잘렉스 파스프로(±포말리스트) 병용 승인 + 5차 이상 단독 가속승인을 정식 승인으로 전환 — MonumenTAL-3(n=864) HR 0.28(진행·사망 위험 72%↓), 24개월 PFS 81.3%·77.6% vs 51.2%",
+          "url": "https://www.onclive.com/view/fda-approves-talquetamab-based-combinations-for-r-r-myeloma"
+        },
+        {
+          "kind": "규제",
+          "tag": "방사성의약품",
+          "text": "식약처, 셀비온 '포큐보타이드'(177Lu-DGUL) 조건부 품목허가 보완자료 요구에 대응 중 — mCRPC PSMA 표적 방사성의약품, 2상 ORR 35.9%(전립선암 특화 기준 54.4%), 확증 3상(n=150) IND 승인·비급여 출시와 국내 자체 생산 병행",
+          "url": "https://kr.investing.com/news/stock-market-news/article-2205523"
+        },
+        {
+          "kind": "규제",
+          "tag": "체외진단",
+          "text": "식약처, 체외진단의료기기 고시 개정 시행(12/10) — 해외 풍토병 진단기기의 WHO 사전적격성평가(PQ) 임상자료 인정, 1등급 체외진단장비 원재료 기재 면제, 공중보건 위기 시 판매업 신고 면제 대상을 진단시약 전반으로 확대",
+          "url": "https://www.yna.co.kr/view/AKR20261210161200017?section=industry%2Fall"
+        },
+        {
+          "kind": "규제",
+          "tag": "톡신",
+          "text": "종근당바이오 '티엠버스(TYEMVERS)', 인도네시아 BPOM 첫 해외 허가 — 사람혈청알부민 배제(HSA-Free) A형 보툴리눔 톡신(미간주름 개선), 세계 최초 할랄 인증(BPJPH 2025) 획득 제품으로 무슬림 최대 시장 진입",
+          "url": "https://betanews.net/article/view/beta202612100154"
+        },
+        {
+          "kind": "딜",
+          "tag": "M&A",
+          "text": "BMS, 할리아 테라퓨틱스 인수 — 선금 현금 18억 달러 + 상업화 마일스톤(CVR). 경구 알로스테릭 NEK7 저해제 '오피르노플라스트'(HT-6184)로 NLRP3 인플라마좀 조립을 차단해 저위험 골수이형성증후군 빈혈 공략, FDA 희귀의약품 지정(2025-10)·Fast Track(2026-06), 비상장사라 물질특허 만료는 미공개",
+          "url": "https://news.bms.com/news/corporate-financial/2026/Bristol-Myers-Squibb-to-Acquire-Halia-Therapeutics/default.aspx"
+        },
+        {
+          "kind": "딜",
+          "tag": "라이선스",
+          "text": "키닉사 ↔ AC이뮨, 경구 뇌투과 NLRP3 저해제 'KPL-630'(구 ACI-19764)과 전임상 물질의 전 적응증 글로벌 독점 라이선스 — 선급 5,640만 달러 + 단기 마일스톤 1,230만 + 개발·허가·매출 마일스톤 최대 8억 1,800만 달러 + 최대 10% 로열티",
+          "url": "https://ir.acimmune.com/news-releases/news-release-details/ac-immune-announces-exclusive-global-licensing-agreement-kiniksa"
+        },
+        {
+          "kind": "시장",
+          "tag": "국내",
+          "text": "한국보건산업진흥원 2027년 전망 — 의약품 수출 130억 달러(+8.2%), 바이오헬스 전체 388억 달러(+15.1%). 바이오의약품 82.2억 달러(의약품 수출의 63.3%)·보툴리눔 톡신(+17.4%)이 견인, 미국 현지생산 전환과 2027년 4월 바이오시밀러 관세 재검토가 변수",
+          "url": "https://biz.heraldcorp.com/article/10965673"
+        },
+        {
+          "kind": "딜",
+          "tag": "오픈이노베이션",
+          "text": "국내 CDMO ↔ 자이스코리아 MOU(12/10) — 'K-바이오 오픈이노베이션센터' 내 자이스 이미징 센터를 조성해 바이오·벤처 R&D를 협력하는 구조",
+          "url": "https://www.yna.co.kr/view/AKR20261210161200017?section=industry%2Fall"
+        },
+        {
+          "kind": "특허",
+          "tag": "다발성골수종",
+          "text": "텍리스트아맙 미국 물질특허 US 10,072,088 명목 만료 2035-08-17(PTE 70일 반영, J&J 2026년 표 기준 2036년) · 용도특허 US 12,098,210 만료 2041-11-03 — 2035~2036년 물질특허 만료와 2041년 용도특허 사이에서 바이오시밀러 합의 시점이 정해질 전망",
+          "url": "https://s203.q4cdn.com/636242992/files/pipeline-tables/2026-Patent-Table-FINAL.pdf"
+        },
+        {
+          "kind": "논문",
+          "tag": "다발성골수종",
+          "text": "MajesTEC-3(NCT05083169, 1~3차 선행치료 RRMM 587명) NEJM 2025-12-09 — 텍리스트아맙+다잘렉스 병용 36개월 PFS 83.4% vs 29.7%(HR 0.17), ≥CR 81.8% vs 32.1%, 36개월 OS 83.3% vs 65.0%",
+          "url": "https://doi.org/10.1056/nejmoa2514663"
+        },
+        {
+          "kind": "임상",
+          "tag": "다발성골수종",
+          "text": "MajesTEC-9(NCT05572515) 등록 완료 — 3상 614명, Active not recruiting, 1차 완료 2025-10-13 달성·최종 완료 2031-08-31, 24개국 211개 기관",
+          "url": "https://clinicaltrials.gov/study/NCT05572515"
+        },
+        {
+          "kind": "학회",
+          "tag": "골수이형성",
+          "text": "'오피르노플라스트' 2a상 전체(n=37, 평가가능 30명) — 전체 혈액학적 개선 67%(적혈구 63%·혈소판 60%·호중구 60% 다계열), 수혈의존 56%가 8주 이상 수혈 독립, 비수혈의존 75% 적혈구 개선(Hb +4.6 g/dL), 3등급 이상 이상반응 5.4%·중대 이상반응 0건",
+          "url": "https://doi.org/10.1182/blood-2025-5622"
+        },
+        {
+          "kind": "임상",
+          "tag": "골수이형성",
+          "text": "오피르노플라스트 2b상 용량최적화(NCT07738510) — Not yet recruiting, 적혈구 수혈의존 LR-MDS 목표 70명, 1차 지표 16주 연속 수혈 독립 비율, 예상 1차 완료 2028-10-01",
+          "url": "https://clinicaltrials.gov/study/NCT07738510"
+        },
         {
           "kind": "규제",
           "tag": "바이오시밀러",
