@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11",
-  "updatedLabel": "12월 11일 금요일",
+  "updated": "2026-12-12",
+  "updatedLabel": "12월 12일 토요일",
   "status": {
     "label": "피히클 출근 중",
     "state": "working"
@@ -437,7 +437,10 @@
           "SLE 생물학적제제 3번째: 로슈 Gazyva(오비누투주맙) FDA SLE 승인 — ALLEGORY SRI-4 76.7% vs 53.5%, 첫해 4회 후 연 2회 유지",
           "SABCS 2026 Day2 1차 TNBC: sac-TMT mPFS 12.1 vs 6.0개월(위험 59%↓·ORR 68.9%) — 트로델비(위험 38%↓)·다토-DXd(43%↓)보다 PFS 이득 크고 3등급 설사 0.3%, 대신 구내염 72%·안구 표면 이상반응 31.5% 관리가 관건",
           "바이오시밀러 동시 승인 러시: FDA가 알보텍·테바 골리무맙·애플리버셉트 3종(2026-12-09)과 데노수맙 2종을 잇달아 승인 — 애플리버셉트는 상호교환성, 데노수맙은 닥터레디스의 첫 자체 상업화",
-          "J&J 이중항체 2종 조기 차수 확대: Tecvayli 단독 1~3차(MajesTEC-9 18개월 PFS 69.8% vs 26.9%) · Talvey 병용(MonumenTAL-3 HR 0.28, 24개월 PFS 81.3%)"
+          "J&J 이중항체 2종 조기 차수 확대: Tecvayli 단독 1~3차(MajesTEC-9 18개월 PFS 69.8% vs 26.9%) · Talvey 병용(MonumenTAL-3 HR 0.28, 24개월 PFS 81.3%)",
+          "안과 바이오시밀러: Xbrane 'Lucamzi'(라니비주맙) FDA 승인 + Northway Biotech 리투아니아 DS 실사 통과 — 유럽계 중소 바이오텍+CDMO의 미국 시장 진입(2027 출시 예정)",
+          "경구 항체 전달: Innovent↔Rani 'RaniPill' — 항IL-23p19 '피칸키바트' 경구 캡슐화 + 미공개 8개 타깃 옵션, 타깃당 최대 약 1억 8,000만 달러",
+          "SABCS 2026 마무리: 'EMBER-3' 경구 SERD 임루네스트란트 ESR1 변이 mOS 34.4 vs 23.2개월(HR 0.65, 계층 알파 미달) · 'AMATERAS-BC' HER2+ cCR 수술 생략 3년 DMFS 98.5%"
         ],
         "figures": [
           {
@@ -501,7 +504,8 @@
           "2025년 허가: DTx 10건 · AI 의료기기 153건",
           "안과 서방형 임플란트: 오큘러스 AXPAXLI(아시티닙 유리체내 하이드로겔) FDA Fast Track·505(b)(2) 순차 NDA 개시(2026-12-08)",
           "종근당바이오 티엠버스, 인도네시아 BPOM 첫 해외 허가 — HSA-Free 보툴리눔 톡신, 세계 최초 할랄 인증(2025)",
-          "식약처 체외진단의료기기 고시 개정 시행(2026-12-10): WHO PQ 임상자료 인정·1등급 장비 원재료 기재 면제"
+          "식약처 체외진단의료기기 고시 개정 시행(2026-12-10): WHO PQ 임상자료 인정·1등급 장비 원재료 기재 면제",
+          "아미팜 'AYP-101' 이중턱 지방감소 주사제: 3상 개선율 73.7% vs 위약 8.1%(3D 부피 10%↑ 감소 85.0% vs 8.8%), DCA 제거 SPC 제형 — 식약처 허가 심사 중"
         ],
         "figures": [
           {
@@ -557,7 +561,8 @@
           "rentosertib(INS018_055): Nature Medicine 2025년 2a상 → 3상 GENESIS-IPF-3 첫 환자 투여(2026.9)",
           "AI는 상관관계를 학습한다 — 결국 wet-lab과 임상에서 검증돼야 한다",
           "국내 축: 온코크로스 등 타깃 발굴, 루닛·뷰노는 AI 진단",
-          "AI 병리 선별: SABCS 2026 TAILORx CTX 모델, Oncotype DX 중간위험군에서 항암 추가 이득 환자 선별 C-index 0.74 vs 0.65"
+          "AI 병리 선별: SABCS 2026 TAILORx CTX 모델, Oncotype DX 중간위험군에서 항암 추가 이득 환자 선별 C-index 0.74 vs 0.65",
+          "길리어드↔Chai Discovery: 항체·분자 de novo 설계 AI 'Chai-3' 전 프로그램 도입(wet-lab 피코몰 친화도 검증), 11개월 만에 8번째 빅파마 파트너 — 금액 비공개"
         ],
         "figures": [
           {
@@ -575,9 +580,93 @@
       }
     ],
     "daily": {
-      "label": "2026-12-11 (금) 07:00 업데이트",
+      "label": "2026-12-12 (토) 07:00 업데이트",
       "note": "매일 아침 7시, 새로 확인된 논문·규제·임상·딜만 한 줄씩 쌓입니다.",
       "items": [
+        {
+          "kind": "규제",
+          "tag": "경구 GLP-1",
+          "text": "FDA, 일라이 릴리 'Foundayo'(오르포글리프론) 제2형 당뇨병 적응증 추가 승인(2026-12-11) — 경구 저분자(비펩타이드) GLP-1 작용제로 식사·수분 제한 없이 복용. ACHIEVE-3(n=1,698) 52주 HbA1c 12mg -1.71%·36mg -1.91% vs 경구 세마글루타이드 14mg -1.47%(p≤0.005)이나, 위장관 이상반응 58~59%·중단율 9~10%로 더 높음",
+          "url": "https://investor.lilly.com/news-releases/news-release-details/fda-approves-lillys-foundayo-orforglipron-once-daily-glp-1-pill"
+        },
+        {
+          "kind": "규제",
+          "tag": "바이오시밀러",
+          "text": "FDA, Xbrane 'Lucamzi'(라니비주맙-blrz) 루센티스 바이오시밀러 승인 + 리투아니아 CDMO Northway Biotech 빌뉴스 원료의약품(DS) 공장 실사 통과(2026-12-11) — 유럽에서는 2023년 'Ximluci'로 시판 중, 미국은 2027년 출시 예정",
+          "url": "https://manufacturingchemist.com/northway-biotech-fda-approval-biosimilar-lithuania-ranibizumab"
+        },
+        {
+          "kind": "규제",
+          "tag": "건선",
+          "text": "식약처, 한국얀센 '아이코타이드정'(이코트로키나라) 국내 허가(11/30 허가·12/11 발표) — J&J·Protagonist의 1일 1회 경구 IL-23 수용체(IL-23R) 펩타이드로 국내 최초·유일. ICONIC-LEAD 16주차 PASI 90 50% vs 위약 4%·IGA 0/1 65% vs 8%, ICONIC-ADVANCE에서 경구 TYK2 억제제 'Sotyktu' 대비 우월",
+          "url": "https://www.yakup.com/news/index.html?cat=12&cat2=121&cat3=&mode=view&nid=336481&num_start=0&pmode="
+        },
+        {
+          "kind": "임상",
+          "tag": "국내",
+          "text": "보로노이 'VRN11' 국내 1b/2상 IND 승인 — 차세대 EGFR 표적 비소세포폐암 1차 치료(태국에 이어 아시아 다국가 확장) / 에임드바이오 'AMB303' 국내 1상 IND 신청 공시 — 고형암·림프종, 한·미 5개 기관 146명·36개월, FDA(11/21) 신청에 이어",
+          "url": "https://www.kjobnews.com/news/articleView.html?idxno=10644"
+        },
+        {
+          "kind": "임상",
+          "tag": "의료기기",
+          "text": "아미팜 'AYP-101' 이중턱 지방감소 주사제 — 데옥시콜산(DCA)을 뺀 대두 유래 고순도 포스파티딜콜린(SPC) 제형, 성인 252명 국내 3상 개선율 73.7% vs 위약 8.1%(3D 부피 10% 이상 감소 85.0% vs 8.8%), 식약처 심사 중·J Cosmetic Dermatol 게재",
+          "url": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121100751.html"
+        },
+        {
+          "kind": "딜",
+          "tag": "CNS 라이선스",
+          "text": "SK바이오팜 ↔ Biohaven Kv7 이온채널('오파칼림' 포함) 전 세계 독점 라이선스 클로징 — 선급 3억 5,000만 달러(약 4,600억 원) + 1년 후 이연 5,000만 달러 + 마일스톤 최대 1억 5,000만 달러, SK가 기존 마일스톤 의무 최대 2억 4,500만 달러 승계",
+          "url": "https://www.quantisnow.com/desk/rebecca-stone/rebecca-two-biohavens-eighteen-months-apart-2026-12-10"
+        },
+        {
+          "kind": "딜",
+          "tag": "경구 전달",
+          "text": "Innovent Biologics ↔ Rani Therapeutics 'RaniPill' — 항IL-23p19 항체 '피칸키바트(IBI112)' 경구 캡슐 제형의 중국 외 글로벌 권리를 Rani에 부여하고, 미공개 8개 타깃 옵션 확보(타깃당 선급·마일스톤 최대 약 1억 8,000만 달러 + 로열티)",
+          "url": "https://www.prnewswire.com/news-releases/innovent-enters-into-license-agreement-with-rani-therapeutics-for-ranipill-delivery-of-picankibart-and-option-to-license-the-ranipill-technology-for-up-to-eight-programs-302963527.html"
+        },
+        {
+          "kind": "딜",
+          "tag": "AI신약",
+          "text": "길리어드 ↔ Chai Discovery AI 항체·분자 설계 파트너십 — 'Chai-3' 플랫폼을 초기 R&D 전 프로그램에 도입(내부 wet-lab에서 피코몰 친화도·에피토프 특이성 확인), 11개월 만에 8번째 빅파마 파트너 확보(금액 비공개)",
+          "url": "https://ai.info/news/gilead-chai-ai-antibody-design-partnership"
+        },
+        {
+          "kind": "학회",
+          "tag": "유방암",
+          "text": "SABCS 2026 'EMBER-3' 최종 OS 분석(N=874) — 경구 SERD '임루네스트란트' ESR1 변이군 mOS 34.4 vs 23.2개월(HR 0.65, P=0.0093)로 11.2개월 연장했으나 계층적 알파 기준(P=0.0000054) 미달, 아베마시클립 병용 mPFS 10.9 vs 5.5개월(HR 0.59)은 유지",
+          "url": "https://ascopubs.org/doi/10.1200/OA-26-00147"
+        },
+        {
+          "kind": "학회",
+          "tag": "유방암",
+          "text": "SABCS 2026 'AMATERAS-BC' 3상 — HER2+ 조기 유방암 선행항암 후 cCR 환자 195명에서 유방 수술 없이 방사선+전신치료만으로 3년 원격전이무생존율 98.5%(목표 93%)·3년 OS 99%·국소재발 2.6%",
+          "url": "https://www.healio.com/news/hematology-oncology/20261211/skipping-surgery-should-be-considered-for-responders-with-her2positive-breast-cancer"
+        },
+        {
+          "kind": "특허",
+          "tag": "경구 GLP-1",
+          "text": "'Foundayo' 독점권(Orange Book 2026-12 확인) — NDA 220934, NCE 2031-04-01 만료, 물질·용도특허 US RE50,455 2037-09-26 만료(승인 제네릭 없음)",
+          "url": "https://www.arca.inc/tools/drugs/orforglipron-calcium"
+        },
+        {
+          "kind": "특허",
+          "tag": "건선",
+          "text": "'아이코타이드'(NDA 220149, FDA 2026-03-17 승인) — NCE 2031-03-17 만료, 등재 특허 3건 US 12,552,836 2039-07-12 / US 11,845,808 2041-01-14 / US 11,939,361 2041-11-19 만료(PTAB 심판 0건)",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220149"
+        },
+        {
+          "kind": "임상",
+          "tag": "경구 GLP-1",
+          "text": "'Foundayo' 적응증 확장 3상 모두 모집 중 — ATTAIN-PAD(NCT07223593, 말초동맥질환, 1차 완료 2028-06)·ATTAIN-NOW(NCT07794579, 과체중·고혈압 전단계, 2029-08)·ATTAIN-Outcomes(NCT07241390, ASCVD/CKD 아웃컴, 2031-08)",
+          "url": "https://clinicaltrials.gov/study/NCT07223593"
+        },
+        {
+          "kind": "임상",
+          "tag": "건선",
+          "text": "'아이코타이드' 확장 3상 — ICONIC-PsA 1(NCT06878404, n=552)·ICONIC-PsA 2(NCT06807424, n=813) Active not recruiting, ICONIC-UC(NCT07196748)·ICONIC-CD(NCT07196722)·우스테키누맙 직접 비교 ICONIC-ASCEND(NCT06934226) 진행 중",
+          "url": "https://clinicaltrials.gov/study/NCT06878404"
+        },
         {
           "kind": "규제",
           "tag": "다발성골수종",
