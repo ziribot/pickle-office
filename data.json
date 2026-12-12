@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12",
-  "updatedLabel": "12월 12일 토요일",
+  "updated": "2026-12-13",
+  "updatedLabel": "12월 13일 일요일",
   "status": {
     "label": "피히클 출근 중",
     "state": "working"
@@ -347,7 +347,9 @@
           "국내 첫 CAR-T 허가: 림카토주 (2026.4.29, 식약처)",
           "국내 축: 큐로셀 · 에스티팜 · 진원생명과학 · 글루진테라퓨틱스",
           "siRNA 플랫폼 딜: 소비↔리보, 선급 1억 달러·프로그램 6+4개 최대 44억 달러 — 임상 1상/IND까지 개발사가 비용 부담하는 옵션 구조",
-          "국내 첨단재생의료 1호 투여: 바이젠셀 VT-EBV-N(EBV 양성 NK/T세포 림프종, 2상 2년 DFS 95%) — 조건부 품목허가 병행"
+          "국내 첨단재생의료 1호 투여: 바이젠셀 VT-EBV-N(EBV 양성 NK/T세포 림프종, 2상 2년 DFS 95%) — 조건부 품목허가 병행",
+          "차세대 CAR-T 원천특허: 앱클론 '네스페셀(AT101)' — 독자 h1218 항체로 FMC63 대비 면역원성을 낮춘 CD19 CAR-T, 유럽특허청(EPO) 원천특허 등록(2026-12)",
+          "후성유전학 편집 상장: Epicrispr Biotechnologies, Rainier Acquisition과 약 2억 2백만 달러 SPAC 합병 — 비절단 CRISPR 기반 근이영양증(FSHD 등) 유전자조절 치료제"
         ],
         "figures": [
           {
@@ -440,7 +442,9 @@
           "J&J 이중항체 2종 조기 차수 확대: Tecvayli 단독 1~3차(MajesTEC-9 18개월 PFS 69.8% vs 26.9%) · Talvey 병용(MonumenTAL-3 HR 0.28, 24개월 PFS 81.3%)",
           "안과 바이오시밀러: Xbrane 'Lucamzi'(라니비주맙) FDA 승인 + Northway Biotech 리투아니아 DS 실사 통과 — 유럽계 중소 바이오텍+CDMO의 미국 시장 진입(2027 출시 예정)",
           "경구 항체 전달: Innovent↔Rani 'RaniPill' — 항IL-23p19 '피칸키바트' 경구 캡슐화 + 미공개 8개 타깃 옵션, 타깃당 최대 약 1억 8,000만 달러",
-          "SABCS 2026 마무리: 'EMBER-3' 경구 SERD 임루네스트란트 ESR1 변이 mOS 34.4 vs 23.2개월(HR 0.65, 계층 알파 미달) · 'AMATERAS-BC' HER2+ cCR 수술 생략 3년 DMFS 98.5%"
+          "SABCS 2026 마무리: 'EMBER-3' 경구 SERD 임루네스트란트 ESR1 변이 mOS 34.4 vs 23.2개월(HR 0.65, 계층 알파 미달) · 'AMATERAS-BC' HER2+ cCR 수술 생략 3년 DMFS 98.5%",
+          "SLE 적응증 확장: Roche '가이지바'(오비누투주맙) FDA 승인 — ALLEGORY 3상(n=303) 52주 SRI-4 76.7% vs 53.5%(+23.1%p), 플레어 HR 0.58, 스테로이드 감량 80.0% vs 54.1%",
+          "피하주사 전환: Halozyme↔AbbVie 'ENHANZE'(rHuPH20) SC 전달 플랫폼 라이선스 — IV 항체의 SC 전환으로 투약 편의·LOE 방어"
         ],
         "figures": [
           {
@@ -505,7 +509,8 @@
           "안과 서방형 임플란트: 오큘러스 AXPAXLI(아시티닙 유리체내 하이드로겔) FDA Fast Track·505(b)(2) 순차 NDA 개시(2026-12-08)",
           "종근당바이오 티엠버스, 인도네시아 BPOM 첫 해외 허가 — HSA-Free 보툴리눔 톡신, 세계 최초 할랄 인증(2025)",
           "식약처 체외진단의료기기 고시 개정 시행(2026-12-10): WHO PQ 임상자료 인정·1등급 장비 원재료 기재 면제",
-          "아미팜 'AYP-101' 이중턱 지방감소 주사제: 3상 개선율 73.7% vs 위약 8.1%(3D 부피 10%↑ 감소 85.0% vs 8.8%), DCA 제거 SPC 제형 — 식약처 허가 심사 중"
+          "아미팜 'AYP-101' 이중턱 지방감소 주사제: 3상 개선율 73.7% vs 위약 8.1%(3D 부피 10%↑ 감소 85.0% vs 8.8%), DCA 제거 SPC 제형 — 식약처 허가 심사 중",
+          "수출 전망: 한국보건산업진흥원 2027년 의료기기 수출 68억 달러(+4.0%)·바이오헬스 전체 388억 달러 — 2026년 337억 달러(+21.0%, 유럽 126억 달러 최대 시장)"
         ],
         "figures": [
           {
@@ -562,7 +567,9 @@
           "AI는 상관관계를 학습한다 — 결국 wet-lab과 임상에서 검증돼야 한다",
           "국내 축: 온코크로스 등 타깃 발굴, 루닛·뷰노는 AI 진단",
           "AI 병리 선별: SABCS 2026 TAILORx CTX 모델, Oncotype DX 중간위험군에서 항암 추가 이득 환자 선별 C-index 0.74 vs 0.65",
-          "길리어드↔Chai Discovery: 항체·분자 de novo 설계 AI 'Chai-3' 전 프로그램 도입(wet-lab 피코몰 친화도 검증), 11개월 만에 8번째 빅파마 파트너 — 금액 비공개"
+          "길리어드↔Chai Discovery: 항체·분자 de novo 설계 AI 'Chai-3' 전 프로그램 도입(wet-lab 피코몰 친화도 검증), 11개월 만에 8번째 빅파마 파트너 — 금액 비공개",
+          "AI 바이오로직스 설계: AbbVie↔Latent Labs — 면역·신경·종양 3대 질환군에서 생성형 AI de novo 단백질·항체 설계 독점 협력(금액 비공개)",
+          "CNS AI 항체: Lundbeck↔Converge Bio — 중추신경계 항체 발굴 전 과정에 생성형 AI 플랫폼 통합"
         ],
         "figures": [
           {
@@ -580,9 +587,81 @@
       }
     ],
     "daily": {
-      "label": "2026-12-12 (토) 07:00 업데이트",
+      "label": "2026-12-13 (일) 07:00 업데이트",
       "note": "매일 아침 7시, 새로 확인된 논문·규제·임상·딜만 한 줄씩 쌓입니다.",
       "items": [
+        {
+          "kind": "규제",
+          "tag": "PCNSL BTK",
+          "text": "FDA, Deciphera/Ono '벨렉스브루'(티라브루티닙) 원발성 중추신경계 림프종(PCNSL) 가속 승인(2026-12-03, NDA 219758) — 혈액-뇌 장벽 투과 2세대 비가역 BTK 저해제로 미국 PCNSL 단독 적응증 최초 허가·희귀의약품 지정. PROSPECT 2상(n=47) ORR 68%·mDOR 9.3개월",
+          "url": "https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer"
+        },
+        {
+          "kind": "규제",
+          "tag": "루푸스",
+          "text": "FDA, 로슈/제넨텍 '가이지바'(오비누투주맙) 전신홍반루푸스(SLE) 적응증 추가 승인(BLA 125486 SUPPL-42) — 당쇄공학 Type II 항CD20 항체. ALLEGORY 3상(n=303) 52주 SRI-4 76.7% vs 위약 53.5%(+23.1%p, p<0.001), 플레어 위험 HR 0.58",
+          "url": "https://www.roche.com/media/releases/med-cor-2026-12-04"
+        },
+        {
+          "kind": "규제",
+          "tag": "바이오시밀러",
+          "text": "FDA, 닥터레디 데노수맙 바이오시밀러 2종('피돈시'·'시브덴시') 승인 — 골다공증·골전이 영역 프롤리아/엑스지바 미국 진입 확대 / ImageneBio 항-OX40 항체 전면 임상 보류, AbbVie·Genmab 'EPCORE DLBCL-2' 3상은 FDA 사전 미팅 피드백에 따라 독립 재평가 추가",
+          "url": "https://www.mmm-online.com/news/rx-rundown-ro-bristol-myers-squibb-treeline-biosciences-and-more/"
+        },
+        {
+          "kind": "딜",
+          "tag": "AI 바이오로직스",
+          "text": "AbbVie ↔ Latent Labs — 면역학·신경과학·종양학 3대 질환군에서 생성형 AI 기반 단백질·항체 de novo 설계 모델로 독점 바이오로직스 발굴 협력(재무 조건 비공개)",
+          "url": "https://tldrbio.tech/p/biotech-pharma-updates-december-11-2026"
+        },
+        {
+          "kind": "딜",
+          "tag": "SC 전환",
+          "text": "Halozyme ↔ AbbVie 'ENHANZE'(rHuPH20) 피하주사 전달 플랫폼 라이선스 — IV 항체·생물학적 제제의 SC 전환으로 투약 편의 확보·LOE 방어 / Lundbeck ↔ Converge Bio, CNS 항체 발굴에 생성형 AI 플랫폼 통합",
+          "url": "https://www.contractpharma.com/video/the-friday-brief-for-december-11-2026-new-tech-powers-partnerships/"
+        },
+        {
+          "kind": "딜",
+          "tag": "유전자치료",
+          "text": "Epicrispr Biotechnologies, Rainier Acquisition과 약 2억 2백만 달러(~$202M) SPAC 합병 발표 — 비절단 CRISPR 후성유전학(epigenetic editing) 기반 근이영양증(FSHD 등) 유전자조절 치료제 개발 자금",
+          "url": "https://tldrbio.tech/p/biotech-pharma-updates-december-11-2026"
+        },
+        {
+          "kind": "시장",
+          "tag": "수출 전망",
+          "text": "한국보건산업진흥원 '2026~2027 바이오헬스 수출 전망' — 2026년 337억 달러(+21.0%, 유럽 126억 달러 최대 시장), 2027년 388억 달러(의약품 130억 달러 +8.2%·의료기기 68억 달러 +4.0%)",
+          "url": "https://www.kukinews.com/article/view/kuk202612110106"
+        },
+        {
+          "kind": "특허",
+          "tag": "CAR-T 원천",
+          "text": "앱클론 '네스페셀(AT101)' 유럽 특허 등록 — 독자 발굴 항체 'h1218'로 기존 FMC63 대비 면역원성을 낮춘 차세대 CD19 CAR-T 원천특허를 유럽특허청(EPO)에 등록",
+          "url": "https://www.fnnews.com/news/202612120902159762"
+        },
+        {
+          "kind": "임상",
+          "tag": "국내",
+          "text": "코오롱티슈진 'TG-C' 두 번째 미국 3상(TGC-12301, n=535) 12개월 VAS·WOMAC 통계적 유의성 확보 실패(p=0.427·0.438) / 압타바이오 'ABF-101' 경구 NOX 저해 황반변성·DME 국내 1상 IND 신청 · 올릭스 'OLX702A'(MARC1 표적 siRNA) 1상 CSR 안전성 1차 지표 충족",
+          "url": "https://pharm.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01482566645677864"
+        },
+        {
+          "kind": "특허",
+          "tag": "PCNSL BTK",
+          "text": "'벨렉스브루' 독점권 — NDA 219758(2026-12-03 승인)·희귀의약품 지정으로 미국 7년 시장독점 대상, Ono의 용도·투여법 국제특허 WO2026240043A1(2026-11-19 공개)은 480mg 1일 1회로 경구 스테로이드 50% 이상 감량하는 방법을 청구",
+          "url": "https://www.deciphera.com/news/us-fda-approves-deciphera-and-ono-pharmas-velexbrutm-tirabrutinib-treatment-primary-central"
+        },
+        {
+          "kind": "임상",
+          "tag": "루푸스",
+          "text": "'ALLEGORY'(NCT04963296) 3상, 등록 303명 — 52주 이중맹검 1차 완료(2025-09-15) 후 최대 104주 오픈라벨 연장 추적 중, 최종 종료 예정 2028-03-13 / 'PROSPECT'(NCT04947319)는 Part A 완료 후 Part B 신규 진단 1차 병용요법 평가 진행(등록 119명)",
+          "url": "https://ichgcp.net/clinical-trials-registry/NCT04963296"
+        },
+        {
+          "kind": "특허",
+          "tag": "루푸스",
+          "text": "'가이지바' 수명주기 — 2013년 첫 승인 후 미국 12년 참조의약품 독점권 2025-11 만료(허가 바이오시밀러 없음), 항체 서열·당쇄공학·제조·용도 특허가 2027-08~2037-12까지 중첩 포진해 신규 SLE 용도·투여법 특허로 방어막 보강",
+          "url": "https://www.roche.com/media/releases/med-cor-2026-12-04"
+        },
         {
           "kind": "규제",
           "tag": "경구 GLP-1",
