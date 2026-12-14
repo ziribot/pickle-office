@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14",
-  "updatedLabel": "12월 14일 월요일",
+  "updated": "2026-12-15",
+  "updatedLabel": "12월 15일 화요일",
   "status": {
     "label": "피히클 출근 중",
     "state": "working"
@@ -350,7 +350,9 @@
           "국내 첨단재생의료 1호 투여: 바이젠셀 VT-EBV-N(EBV 양성 NK/T세포 림프종, 2상 2년 DFS 95%) — 조건부 품목허가 병행",
           "차세대 CAR-T 원천특허: 앱클론 '네스페셀(AT101)' — 독자 h1218 항체로 FMC63 대비 면역원성을 낮춘 CD19 CAR-T, 유럽특허청(EPO) 원천특허 등록(2026-12)",
           "후성유전학 편집 상장: Epicrispr Biotechnologies, Rainier Acquisition과 약 2억 2백만 달러 SPAC 합병 — 비절단 CRISPR 기반 근이영양증(FSHD 등) 유전자조절 치료제",
-          "세포유전자치료제 후기 임상 허들: 코오롱티슈진 'TG-C' 두 번째 미국 3상(TGC-12301, n=535) 12개월 VAS·WOMAC 유의성 미충족(p=0.427·0.438) — 확증 3상 2건 연속 위약 반응 분리 실패로 FDA와 설계 재협의"
+          "세포유전자치료제 후기 임상 허들: 코오롱티슈진 'TG-C' 두 번째 미국 3상(TGC-12301, n=535) 12개월 VAS·WOMAC 유의성 미충족(p=0.427·0.438) — 확증 3상 2건 연속 위약 반응 분리 실패로 FDA와 설계 재협의",
+          "아데노벡터 면역치료: 프레시젠 'PRGN-2012'(AdenoVerse 고릴라 아데노벡터) — 재발성 호흡기 유두종증(RRP) 1/2상 단일군(NCT04724980)이 FDA 가속승인 허가임상으로 인정돼 별도 위약 대조 무작위 3상 불필요",
+          "mRNA 백신 플랫폼: 모더나 '엠플루시바'(mRNA-1010) EU 최초 mRNA 계절독감 백신 CHMP 승인 권고 — 3상(NCT06602024, 40,805명) 상대 백신효능 26.6%"
         ],
         "figures": [
           {
@@ -445,7 +447,8 @@
           "경구 항체 전달: Innovent↔Rani 'RaniPill' — 항IL-23p19 '피칸키바트' 경구 캡슐화 + 미공개 8개 타깃 옵션, 타깃당 최대 약 1억 8,000만 달러",
           "SABCS 2026 마무리: 'EMBER-3' 경구 SERD 임루네스트란트 ESR1 변이 mOS 34.4 vs 23.2개월(HR 0.65, 계층 알파 미달) · 'AMATERAS-BC' HER2+ cCR 수술 생략 3년 DMFS 98.5%",
           "SLE 적응증 확장: Roche '가이지바'(오비누투주맙) FDA 승인 — ALLEGORY 3상(n=303) 52주 SRI-4 76.7% vs 53.5%(+23.1%p), 플레어 HR 0.58, 스테로이드 감량 80.0% vs 54.1%",
-          "피하주사 전환: Halozyme↔AbbVie 'ENHANZE'(rHuPH20) SC 전달 플랫폼 라이선스 — IV 항체의 SC 전환으로 투약 편의·LOE 방어"
+          "피하주사 전환: Halozyme↔AbbVie 'ENHANZE'(rHuPH20) SC 전달 플랫폼 라이선스 — IV 항체의 SC 전환으로 투약 편의·LOE 방어",
+          "초희귀질환 항체: 리제네론 '파사트루'(garetosmab, Activin A 단클론항체) FOP 성인 EU CHMP 승인 권고 — OPTIMA 3상 56주 신규 이소성 골화 병변 수 90% 이상·부피 99% 이상 감소"
         ],
         "figures": [
           {
@@ -514,7 +517,8 @@
           "수출 전망: 한국보건산업진흥원 2027년 의료기기 수출 68억 달러(+4.0%)·바이오헬스 전체 388억 달러 — 2026년 337억 달러(+21.0%, 유럽 126억 달러 최대 시장)",
           "이식 장기 보존: 스웨덴 XVIVO 'PRESERVE'(미국 20개 병원 141명 PMA 임상)에 순환정지 후 기증(DCD) 심장 포함 IDE 보충 승인(2026-12-14) — 비허혈성 저온 관류 장치, 미국 심장 공여 풀 약 1/3로 확대",
           "식약처 체외진단 규정 개정(고시 제2026-83호): WHO PQ 임상적 성능시험자료 국내 허가 인정 + 임상자료 미비 반려 시 신속 재심사(제62조의2) 신설",
-          "이식 장기 보존: 스웨덴 XVIVO 'PRESERVE'(미국 20개 병원 141명 PMA 임상)에 순환정지 후 기증(DCD) 심장 포함 IDE 보충 승인(2026-12-14) — 비헤혈성 저온 관류 장치, 미국 심장 공여 풀 약 1/3로 확대"
+          "이식 장기 보존: 스웨덴 XVIVO 'PRESERVE'(미국 20개 병원 141명 PMA 임상)에 순환정지 후 기증(DCD) 심장 포함 IDE 보충 승인(2026-12-14) — 비헤혈성 저온 관류 장치, 미국 심장 공여 풀 약 1/3로 확대",
+          "세포치료 국내 임상: 메디포스트 'SMUP-IA-01'(동종 제대혈 유래 중간엽줄기세포) 무릎 골관절염 국내 2b상 IND 신청 — 히알루론산 무반응 60명, 52주 WOMAC 변화량"
         ],
         "figures": [
           {
@@ -575,7 +579,9 @@
           "AI 바이오로직스 설계: AbbVie↔Latent Labs — 면역·신경·종양 3대 질환군에서 생성형 AI de novo 단백질·항체 설계 독점 협력(금액 비공개)",
           "CNS AI 항체: Lundbeck↔Converge Bio — 중추신경계 항체 발굴 전 과정에 생성형 AI 플랫폼 통합",
           "AI 기업의 직접 신약개발: 앤스로픽, 희귀 근육질환 바이오텍 미스릴 메디슨 인수 후 Claude 기반 약물 구상~동물실험 18개월 내 도달·2028년 말 첫 인체 임상 목표",
-          "가설검증 자동화: 국내 아스테로모프, AI '아벨리오'가 제안한 DNA 나노브릿지 장 상피 장벽 복원 가설을 가천대 의대와 3개월 만에 세포실험 검증·arXiv 공개·국내 특허 출원"
+          "가설검증 자동화: 국내 아스테로모프, AI '아벨리오'가 제안한 DNA 나노브릿지 장 상피 장벽 복원 가설을 가천대 의대와 3개월 만에 세포실험 검증·arXiv 공개·국내 특허 출원",
+          "규제 표준화: 식약처 「AI 활용 의약품 개발 시 고려사항」 가이드라인 제정 — 모델 신뢰성 평가 기준·생애주기 관리·규제기관 협의 절차·표준 평가 서식",
+          "AI 파트너링: 주가이(로슈) ↔ 프런티어 메디신스 'CovalentAI' 플랫폼 총 $1.046B(선급 $20M) — 난공략성 항암 표적 공유결합 저분자 발굴"
         ],
         "figures": [
           {
@@ -593,9 +599,93 @@
       }
     ],
     "daily": {
-      "label": "2026-12-14 (월) 07:00 업데이트",
+      "label": "2026-12-15 (화) 07:00 업데이트",
       "note": "매일 아침 7시, 새로 확인된 논문·규제·임상·딜만 한 줄씩 쌓입니다.",
       "items": [
+        {
+          "kind": "규제",
+          "tag": "희귀 대사질환",
+          "text": "FDA, 사올 테라퓨틱스(Saol) '킨도시스'(Kindosys, sodium dichloroacetate 경구용액) 원발성 피루브산 탈수소효소 복합체 결핍증(PDCD) 성인·소아 대상 승인 — 질환 최초·유일 치료제. PDK 저해로 미토콘드리아 에너지 생성을 높이고 젖산을 낮추는 12시간 간격 경구제, 통합 생존 분석에서 미치료 대조군 대비 사망 위험 약 83% 감소(95% CI 25~96%)",
+          "url": "https://saolrx.com/saol-therapeutics-announces-kindosys/"
+        },
+        {
+          "kind": "규제",
+          "tag": "RRP 아데노벡터",
+          "text": "FDA, 프레시젠 'PRGN-2012'(AdenoVerse 고릴라 아데노벡터 면역치료제) — 재발성 호흡기 유두종증(RRP) 진행 중 1/2상 단일군(NCT04724980)을 가속승인 허가임상으로 인정, 별도 위약 대조 무작위 임상 불필요 합의",
+          "url": "https://clival.com/news/precigen-announces-us-fda-confirmation-that-the-ongoing-phase-12-study-of-prgn-2012-adenoverse-immunotherapy-will-serve-as-pivotal-study-to-support-accelerated-approval"
+        },
+        {
+          "kind": "규제",
+          "tag": "경구 PCSK9",
+          "text": "EMA CHMP, 머크 '리펜드라'(LIPFENDRA, enlicitide 20mg 정제) 승인 권고 — 원발성 고콜레스테롤혈증·혼합성 이상지질혈증 성인 대상 EU 최초·유일 1일 1회 경구 PCSK9 저해제, 2개월 내 EC 최종 결정 예상",
+          "url": "https://www.ajmc.com/view/chmp-recommends-eu-approval-of-oral-pcsk9-inhibitor-enlicitide"
+        },
+        {
+          "kind": "규제",
+          "tag": "mRNA 독감백신",
+          "text": "EMA CHMP, 모더나 '엠플루시바'(mFLUSIVA, mRNA-1010) 승인 권고 — 50세 이상 성인 대상 EU 최초 mRNA 기반 계절독감 백신. 3상(NCT06602024, 40,805명)에서 표준용량 백신 대비 상대 백신효능 26.6% 우위",
+          "url": "https://www.biospace.com/press-releases/european-medicines-agencys-committee-for-medicinal-products-for-human-use-adopts-positive-opinion-recommending-marketing-authorization-of-mflusiva-modernas-mrna-seasonal-influenza-vaccine"
+        },
+        {
+          "kind": "규제",
+          "tag": "희귀질환 항체",
+          "text": "EMA CHMP, 리제네론 '파사트루'(Pasatru, garetosmab·Activin A 단클론항체) FOP(진행성 골화성 섬유형성이상) 성인 승인 권고 — 3상 OPTIMA 56주 신규 이소성 골화 병변 90% 이상 감소 / 닥터팔크 '요를리비'(norucholic acid) 원발성 경화성 담관염(PSC) 조건부 승인 권고도 함께",
+          "url": "https://thebiotechtimes.com/biologics/regenerons-pasatru-wins-chmp-backing-fop-europe"
+        },
+        {
+          "kind": "규제",
+          "tag": "국내 줄기세포",
+          "text": "메디포스트 'SMUP-IA-01'(동종 제대혈 유래 중간엽줄기세포) 무릎 골관절염 치료제 국내 2b상 IND 신청 — 히알루론산 무반응 환자 60명, 52주 WOMAC 변화량 평가",
+          "url": "https://www.fnnews.com/news/202612141008348180"
+        },
+        {
+          "kind": "규제",
+          "tag": "AI 가이드라인",
+          "text": "식약처, 「AI 활용 의약품 개발 시 고려사항」 가이드라인 제정 — AI 모델 신뢰성 평가 기준·생애주기 관리·규제기관 협의 절차·표준 평가 서식 마련으로 국내 AI 신약개발 규제 불확실성 축소",
+          "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50599"
+        },
+        {
+          "kind": "딜",
+          "tag": "PRMT5 라이선스",
+          "text": "에라스카 ↔ 아페이론 테라퓨틱스, 뇌 투과형 MTA-협동 PRMT5 저해제 'ERAS-182(GTA182)' 글로벌 독점 라이선스 인 총 $520M — 선급 $250M(현금 $80M+에라스카 보통주 $170M), 개발 마일스톤 $20M, 미·유럽·일 허가 마일스톤 최대 $150M, 매출 마일스톤 $100M + 한 자릿수 중반 로열티",
+          "url": "https://www.globenewswire.com/news-release/2026/12/14/3421179/0/en/erasca-announces-exclusive-worldwide-license-for-clinical-stage-next-generation-prmt5-inhibitor-eras-182.html"
+        },
+        {
+          "kind": "딜",
+          "tag": "AI 공유결합 항암",
+          "text": "주가이(로슈 자회사) ↔ 프런티어 메디신스, 'CovalentAI' 플랫폼(화학단백체학+공유결합 화학+AI) 기반 난공략성 항암 표적 저분자 발굴 총 $1.046B 파트너십 — 선급 $20M + 연구·개발·허가·상업화 마일스톤 최대 $1.026B(백로드 구조)",
+          "url": "https://www.chugai-pharm.co.jp/english/news/detail/20261214210000_1314.html"
+        },
+        {
+          "kind": "딜",
+          "tag": "IBD EP4",
+          "text": "넥세라 파마 ↔ 애브비, 장관 국소 작용 경구 EP4 수용체 작용제 'NXE0033744' 라이선스 계약 최종 종결·선급 $100M 수령(4분기 인식) — 총 마일스톤 최대 $1.37B",
+          "url": "https://www.globenewswire.com/news-release/2026/12/14/3420446/0/en/nxera-pharma-announces-closing-of-global-license-agreement-with-abbvie-and-receipt-of-us-100-million-upfront-payment.html"
+        },
+        {
+          "kind": "딜",
+          "tag": "국내 신장질환",
+          "text": "압타바이오, 'APX-115' 조영제 유발 급성신손상(CI-AKI) 2상(212명) 12주 eGFR +5.6%p(신기능 저하자 +8.9%p)·AKD 발생률 7.5% vs 15.8% 확인 후 당뇨병성 신증 2b상(186명)과 묶은 패키지 글로벌 기술이전 검토",
+          "url": "https://pharm.edaily.co.kr/news/read?newsId=02145126645678520"
+        },
+        {
+          "kind": "임상",
+          "tag": "PRMT5 뇌투과",
+          "text": "'ERAS-182' ESMO Asia 2025(LBA14) 중국 1상(CTR20243795) — 활성용량 MTAP 결손 NSCLC(n=14) ORR 57.1%·DCR 85.7%, 전체 고형암(n=30) ORR 30.0%, 기저 뇌전이 3명 중 2명 두개내 종양 축소, Grade≥3 TRAE 26.8% / 경쟁 BMS-986504(NSCLC ORR 31%)·TNG462(ORR 27%) 대비 초기 반응·두개내 활성에서 차별화 신호이나 표본 작음",
+          "url": "https://doi.org/10.1021/acs.jmedchem.6c02121"
+        },
+        {
+          "kind": "임상",
+          "tag": "경구 PCSK9",
+          "text": "'리펜드라' 3상 — CORALreef Lipids(n=2,909) 24주 LDL-C -57.1%(위약 대비 -55.8%p, p<0.001)·CORALreef HeFH(n=303) -58.2%·CORALreef AddOn(n=301) 8주 -64.6%(bempedoic acid 대비 -56.7%p). MACE 확증 3상 CORALreef Outcomes(NCT06008756, 14,550명) 등록 완료·Active not recruiting, 후발 AZD0780은 2027년 1차 완료 예정",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41879224/"
+        },
+        {
+          "kind": "특허",
+          "tag": "경구 PCSK9",
+          "text": "'리펜드라' 독점권(Orange Book NDA 220848) — 물질·제형·용도특허 US 11,427,616 만료 2040-02-04, NCE 2031-07-15, Paragraph IV 특허 도전 0건",
+          "url": "https://www.drybench.com/patent/nda/220848"
+        },
         {
           "kind": "규제",
           "tag": "조현병 LAI",
