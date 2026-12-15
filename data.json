@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15",
-  "updatedLabel": "12월 15일 화요일",
+  "updated": "2026-12-16",
+  "updatedLabel": "12월 16일 수요일",
   "status": {
     "label": "피히클 출근 중",
     "state": "working"
@@ -352,7 +352,9 @@
           "후성유전학 편집 상장: Epicrispr Biotechnologies, Rainier Acquisition과 약 2억 2백만 달러 SPAC 합병 — 비절단 CRISPR 기반 근이영양증(FSHD 등) 유전자조절 치료제",
           "세포유전자치료제 후기 임상 허들: 코오롱티슈진 'TG-C' 두 번째 미국 3상(TGC-12301, n=535) 12개월 VAS·WOMAC 유의성 미충족(p=0.427·0.438) — 확증 3상 2건 연속 위약 반응 분리 실패로 FDA와 설계 재협의",
           "아데노벡터 면역치료: 프레시젠 'PRGN-2012'(AdenoVerse 고릴라 아데노벡터) — 재발성 호흡기 유두종증(RRP) 1/2상 단일군(NCT04724980)이 FDA 가속승인 허가임상으로 인정돼 별도 위약 대조 무작위 3상 불필요",
-          "mRNA 백신 플랫폼: 모더나 '엠플루시바'(mRNA-1010) EU 최초 mRNA 계절독감 백신 CHMP 승인 권고 — 3상(NCT06602024, 40,805명) 상대 백신효능 26.6%"
+          "mRNA 백신 플랫폼: 모더나 '엠플루시바'(mRNA-1010) EU 최초 mRNA 계절독감 백신 CHMP 승인 권고 — 3상(NCT06602024, 40,805명) 상대 백신효능 26.6%",
+          "자가면역 CAR-T: 카이베르나 '미브-셀'(KYV-101, 자가 CD19 CAR-T·CD28 공자극) 강직인간증후군 BLA FDA 접수·우선심사(PDUFA 2027-06-15) — KYSA-8(n=26) 16주 보행시간 45.6% 개선·100% 면역억제제 중단·Grade≥3 CRS/ICANS 0건",
+          "RNAi 플랫폼: 소비 ↔ 쑤저우 리보 최대 $4.4B(선급 $100M) GalNAc-siRNA 최대 10개 프로그램 옵션 / 신알엑스 'CIN-111'(AGT siRNA, 연 2회 목표) FDA IND 승인·1상 첫 투약"
         ],
         "figures": [
           {
@@ -448,7 +450,9 @@
           "SABCS 2026 마무리: 'EMBER-3' 경구 SERD 임루네스트란트 ESR1 변이 mOS 34.4 vs 23.2개월(HR 0.65, 계층 알파 미달) · 'AMATERAS-BC' HER2+ cCR 수술 생략 3년 DMFS 98.5%",
           "SLE 적응증 확장: Roche '가이지바'(오비누투주맙) FDA 승인 — ALLEGORY 3상(n=303) 52주 SRI-4 76.7% vs 53.5%(+23.1%p), 플레어 HR 0.58, 스테로이드 감량 80.0% vs 54.1%",
           "피하주사 전환: Halozyme↔AbbVie 'ENHANZE'(rHuPH20) SC 전달 플랫폼 라이선스 — IV 항체의 SC 전환으로 투약 편의·LOE 방어",
-          "초희귀질환 항체: 리제네론 '파사트루'(garetosmab, Activin A 단클론항체) FOP 성인 EU CHMP 승인 권고 — OPTIMA 3상 56주 신규 이소성 골화 병변 수 90% 이상·부피 99% 이상 감소"
+          "초희귀질환 항체: 리제네론 '파사트루'(garetosmab, Activin A 단클론항체) FOP 성인 EU CHMP 승인 권고 — OPTIMA 3상 56주 신규 이소성 골화 병변 수 90% 이상·부피 99% 이상 감소",
+          "BAFF-R 이중기전: 노바티스 '콘다야'(ianalumab-bdux, non-fucosylated IgG1) 중증 쇼그렌 미국 최초 FDA 승인 — NEPTUNUS-1/2 48주 ESSDAI -1.3/-1.0점, 중증군 -2.8점. 증상지표(ESSPRI/SSSD) 미달로 고증상군 THALASSA 3상 병행",
+          "ADC 접합 플랫폼: 동아ST 앱티스 '앱클릭(AbClick)'(3세대 위치특이적 접합) ↔ 美 화이트호크 이중 페이로드 ADC 1개 프로그램 비독점 라이선스 — 한·미 특허 무효심판 승소 직후 첫 글로벌 사업화"
         ],
         "figures": [
           {
@@ -518,7 +522,8 @@
           "이식 장기 보존: 스웨덴 XVIVO 'PRESERVE'(미국 20개 병원 141명 PMA 임상)에 순환정지 후 기증(DCD) 심장 포함 IDE 보충 승인(2026-12-14) — 비허혈성 저온 관류 장치, 미국 심장 공여 풀 약 1/3로 확대",
           "식약처 체외진단 규정 개정(고시 제2026-83호): WHO PQ 임상적 성능시험자료 국내 허가 인정 + 임상자료 미비 반려 시 신속 재심사(제62조의2) 신설",
           "이식 장기 보존: 스웨덴 XVIVO 'PRESERVE'(미국 20개 병원 141명 PMA 임상)에 순환정지 후 기증(DCD) 심장 포함 IDE 보충 승인(2026-12-14) — 비헤혈성 저온 관류 장치, 미국 심장 공여 풀 약 1/3로 확대",
-          "세포치료 국내 임상: 메디포스트 'SMUP-IA-01'(동종 제대혈 유래 중간엽줄기세포) 무릎 골관절염 국내 2b상 IND 신청 — 히알루론산 무반응 60명, 52주 WOMAC 변화량"
+          "세포치료 국내 임상: 메디포스트 'SMUP-IA-01'(동종 제대혈 유래 중간엽줄기세포) 무릎 골관절염 국내 2b상 IND 신청 — 히알루론산 무반응 60명, 52주 WOMAC 변화량",
+          "재생의료: 테고사이언스 'TPX-115'(피부 유래 섬유아세포 동종유래 세포치료제) 회전근개 파열 국내 3상(110명, 52주, 2028년 허가 신청 목표) — 미국 2상 병행"
         ],
         "figures": [
           {
@@ -581,7 +586,8 @@
           "AI 기업의 직접 신약개발: 앤스로픽, 희귀 근육질환 바이오텍 미스릴 메디슨 인수 후 Claude 기반 약물 구상~동물실험 18개월 내 도달·2028년 말 첫 인체 임상 목표",
           "가설검증 자동화: 국내 아스테로모프, AI '아벨리오'가 제안한 DNA 나노브릿지 장 상피 장벽 복원 가설을 가천대 의대와 3개월 만에 세포실험 검증·arXiv 공개·국내 특허 출원",
           "규제 표준화: 식약처 「AI 활용 의약품 개발 시 고려사항」 가이드라인 제정 — 모델 신뢰성 평가 기준·생애주기 관리·규제기관 협의 절차·표준 평가 서식",
-          "AI 파트너링: 주가이(로슈) ↔ 프런티어 메디신스 'CovalentAI' 플랫폼 총 $1.046B(선급 $20M) — 난공략성 항암 표적 공유결합 저분자 발굴"
+          "AI 파트너링: 주가이(로슈) ↔ 프런티어 메디신스 'CovalentAI' 플랫폼 총 $1.046B(선급 $20M) — 난공략성 항암 표적 공유결합 저분자 발굴",
+          "제조 QC AI: 마티카바이오랩스 ↔ 큐어닉스, 바이오의약품 품질시험법(QC) AI 적용·공동개발·사업화 MOU 체결"
         ],
         "figures": [
           {
@@ -599,9 +605,105 @@
       }
     ],
     "daily": {
-      "label": "2026-12-15 (화) 07:00 업데이트",
+      "label": "2026-12-16 (수) 07:00 업데이트",
       "note": "매일 아침 7시, 새로 확인된 논문·규제·임상·딜만 한 줄씩 쌓입니다.",
       "items": [
+        {
+          "kind": "규제",
+          "tag": "쇼그렌 최초 승인",
+          "text": "FDA, 노바티스 '콘다야'(Khondaya, ianalumab-bdux, non-fucosylated IgG1) 중증 쇼그렌 증후군 성인 승인 — 미국 최초이자 유일한 표적치료제. BAFF-R 차단 + ADCC B세포 고갈 이중기전 4주 1회 피하주사, 3상 NEPTUNUS-1(n=275)/NEPTUNUS-2(n=504) 48주 ESSDAI -1.3점(p=0.0496)/-1.0점(p=0.04)·중증군(기저 >13) -2.8점(95% CI -4.8~-0.8)",
+          "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition"
+        },
+        {
+          "kind": "규제",
+          "tag": "SPS CAR-T BLA",
+          "text": "FDA, 카이베르나 '미브-셀'(miv-cel, KYV-101, 자가 CD19 CAR-T·CD28 공자극) 강직인간증후군(SPS) BLA 접수·우선심사 — PDUFA 목표일 2027-06-15. 단일군 허가용 2상 KYSA-8(n=26) 16주차 25피트 보행시간 45.6% 개선(-4.8초, p=0.0003), 승인 시 SPS 최초 치료제이자 자가면역질환 최초 CAR-T",
+          "url": "https://rss.globenewswire.com/news-release/2026/12/15/3421575/0/en/kyverna-therapeutics-announces-fda-acceptance-and-priority-review-of-bla-for-miv-cel-in-stiff-person-syndrome.html"
+        },
+        {
+          "kind": "규제",
+          "tag": "청소년 손습진",
+          "text": "FDA, LEO파마 '안줍고'(Anzupgo, 델고시티닙 20mg/g 크림) 12~17세 중등도~중증 만성 손습진(CHE) sNDA 승인 — 국소 비스테로이드성 pan-JAK 억제제, 3상 DELTA TEEN(16주) 치료성공률 63% vs 25%·HECSI-90 72% vs 38%",
+          "url": "https://pharmashots.com/39093/leo-pharma-anzupgo-delgocitinib-fda-adolescents-che/"
+        },
+        {
+          "kind": "규제",
+          "tag": "고혈압 siRNA",
+          "text": "FDA, 신알엑스 스핀아웃 신프레사 'CIN-111'(안지오텐시노겐 AGT 장기지속 siRNA) IND 승인·1상 첫 투약 — 연 2회 투여 목표로 RAAS 상류를 원천 차단, 매일 복약 순응도 문제를 겨냥한 차세대 심혈관 RNAi",
+          "url": "https://www.cinrx.com/news/2026-12-15-cinpressa-launch"
+        },
+        {
+          "kind": "규제",
+          "tag": "EGFR 뇌투과",
+          "text": "식약처, 보로노이 'VRN11'(뇌투과형 차세대 EGFR 변이 선택적 TKI) 국내 1b/2상 IND 승인 — 치료 이력 없는 1차 환자군까지 포함해 6개 기관 확대. 선행 데이터 320mg에서 타그리소 대비 변이 억제력 약 4배, 뇌전이 20명 중 4명(20%) 두개내 완전관해",
+          "url": "https://kjobs.co.kr/news/11210"
+        },
+        {
+          "kind": "규제",
+          "tag": "회전근개 재생",
+          "text": "테고사이언스 'TPX-115'(사람 피부 유래 섬유아세포 동종유래 세포치료제) 회전근개 파열 국내 3상 돌입 — 110명 위약 대조·52주 추적, 2028년 허가 신청 목표(미국 2상 병행)",
+          "url": "https://pharm.edaily.co.kr/News/Read?newsID=03988486645678848"
+        },
+        {
+          "kind": "딜",
+          "tag": "희귀비만 인수",
+          "text": "아스트라제네카 ↔ 리듬 파마슈티컬스 최대 $11.2B 인수 확정 — 주당 현금 $128(지분가치 $10.1B, 11/3 종가 대비 48% 프리미엄) + 규제 CVR 주당 $14(최대 $1.1B), 2027년 상반기 클로징. MC4R 경로 '임시브리'(setmelanotide)·경구 '비바멜라곤'·피하 'RM-718' 확보",
+          "url": "https://www.astrazeneca.com/content/astraz/media-centre/press-releases/2026/astrazeneca-to-acquire-rhythm-pharmaceuticals.html"
+        },
+        {
+          "kind": "딜",
+          "tag": "siRNA 플랫폼",
+          "text": "소비 ↔ 쑤저우 리보 라이프 사이언스 siRNA 플랫폼 최대 $4.4B 옵션·라이선스 — 선급 $100M, 혈액·신장·심대사 타깃 최대 10개 프로그램 옵션, 초기 개발비는 리보 부담",
+          "url": "https://www.bioworld.com/articles/736007-sobi-licenses-ribo-sirnas-in-deal-worth-up-to-44b?v=preview"
+        },
+        {
+          "kind": "딜",
+          "tag": "어주번트 2분야",
+          "text": "화이자 ↔ 노바백스, '매트릭스-M' 비독점 라이선스(최대 2개 분야)의 2번째 분야 옵션 행사 — 추가 선급금 없이 양 분야 합산 최대 $500M 마일스톤 + 단계별 로열티(노바백스가 어주번트 공급)",
+          "url": "https://www.pharmexec.com/view/astrazeneca-acquires-rhythm-erasca-licenses-prmt5-inhibitor-pfizer-second-field-option-novavax-"
+        },
+        {
+          "kind": "딜",
+          "tag": "ADC 접합 첫 수출",
+          "text": "동아ST 자회사 앱티스 ↔ 美 화이트호크 테라퓨틱스, 3세대 위치특이적 ADC 접합 플랫폼 '앱클릭(AbClick)'을 이중 페이로드 ADC 1개 프로그램에 적용하는 글로벌 비독점 라이선스 — 한·미 특허 무효심판 승소 직후 첫 글로벌 사업화(규모 비공개)",
+          "url": "https://pharm.edaily.co.kr/News/Read?newsID=02358326645678848"
+        },
+        {
+          "kind": "딜",
+          "tag": "P-CAB 일본",
+          "text": "HK이노엔 ↔ 일본 후지파마, '케이캡'(테고프라잔) 일본 공동개발·기술수출 — 국산 P-CAB 최초 일본 라이선스, 허가·매출 마일스톤+로열티(규모 비공개). 약 1.6조 원 P-CAB 종주국 시장 진입 교두보(누적 60개국)",
+          "url": "https://www.yna.co.kr/view/AKR20261215066000017"
+        },
+        {
+          "kind": "딜",
+          "tag": "바이오 QC AI",
+          "text": "마티카바이오랩스 ↔ 바이오 AI 전문기업 큐어닉스, 바이오의약품 품질시험법(QC) AI 적용·공동개발·사업화 협력 MOU",
+          "url": "https://www.fnnews.com/news/202612150941034759"
+        },
+        {
+          "kind": "임상",
+          "tag": "ASH T세포 림프종",
+          "text": "지씨셀 'GCC2005' ASH 2026 — 난치성 T세포 림프종 국내 1a상 평가 가능 환자 17명 중 9명 반응, ORR 53%",
+          "url": "https://www.fnnews.com/news/202612150941034759"
+        },
+        {
+          "kind": "임상",
+          "tag": "ASH B세포 림프종",
+          "text": "리가켐바이오 파트너사 익수다 'IKS03' ASH 2026 — 재발·불응성 B세포 비호지킨 림프종 1상(2회 이상 치료 실패) 21명 중 12명 종양 감소, ORR 57%",
+          "url": "https://www.fnnews.com/news/202612150941034759"
+        },
+        {
+          "kind": "임상",
+          "tag": "SPS CAR-T 수치",
+          "text": "'미브-셀' KYSA-8 상세 — 중앙 추적 6.5개월, 24주차(n=16) 44.4% 유지, 81%가 임상적 유의 기준(≥20% 개선) 달성, 기저 보행보조기 필요 12명 중 67% 보조기 중단, mRS·DSI·HAI·HSS 모두 p<0.0001, 100% 면역억제제 무투약 관해, Grade≥3 호중구감소증 15.4%",
+          "url": "https://www.neurology.org/doi/10.1212/01.wnl.0001268192.00112.30"
+        },
+        {
+          "kind": "특허",
+          "tag": "BAFF-R 특허",
+          "text": "노바티스 '콘다야' 권리 구조 — 쇼그렌 용도·투여요법 WO2021091706A1(US 2022/0356261 A1, 50~300mg BAFF-R 항체 투여), 루푸스신염 용도 US 12,767,723 B2(2026-10-20 등록). 원천 항체 MOR6654/VAY736은 WO2010/007082 기반, 미국 물질특허 만료·12년 독점·PTE 반영 최종 LOE는 FDA 퍼플북 등재 후 확정",
+          "url": "https://patents.google.com/patent/WO2021091706A1/en"
+        },
         {
           "kind": "규제",
           "tag": "희귀 대사질환",
