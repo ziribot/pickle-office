@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17",
-  "updatedLabel": "12월 17일 목요일",
+  "updated": "2026-12-18",
+  "updatedLabel": "12월 18일 금요일",
   "status": {
     "label": "피히클 출근 중",
     "state": "working"
@@ -356,7 +356,10 @@
           "자가면역 CAR-T: 카이베르나 '미브-셀'(KYV-101, 자가 CD19 CAR-T·CD28 공자극) 강직인간증후군 BLA FDA 접수·우선심사(PDUFA 2027-06-15) — KYSA-8(n=26) 16주 보행시간 45.6% 개선·100% 면역억제제 중단·Grade≥3 CRS/ICANS 0건",
           "RNAi 플랫폼: 소비 ↔ 쑤저우 리보 최대 $4.4B(선급 $100M) GalNAc-siRNA 최대 10개 프로그램 옵션 / 신알엑스 'CIN-111'(AGT siRNA, 연 2회 목표) FDA IND 승인·1상 첫 투약",
           "RNAi 심근 전달: 바이엘 ↔ 리보(Ribo) 심장 표적 siRNA 접합체 글로벌 라이선스(선급·단기금 EUR 3,400만 + 마일스톤 최대 EUR 10억, 최대 6개 추가 옵션) — GalNAc 간 전달을 넘어 심근 조직 직접 전달(extra-hepatic delivery) 역량 확보",
-          "KIR-CAR: HLB 베리스모 ASH 2026 전임상 — CD19/CD20 이중표적 KIR-CAR('SynKIR-310'), 단일사슬 CAR-T 대비 항원 이질성 극복·사이토카인 분비 대폭 저감"
+          "KIR-CAR: HLB 베리스모 ASH 2026 전임상 — CD19/CD20 이중표적 KIR-CAR('SynKIR-310'), 단일사슬 CAR-T 대비 항원 이질성 극복·사이토카인 분비 대폭 저감",
+          "mRNA 계절 독감: 모더나 'mFLUSIVA'(mRNA-1010) EMA CHMP 승인 권고(50세 이상) — 40,805명 3상 rVE 26.6%(65세 이상 27.4%), 경쟁 화이자 modRNA는 65세 이상 rVE −5.8%로 비열등성 미달",
+          "비-LNP 전달체: 레모넥스 'DegradaBALL®' 적용 mRNA 백신 'LEM-mR203' 식약처 1상 IND 승인 — LNP 알레르기·심근염 우려를 줄인 나노전달 설계",
+          "줄기세포·재생: 안트로젠 'ANT-301' 무릎 골관절염 서방형 관절강 내 주사, 미국 FDA 1/2a상 IND 승인(국내 1상 VAS 55.3%·WOMAC 27.6% 개선)"
         ],
         "figures": [
           {
@@ -457,7 +460,9 @@
           "ADC 접합 플랫폼: 동아ST 앱티스 '앱클릭(AbClick)'(3세대 위치특이적 접합) ↔ 美 화이트호크 이중 페이로드 ADC 1개 프로그램 비독점 라이선스 — 한·미 특허 무효심판 승소 직후 첫 글로벌 사업화",
           "3가 나노바디: 문레이크 '소넬로키맙'(sonelokimab, IL-17A/F × HSA) 화농성 한선염 BLA FDA 표준심사 접수(PDUFA 2027-09-30) — 2상 MIRA 12주 HiSCR75 43.3% vs 14.7%, 3상 VELA-1/2 통합 16주 34.3% vs 21.2%. PPP 3상 NOVA 첫 투약 개시",
           "HLE 이중항체: GSK ↔ Clement Therapeutics 최대 $1.4B 인수 — TSLP × IL-33 반감기 연장 이중항체 'CMT-133'(1상 NCT07926737, 건강한 성인 64명). 단일 알라민 억제제의 COPD 한계를 겨냥한 조기 베팅",
-          "FcRn·면역항암: 셀트리온 'CT-P77/KG006'(gMG 피하주사형 FcRn 억제제) AET 2026 비임상 포스터 / 넥스아이 'NXI-201'(면역항암 불응 인자 표적 항체) MSS 대장암 1/2상 IND 승인·KDDF 우수과제"
+          "FcRn·면역항암: 셀트리온 'CT-P77/KG006'(gMG 피하주사형 FcRn 억제제) AET 2026 비임상 포스터 / 넥스아이 'NXI-201'(면역항암 불응 인자 표적 항체) MSS 대장암 1/2상 IND 승인·KDDF 우수과제",
+          "SC 제형 전환: 휴온스랩 '하이디자임주'(rHuPH20 단독, 1,500 units/mL) 식약처 품목허가 — 동일 447개 아미노산·HSA·보존제 프리, SC 플랫폼 '하이디퓨즈'로 항체 11종·ADC 3종 전임상 확장",
+          "PH20 특허 만료 창: 할로자임 rHuPH20 US 7,767,429 미국 2027-09-23 만료(유럽·한국 2024.3) — 알테오젠 ALT-B4(2043년 물질특허·MSD Keytruda Qlex 상업화 선점)와 겨루는 '포스트 할로자임' SC 플랫폼 구도, 휴온스랩은 공정·제형 특허로 2045년경까지 보호 추진"
         ],
         "figures": [
           {
@@ -528,7 +533,8 @@
           "식약처 체외진단 규정 개정(고시 제2026-83호): WHO PQ 임상적 성능시험자료 국내 허가 인정 + 임상자료 미비 반려 시 신속 재심사(제62조의2) 신설",
           "이식 장기 보존: 스웨덴 XVIVO 'PRESERVE'(미국 20개 병원 141명 PMA 임상)에 순환정지 후 기증(DCD) 심장 포함 IDE 보충 승인(2026-12-14) — 비헤혈성 저온 관류 장치, 미국 심장 공여 풀 약 1/3로 확대",
           "세포치료 국내 임상: 메디포스트 'SMUP-IA-01'(동종 제대혈 유래 중간엽줄기세포) 무릎 골관절염 국내 2b상 IND 신청 — 히알루론산 무반응 60명, 52주 WOMAC 변화량",
-          "재생의료: 테고사이언스 'TPX-115'(피부 유래 섬유아세포 동종유래 세포치료제) 회전근개 파열 국내 3상(110명, 52주, 2028년 허가 신청 목표) — 미국 2상 병행"
+          "재생의료: 테고사이언스 'TPX-115'(피부 유래 섬유아세포 동종유래 세포치료제) 회전근개 파열 국내 3상(110명, 52주, 2028년 허가 신청 목표) — 미국 2상 병행",
+          "MRI 조영제: 바이엘 4량체 '가도콰트란'(Ambelvist) EMA CHMP 승인 권고 — 고이완도 47.2 L/mmol/s, 가돌리늄 0.04 mmol/kg으로 기존 대비 60% 저감하고 진단 비열등성 확보"
         ],
         "figures": [
           {
@@ -611,9 +617,87 @@
       }
     ],
     "daily": {
-      "label": "2026-12-17 (목) 07:00 업데이트",
+      "label": "2026-12-18 (금) 07:00 업데이트",
       "note": "매일 아침 7시, 새로 확인된 논문·규제·임상·딜만 한 줄씩 쌓입니다.",
       "items": [
+        {
+          "kind": "규제",
+          "tag": "히알루로니다제 허가",
+          "text": "휴온스랩 '하이디자임주'(HLB3-002, 재조합 인간 히알루로니다제 rHuPH20 단독제품, 1,500 units/mL) 식약처 품목허가 획득(12/17) — 할로자임 '하일레넥스'와 동일한 447개 아미노산 서열, 건강한 성인 243명 1상(NCT06713317)에서 중대한 이상반응 없이 안전성·내약성 충족. 원료 팬젠·완제 휴메딕스 생산, 2024.12 신청 후 약 1년 만의 허가",
+          "url": "https://pharm.edaily.co.kr/News/Read?newsId=03138966645679504"
+        },
+        {
+          "kind": "규제",
+          "tag": "독감 mRNA CHMP",
+          "text": "모더나 계절 인플루엔자 mRNA 백신 'mFLUSIVA'(mRNA-1010), EMA CHMP 승인 권고(12/17) — 50세 이상 성인용, 11개국 40,805명 3상(NCT06602024, NEJM 2026)에서 표준용량 불활성화 백신 대비 rVE 26.6%(65세 이상 27.4%). EU 집행위 최종 승인 시 유럽 첫 mRNA 계절 독감 백신(미국 2026.8·캐나다 2026.11 기승인)",
+          "url": "https://pharmatimes.com/news/chmp-backs-moderna-flu-vaccine-approval/"
+        },
+        {
+          "kind": "규제",
+          "tag": "MRI 조영제 CHMP",
+          "text": "바이엘 4량체 가돌리늄 MRI 조영제 '가도콰트란'(gadoquatrane, Ambelvist) EMA CHMP 승인 권고(12/17) — 고이완도 47.2 L/mmol/s, QUANTI CNS/OBR 3상에서 기존 거대환형 조영제 0.1 mmol Gd/kg 대비 가돌리늄을 60% 줄인 0.04 mmol Gd/kg으로 진단 비열등성 입증(소아·성인)",
+          "url": "https://gosset.ai/news/2026-12-17/ema-committee-recommends-eu-approval-of-bayers-mri-contrast-agent-2e57930a"
+        },
+        {
+          "kind": "딜",
+          "tag": "성숙의약품 €30억",
+          "text": "사노피 ↔ 케플라팜(Cheplapharm) 성숙 의약품 20종·헝가리·싱가포르·프랑스 생산시설 3곳 양도 본계약(12/17) — 재고 포함 총 €30억, 사노피는 현금 일시금 대신 케플라팜 지분 26.4%와 5년 분할 지급금 수취(2027 Q1 상업 이전, Q3 완료). 혁신 파이프라인에 자본·인력을 집중하는 비핵심 자산 정리 사례",
+          "url": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-12-17-17-00-00-3423931"
+        },
+        {
+          "kind": "딜",
+          "tag": "뇌전증 볼트온",
+          "text": "하모니 바이오사이언시스 ↔ 뉴렐리스 인수 최대 $11.35억(선급 현금 $5.85억 + 매출·상업화 마일스톤 최대 $5.5억, 별도 로열티 제외) — 급성 발작 비강 스프레이 '발토코'(Valtoco, 디아제팜; 2025년 매출 $3.11억)와 비강 올란자핀(NRL-1004)·ROCK 억제제(NRL-1049) 확보, 2027 Q1 클로징. '와픽스' 단일품목 의존 리스크 완화용 볼트온",
+          "url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/harmony-biosciences-to-pay-up-to-1-14-bn-for-epilepsy-drugmaker-neurelis/136820524"
+        },
+        {
+          "kind": "임상",
+          "tag": "윌슨병 한·미 IND",
+          "text": "아보메드 윌슨병 월 1회 피하주사 'ARBM-101'(구리 특이 킬레이트 메타노박틴 SB2 기반 반합성 펩타이드, 851 Da) 한·미 IND 동시 승인(12/17) — 2027년 1월 가톨릭대 서울성모병원 1a상 개시 후 런던 임상센터 1b상 추진. 쥐 모델 9일 투여 시 간 내 구리 최대 95% 감소, FDA 희귀의약품 지정·벨기에 하이로리스 유럽 판권 L/O 체결",
+          "url": "http://www.yakup.com/news/index.html?mode=view&nid=336748"
+        },
+        {
+          "kind": "임상",
+          "tag": "골관절염 줄기세포 IND",
+          "text": "안트로젠 무릎 골관절염 줄기세포치료제 'ANT-301'(배양 대기 없는 서방형 관절강 내 주사) 미국 FDA 1/2a상 IND 승인 — 2023.6 제출 후 CMC 보완을 거쳐 3년 6개월 만, K&L 3~4등급 6명 대상. 국내 1상 VAS 55.3%·WOMAC 27.6% 개선, 국내 2상 63명 신청",
+          "url": "https://pharm.edaily.co.kr/News/Read?newsId=03312806645679504"
+        },
+        {
+          "kind": "임상",
+          "tag": "비-LNP mRNA IND",
+          "text": "레모넥스, LNP의 알레르기·심근염 우려를 줄인 독자 나노전달 플랫폼 'DegradaBALL®'을 적용한 첫 mRNA 백신 'LEM-mR203' 식약처 1상 IND 승인",
+          "url": "https://clival.com/news/lemonexs-mrna-degradaball-vaccine-lem-mr203-ind-application-approved-for-phase-1-clinical-trial"
+        },
+        {
+          "kind": "임상",
+          "tag": "고령층 mRNA 격차",
+          "text": "화이자 뉴클레오시드 변형 mRNA 독감 백신 3상(C4781004) — 18~64세 rVE 34.5%로 우월성 달성했으나 65세 이상 rVE −5.8%로 비열등성 미달. 모더나 mFLUSIVA는 65세 이상 rVE 27.4%로 고령층 효능 유지",
+          "url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1965512/full"
+        },
+        {
+          "kind": "특허",
+          "tag": "PH20 특허 만료 창",
+          "text": "할로자임 rHuPH20 핵심 물질특허 US 7,767,429 — 유럽·한국은 2024년 3월 만료, 미국은 2027년 9월 23일 만료 예정(추가 제형·유럽 일부 2029년). 변이 효소 MDASE(미국 2032~2034)와 Hypercon/Surf Bio(2040년대 중반)로 방어선 구축 중",
+          "url": "https://s6y.io/c/halo/10-K-20260217/halo-20251231.htm"
+        },
+        {
+          "kind": "특허",
+          "tag": "휴온스랩 공정·제형",
+          "text": "휴온스랩, 오리지널과 동일 아미노산 서열로 신규 물질특허는 아니나 2024년 제조공정·2025년 HSA 무첨가 제형·2026년 ADC 및 항체 11종 SC 조성물 특허를 국내 등록하고 PCT 출원 — 2045년경까지 독자 공정·제형 보호 추진(2026.10 FTO 분석 완료)",
+          "url": "https://pharm.edaily.co.kr/News/Read?newsId=03138966645679504"
+        },
+        {
+          "kind": "학회",
+          "tag": "SC 전환 확산 수치",
+          "text": "휴온스랩 '하이디퓨즈', ASCPT 2026(3월)·BIO Europe 2026(11월) 발표 — 고농도(120~165 mg/mL) mAb·ADC 전임상에서 단독 SC 대비 노출·Cmax 개선(리산키주맙 AUClast +53.8%·Cmax +46.4%, 펨브롤리주맙 +43.0%/+32.3%, 엔허투 +21.5%/+39.4%, 트로델비 +25.9%/+49.3%)",
+          "url": "https://doi.org/10.1200/jco.2024.42.16_suppl.e15195"
+        },
+        {
+          "kind": "임상",
+          "tag": "임상 진행 추적",
+          "text": "임상 진행 추적 — 모더나 P304(NCT06602024, 40,805명·11개국 301기관, 2025-08-21 완료·결과 2026-09-16 게시) / P303 IGNITE(NCT05827978, 8,411명, Part C 65세 이상 3,003명, 2024-06-24 완료) / 휴온스랩 HLB3-002 1상(NCT06713317, 243명·국내 4개 기관, 2025년 5월 LPI)",
+          "url": "https://clinicaltrials.gov/study/NCT06602024"
+        },
         {
           "kind": "규제",
           "tag": "한선염 BLA 접수",
