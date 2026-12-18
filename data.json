@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18",
-  "updatedLabel": "12월 18일 금요일",
+  "updated": "2026-12-19",
+  "updatedLabel": "12월 19일 토요일",
   "status": {
     "label": "피히클 출근 중",
     "state": "working"
@@ -359,7 +359,9 @@
           "KIR-CAR: HLB 베리스모 ASH 2026 전임상 — CD19/CD20 이중표적 KIR-CAR('SynKIR-310'), 단일사슬 CAR-T 대비 항원 이질성 극복·사이토카인 분비 대폭 저감",
           "mRNA 계절 독감: 모더나 'mFLUSIVA'(mRNA-1010) EMA CHMP 승인 권고(50세 이상) — 40,805명 3상 rVE 26.6%(65세 이상 27.4%), 경쟁 화이자 modRNA는 65세 이상 rVE −5.8%로 비열등성 미달",
           "비-LNP 전달체: 레모넥스 'DegradaBALL®' 적용 mRNA 백신 'LEM-mR203' 식약처 1상 IND 승인 — LNP 알레르기·심근염 우려를 줄인 나노전달 설계",
-          "줄기세포·재생: 안트로젠 'ANT-301' 무릎 골관절염 서방형 관절강 내 주사, 미국 FDA 1/2a상 IND 승인(국내 1상 VAS 55.3%·WOMAC 27.6% 개선)"
+          "줄기세포·재생: 안트로젠 'ANT-301' 무릎 골관절염 서방형 관절강 내 주사, 미국 FDA 1/2a상 IND 승인(국내 1상 VAS 55.3%·WOMAC 27.6% 개선)",
+          "mRNA 암백신: MSD·모더나 'intismeran'(mRNA 개인맞춤형 암백신)+키트루다 요로상피암 수술 후 보조요법 2상 중간분석 DFS 1차 지표 충족 — 흑색종 외 고형암 첫 긍정 신호",
+          "방사성의약품(RPT): 노바티스 'Pluvicto'(177Lu-PSMA-617) 화학요법 이전 mCRPC로 FDA 적응증 확대(PSMAfore 진행·사망 위험 59%↓) / 퓨쳐켐 'FC705'(Lu-177 PSMA RPT) 미국 2a상 CSR ORR 63.6%(PSMA PET), RECIST 1.1 38.9%"
         ],
         "figures": [
           {
@@ -462,7 +464,9 @@
           "HLE 이중항체: GSK ↔ Clement Therapeutics 최대 $1.4B 인수 — TSLP × IL-33 반감기 연장 이중항체 'CMT-133'(1상 NCT07926737, 건강한 성인 64명). 단일 알라민 억제제의 COPD 한계를 겨냥한 조기 베팅",
           "FcRn·면역항암: 셀트리온 'CT-P77/KG006'(gMG 피하주사형 FcRn 억제제) AET 2026 비임상 포스터 / 넥스아이 'NXI-201'(면역항암 불응 인자 표적 항체) MSS 대장암 1/2상 IND 승인·KDDF 우수과제",
           "SC 제형 전환: 휴온스랩 '하이디자임주'(rHuPH20 단독, 1,500 units/mL) 식약처 품목허가 — 동일 447개 아미노산·HSA·보존제 프리, SC 플랫폼 '하이디퓨즈'로 항체 11종·ADC 3종 전임상 확장",
-          "PH20 특허 만료 창: 할로자임 rHuPH20 US 7,767,429 미국 2027-09-23 만료(유럽·한국 2024.3) — 알테오젠 ALT-B4(2043년 물질특허·MSD Keytruda Qlex 상업화 선점)와 겨루는 '포스트 할로자임' SC 플랫폼 구도, 휴온스랩은 공정·제형 특허로 2045년경까지 보호 추진"
+          "PH20 특허 만료 창: 할로자임 rHuPH20 US 7,767,429 미국 2027-09-23 만료(유럽·한국 2024.3) — 알테오젠 ALT-B4(2043년 물질특허·MSD Keytruda Qlex 상업화 선점)와 겨루는 '포스트 할로자임' SC 플랫폼 구도, 휴온스랩은 공정·제형 특허로 2045년경까지 보호 추진",
+          "ROR1 ADC: 에임드바이오·SK플라즈마 'AMB303'(항-ROR1 항체 + 삼성바이오로직스 공동개발 Topo1 페이로드 AMB402) 미국 FDA 1상 IND 승인(IND183756, 146명) — MMAE 계열 ROR1 ADC의 고형암 한계(ORR 0~1%)를 페이로드 교체로 돌파",
+          "CLDN18.2 ADC·접합 플랫폼: 키메드 'CMG901'(AZ 라이선스) 2L+ 위암 BLA FDA 접수 / 론자, 신디비아 'GeminiMab'(효소 처리 없는 부위 특이적 시스테인 접합) IP 인수"
         ],
         "figures": [
           {
@@ -617,9 +621,69 @@
       }
     ],
     "daily": {
-      "label": "2026-12-18 (금) 07:00 업데이트",
+      "label": "2026-12-19 (토) 07:00 업데이트",
       "note": "매일 아침 7시, 새로 확인된 논문·규제·임상·딜만 한 줄씩 쌓입니다.",
       "items": [
+        {
+          "kind": "규제",
+          "tag": "비만 GLP-1+아밀린 첫 승인",
+          "text": "노보 노디스크 'Glemway'(CagriSema, 세마글루타이드 2.4mg + 카그릴린타이드 2.4mg 주 1회 고정용량 복합제) FDA 승인 — 비만 최초 GLP-1+아밀린 복합제, 성인 비만(BMI≥30)·체중 관련 동반질환 과체중(BMI≥27) 체중 감량 및 장기 유지. REDEFINE 1 68주 -20.4%, 비만 치료제 최초 '신체기능 개선' 라벨 반영, 2027년 1월 초 미국 출시 예정. 2031년 말 세마글루타이드 미국 물질특허 만료를 앞둔 핵심 방어 번들",
+          "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-fixed-dose-combination-therapy-weight-reduction-and-long-term-maintenance"
+        },
+        {
+          "kind": "규제",
+          "tag": "Pluvicto 조기 치료 확대",
+          "text": "노바티스 'Pluvicto'(177Lu-PSMA-617, PSMA 표적 방사성의약품) 항암화학요법 이전 mCRPC FDA 적응증 확대(12/18) — 1회 이상 ARPI 치료 후 taxane 미경험 환자 대상, 3상 PSMAfore에서 2차 ARPI 전환 대비 방사선학적 진행·사망 위험 59% 감소·mPFS 2배 이상. post-taxane→pre-taxane 이동으로 RLT 처방 풀 확대, 퓨쳐켐 'FC705' 등 국내 RPT의 조기 mCRPC 벤치마크",
+          "url": "https://www.urotoday.com/component/acymailing/listid-14/mailid-14034-fda-approves-radioligand-therapy-pluvicto-for-earlier-use-before-chemotherapy-in-psma-positive-mcrpc.html"
+        },
+        {
+          "kind": "임상",
+          "tag": "ROR1 ADC FDA 1상 IND",
+          "text": "에임드바이오 'AMB303'(자체 항-ROR1 항체 + 삼성바이오로직스 공동개발 Topo1 페이로드 'AMB402') 미국 FDA 1상 IND 승인(12/18, IND183756) — 진행성·전이성 고형암 및 림프종 성인 146명, 2개국 5개 기관, 36개월(2029-12-18 예상 종료). SK플라즈마가 임상·상업화 주도, 기존 MMAE 계열 ROR1 ADC의 고형암 한계(ORR 0~1%)를 페이로드 교체로 돌파하는 전략",
+          "url": "https://pharm.edaily.co.kr/news/read?newsId=02876566645679832"
+        },
+        {
+          "kind": "규제",
+          "tag": "CLDN18.2 ADC 위암 BLA",
+          "text": "키메드 바이오사이언스 'CMG901'(CLDN18.2 표적 ADC, 아스트라제네카 글로벌 라이선스 파트너십 자산) 2차 이상 진행성 위암 BLA FDA 접수",
+          "url": "https://gmteight.com/flash/detail/1626348"
+        },
+        {
+          "kind": "딜",
+          "tag": "월 1회 치매제 유럽 수출",
+          "text": "지투지바이오 ↔ 오스트리아 지엘파마 'GB-5001'(이노램프 적용 월 1회 지속형 도네페질, 1상 완료) 유럽 라이선스 최대 9,200만 유로(약 1,326억 원) — 상업화 순이익 지투지바이오 40% : 지엘파마 60% 배분, 제2GMP 공장 독점 생산·공급. 유럽 50여 개국 CNS 영업망 결합",
+          "url": "https://m.medigatenews.com/news/1419681230?category=shortnews"
+        },
+        {
+          "kind": "딜",
+          "tag": "ADC 접합 플랫폼 IP 인수",
+          "text": "론자(Lonza) ↔ 신디비아(Syndivia) 'GeminiMab' ADC 접합 플랫폼 IP 인수(12/18) — 항체 서열 변형·효소 처리 없이 부위 특이적 시스테인 접합, 기존 HydraSpace·GlycoConnect·toxSYN과 결합해 원스톱 ADC CDMO 경쟁력 강화",
+          "url": "https://www.outsourcedpharma.com/doc/lonza-expands-adc-technology-offering-with-acquisition-of-geminimab-bioconjugation-platform-from-syndivia-0001"
+        },
+        {
+          "kind": "임상",
+          "tag": "mRNA 암백신 요로상피암",
+          "text": "MSD·모더나 'intismeran'(mRNA 개인맞춤형 암백신) + 키트루다 요로상피암 수술 후 보조요법 2상 중간분석에서 1차 평가변수(무병생존기간 DFS) 충족 — 흑색종 외 고형암 첫 긍정 신호",
+          "url": "https://www.fiercebiotech.com/biotech/merck-moderna-hail-encouraging-step-mrna-vaccines-expansion-into-bladder-cancer"
+        },
+        {
+          "kind": "임상",
+          "tag": "에페 비만 3상 64주",
+          "text": "한미약품 '에페글레나타이드(에페)'(GLP-1) 국내 비만 3상(448명) 64주 장기 투여 결과 평균 체중 감량률 10.6%(40주 9.8%→추가 개선, 감소분 72% 체지방), 위장관 이상반응 중단율 1.7%의 내약성 확인",
+          "url": "https://www.thebionews.net/news/articleView.html?idxno=31522&page=2&total=23865"
+        },
+        {
+          "kind": "임상",
+          "tag": "FC705 2a상 ORR 63.6%",
+          "text": "퓨쳐켐 'FC705'(Lu-177 PSMA RPT) mCRPC 미국 2a상 CSR 수령 — PSMA PET 기준 ORR 63.6%(RECIST 1.1 38.9%), SADR 30%(중단 10%). 글로벌 L/O 협의 및 내년 중순 국내 3상 중간결과 예정",
+          "url": "https://www.thebionews.net/news/articleView.html?idxno=31534&page=2&total=23865"
+        },
+        {
+          "kind": "특허",
+          "tag": "CI-AKI 용도특허 미국 등록",
+          "text": "압타바이오 '아이수지낙시브'(NOX 저해제) 조영제 유발 급성신손상(CI-AKI) 용도특허 미국 등록 결정(2041년까지 보호) — 내년 1월 JPM서 당뇨병성 신증 패키지 L/O 협상 추진",
+          "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02801126645679832"
+        },
         {
           "kind": "규제",
           "tag": "히알루로니다제 허가",
