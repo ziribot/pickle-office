@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19",
-  "updatedLabel": "12월 19일 토요일",
+  "updated": "2026-12-20",
+  "updatedLabel": "12월 20일 일요일",
   "status": {
     "label": "피히클 출근 중",
     "state": "working"
@@ -361,7 +361,8 @@
           "비-LNP 전달체: 레모넥스 'DegradaBALL®' 적용 mRNA 백신 'LEM-mR203' 식약처 1상 IND 승인 — LNP 알레르기·심근염 우려를 줄인 나노전달 설계",
           "줄기세포·재생: 안트로젠 'ANT-301' 무릎 골관절염 서방형 관절강 내 주사, 미국 FDA 1/2a상 IND 승인(국내 1상 VAS 55.3%·WOMAC 27.6% 개선)",
           "mRNA 암백신: MSD·모더나 'intismeran'(mRNA 개인맞춤형 암백신)+키트루다 요로상피암 수술 후 보조요법 2상 중간분석 DFS 1차 지표 충족 — 흑색종 외 고형암 첫 긍정 신호",
-          "방사성의약품(RPT): 노바티스 'Pluvicto'(177Lu-PSMA-617) 화학요법 이전 mCRPC로 FDA 적응증 확대(PSMAfore 진행·사망 위험 59%↓) / 퓨쳐켐 'FC705'(Lu-177 PSMA RPT) 미국 2a상 CSR ORR 63.6%(PSMA PET), RECIST 1.1 38.9%"
+          "방사성의약품(RPT): 노바티스 'Pluvicto'(177Lu-PSMA-617) 화학요법 이전 mCRPC로 FDA 적응증 확대(PSMAfore 진행·사망 위험 59%↓) / 퓨쳐켐 'FC705'(Lu-177 PSMA RPT) 미국 2a상 CSR ORR 63.6%(PSMA PET), RECIST 1.1 38.9%",
+          "FDA 초기임상 가속: 'Operation TrialBlazer' 신속 IND 파일럿 첫 9개 스폰서-적격연구기관(QRI) 파트너십 — CBER 4쌍 등 세포·유전자치료제(CGT) 포함, IND→FIH 6~12개월 단축 롤링 제출"
         ],
         "figures": [
           {
@@ -466,7 +467,10 @@
           "SC 제형 전환: 휴온스랩 '하이디자임주'(rHuPH20 단독, 1,500 units/mL) 식약처 품목허가 — 동일 447개 아미노산·HSA·보존제 프리, SC 플랫폼 '하이디퓨즈'로 항체 11종·ADC 3종 전임상 확장",
           "PH20 특허 만료 창: 할로자임 rHuPH20 US 7,767,429 미국 2027-09-23 만료(유럽·한국 2024.3) — 알테오젠 ALT-B4(2043년 물질특허·MSD Keytruda Qlex 상업화 선점)와 겨루는 '포스트 할로자임' SC 플랫폼 구도, 휴온스랩은 공정·제형 특허로 2045년경까지 보호 추진",
           "ROR1 ADC: 에임드바이오·SK플라즈마 'AMB303'(항-ROR1 항체 + 삼성바이오로직스 공동개발 Topo1 페이로드 AMB402) 미국 FDA 1상 IND 승인(IND183756, 146명) — MMAE 계열 ROR1 ADC의 고형암 한계(ORR 0~1%)를 페이로드 교체로 돌파",
-          "CLDN18.2 ADC·접합 플랫폼: 키메드 'CMG901'(AZ 라이선스) 2L+ 위암 BLA FDA 접수 / 론자, 신디비아 'GeminiMab'(효소 처리 없는 부위 특이적 시스테인 접합) IP 인수"
+          "CLDN18.2 ADC·접합 플랫폼: 키메드 'CMG901'(AZ 라이선스) 2L+ 위암 BLA FDA 접수 / 론자, 신디비아 'GeminiMab'(효소 처리 없는 부위 특이적 시스테인 접합) IP 인수",
+          "TROP2 ADC: MSD·켈런 'sac-TMT'(sacituzumab tirumotecan) 자궁내막암 3상 TroFuse-005 — mOS 19.0 vs 12.1개월(HR 0.68), mPFS 7.2 vs 3.9개월(HR 0.59), ORR 35.1%, FDA BLA 우선심사(PDUFA 2027-06-15)",
+          "IgG 분해 효소: Hansa 'Idefirix(imlifidase)' EMA 정식 허가 전환 신청 검증 완료 — PAES 3상 1년 이식편 부전 없는 생존율 90%, 12/28 CHMP 심사 개시, 항-AAV 항체 전처치로 유전자치료제 병용 확장",
+          "abatacept 바이오시밀러: 닥터 레디스 IV 제형(CTLA-4-Ig) FDA BLA 보완요구서한(CRL, 12/18 공시) — 류마티스·건선성·소아 특발성 관절염"
         ],
         "figures": [
           {
@@ -621,9 +625,57 @@
       }
     ],
     "daily": {
-      "label": "2026-12-19 (토) 07:00 업데이트",
+      "label": "2026-12-20 (일) 07:00 업데이트",
       "note": "매일 아침 7시, 새로 확인된 논문·규제·임상·딜만 한 줄씩 쌓입니다.",
       "items": [
+        {
+          "kind": "규제",
+          "tag": "FDA 초기임상 가속 9쌍",
+          "text": "FDA, 초기 임상(IND→FIH) 기간을 6~12개월 단축하는 임상시험 개편안과 신속 IND 파일럿 'Operation TrialBlazer' 첫 9개 스폰서-적격연구기관(QRI) 파트너십 공개(12/18~19) — CDER 5쌍(Avacta–Medspace, HoneyBear–Parexel, Edward Via–PPD, Myra EB–Allucent, Slate Bio–UPMC)·CBER 4쌍(InterAct–UT Southwestern, Vyriad–Dana-Farber, StrongHolt–Franklin Biolabs, APstem–Kinexum), 저분자~세포·유전자치료제(CGT) 포함. 롤링 제출로 clinical hold를 줄이고 중국의 초기 임상 속도에 대응",
+          "url": "https://firstwordpharma.com/story/8585236"
+        },
+        {
+          "kind": "규제",
+          "tag": "Praxis relutrigine CRL",
+          "text": "FDA, 프락시스 'relutrigine'(소분자 NaV 조절제, SCN2A/SCN8A 발달성·간질성 뇌병증) NDA 보완요구서한(CRL) 사유 공개(12/19) — 중추 2/3상 EMBOLD 조기 중단을 권고한 DMC 6명 중 4명이 사내 직원, 프로토콜 12차 개정에서 중간분석 추가·SAP가 DMC 회의 1주 전 확정, 두 투여군 데이터를 합쳐 4주 위약과 비교해 무작위 대조 훼손. 3상 EMERALD(2027 Q1 결과)는 확증 근거로 열어둬",
+          "url": "https://www.fdaweb.com/fda-faults-praxis-trial-monitoring-committee-in-relutrigine-rejection/"
+        },
+        {
+          "kind": "규제",
+          "tag": "abatacept 바이오시밀러 CRL",
+          "text": "닥터 레디스, FDA로부터 'abatacept'(CTLA-4-Ig, T세포 공동자극 억제제) 정맥주사(IV) 바이오시밀러 BLA 보완요구서한(CRL) 수령(12/18, 12/19 공시) — 류마티스·건선성·소아 특발성 관절염 대상. 기존 허가 품목·파이프라인 영향은 없으며 해결 타임라인은 미공개",
+          "url": "https://www.cnbctv18.com/business/companies/dr-reddys-share-price-usfda-approval-delay-for-arthritis-drug-abatacept-biosimilar-drl-ab-20057433.htm"
+        },
+        {
+          "kind": "규제",
+          "tag": "Idefirix 정식 허가 전환",
+          "text": "EMA, 한사 바이오파마 'Idefirix(imlifidase)' 조건부 허가→정식 품목허가 전환 신청 검증 완료(12/19) — Streptococcus pyogenes 유래 재조합 IgG 분해 효소(투여 2~6시간 내 모든 IgG 절단), 사망 기증자 교차반응 양성 고감작 성인 신장이식 탈감작. PAES 3상 1년 이식편 부전 없는 생존율 90%, 12/28 CHMP 심사 개시, SERB에서 €500만 마일스톤 수령",
+          "url": "https://www.hansabiopharma.com/media/press-releases/2026/hansa-biopharma-announce-successful-ema-validation-of-application-for-full-marketing-authorization-of-idefirix-in-europe/"
+        },
+        {
+          "kind": "임상",
+          "tag": "sac-TMT 자궁내막암 3상",
+          "text": "MSD 'sacituzumab tirumotecan'(sac-TMT, TROP2 ADC; Kelun-Biotech 원개발, 이기능성 링커 + belotecan 유래 Topo1 저해제) 자궁내막암 3상 TroFuse-005(N=776) — 백금기반 화학요법·항-PD-1/L1 후 진행·재발성에서 mOS 19.0 vs 12.1개월(HR 0.68, 사망 위험 32%↓), mPFS 7.2 vs 3.9개월(HR 0.59), ORR 35.1% vs 17.3%, Grade≥3 TRAE 54.4% vs 41.4%. FDA BLA 우선심사 접수(PDUFA 2027-06-15)",
+          "url": "https://www.onclive.com/view/sac-tmt-improves-pfs-and-os-is-under-fda-priority-review-in-previously-treated-endometrial-cancer"
+        },
+        {
+          "kind": "시장",
+          "tag": "K-바이오 기술수출 역성장",
+          "text": "한국제약바이오협회, 2026년 국내 제약·바이오 기술수출 23조 1,977억 원(17건)으로 전년(26조 8,898억 원, 20건) 대비 13.7% 감소 — 중국 바이오 굴기(연간 $200B 전망)와 코스닥 기술특례상장 신약 바이오텍 5건(5년래 최저) 등 IPO·유동성 위축이 겹친 결과. 2026~2033년 글로벌 $300B(약 401조 원) 특허절벽 대응이 과제",
+          "url": "https://www.mt.co.kr/thebio/2026/12/20/2026121920510710825"
+        },
+        {
+          "kind": "규제",
+          "tag": "국산 신약 4종·심사 240일",
+          "text": "2026년 식약처 허가 국산 신약 4종으로 누적 45호 — 큐로셀 '림카토주'(42호, 국내 첫 CAR-T, 12월 급여 2억 8,001만 원)·퓨쳐켐 '프로스타뷰'(43호)·아주약품·지엘팜텍 '라티카점안액'(44호)·한미약품 '에페'(45호, 첫 처방 100억 원 물량 소진). 식약처는 신약 허가심사 목표 기간을 420→240일로 단축해 2027년 상반기 첫 적용 전망",
+          "url": "https://www.dailymedi.com/news/news_view.php?wr_id=943864"
+        },
+        {
+          "kind": "임상",
+          "tag": "임상 진행 추적",
+          "text": "임상 진행 추적 — sac-TMT TroFuse-005(NCT06132958, 3상, 776명, Active not recruiting, 1차 완료 2028-01-10) / Idefirix PAES(NCT05369975, 3상, 유럽 22개 기관 50명) / ConfIdeS(NCT04935177, 3상, 미국 25개 기관 64명, cPRA≥99.9%, BLA 심사 중)",
+          "url": "https://clinicaltrials.gov/study/NCT06132958"
+        },
         {
           "kind": "규제",
           "tag": "비만 GLP-1+아밀린 첫 승인",
