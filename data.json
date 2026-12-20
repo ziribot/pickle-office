@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20",
-  "updatedLabel": "12월 20일 일요일",
+  "updated": "2026-12-21",
+  "updatedLabel": "12월 21일 월요일",
   "status": {
     "label": "피히클 출근 중",
     "state": "working"
@@ -362,7 +362,9 @@
           "줄기세포·재생: 안트로젠 'ANT-301' 무릎 골관절염 서방형 관절강 내 주사, 미국 FDA 1/2a상 IND 승인(국내 1상 VAS 55.3%·WOMAC 27.6% 개선)",
           "mRNA 암백신: MSD·모더나 'intismeran'(mRNA 개인맞춤형 암백신)+키트루다 요로상피암 수술 후 보조요법 2상 중간분석 DFS 1차 지표 충족 — 흑색종 외 고형암 첫 긍정 신호",
           "방사성의약품(RPT): 노바티스 'Pluvicto'(177Lu-PSMA-617) 화학요법 이전 mCRPC로 FDA 적응증 확대(PSMAfore 진행·사망 위험 59%↓) / 퓨쳐켐 'FC705'(Lu-177 PSMA RPT) 미국 2a상 CSR ORR 63.6%(PSMA PET), RECIST 1.1 38.9%",
-          "FDA 초기임상 가속: 'Operation TrialBlazer' 신속 IND 파일럿 첫 9개 스폰서-적격연구기관(QRI) 파트너십 — CBER 4쌍 등 세포·유전자치료제(CGT) 포함, IND→FIH 6~12개월 단축 롤링 제출"
+          "FDA 초기임상 가속: 'Operation TrialBlazer' 신속 IND 파일럿 첫 9개 스폰서-적격연구기관(QRI) 파트너십 — CBER 4쌍 등 세포·유전자치료제(CGT) 포함, IND→FIH 6~12개월 단축 롤링 제출",
+          "INHBE siRNA: 레푸메디컬·상하이 민웨이 'MWN117'(간 유래 INHBE 억제 비만 주사제) 중국 NMPA 임상 승인(12/21) — 12/14 미국 FDA IND(IND 182860)에 이어 미·중 동시 진입, 영장류 비임상 단회 투여 최대 12주 체지방·내장지방 감소·근육량 증가",
+          "FDA 임상시험 규정 개편: 21 CFR 312 subpart D 39년 만의 전면 개편안 연방관보 게재(12/21, 의견 수렴 2027-03-21) — QbD 위험평가 의무화·Form FDA 1572 폐지/간소화(연 $4,962만 절감)·CRO→'서비스 제공자' 통합·원격 약물배송 유연화, ICH E6(R3) 정합"
         ],
         "figures": [
           {
@@ -470,7 +472,10 @@
           "CLDN18.2 ADC·접합 플랫폼: 키메드 'CMG901'(AZ 라이선스) 2L+ 위암 BLA FDA 접수 / 론자, 신디비아 'GeminiMab'(효소 처리 없는 부위 특이적 시스테인 접합) IP 인수",
           "TROP2 ADC: MSD·켈런 'sac-TMT'(sacituzumab tirumotecan) 자궁내막암 3상 TroFuse-005 — mOS 19.0 vs 12.1개월(HR 0.68), mPFS 7.2 vs 3.9개월(HR 0.59), ORR 35.1%, FDA BLA 우선심사(PDUFA 2027-06-15)",
           "IgG 분해 효소: Hansa 'Idefirix(imlifidase)' EMA 정식 허가 전환 신청 검증 완료 — PAES 3상 1년 이식편 부전 없는 생존율 90%, 12/28 CHMP 심사 개시, 항-AAV 항체 전처치로 유전자치료제 병용 확장",
-          "abatacept 바이오시밀러: 닥터 레디스 IV 제형(CTLA-4-Ig) FDA BLA 보완요구서한(CRL, 12/18 공시) — 류마티스·건선성·소아 특발성 관절염"
+          "abatacept 바이오시밀러: 닥터 레디스 IV 제형(CTLA-4-Ig) FDA BLA 보완요구서한(CRL, 12/18 공시) — 류마티스·건선성·소아 특발성 관절염",
+          "TL1A×IL-23p19 이중항체: 심세레·베링거인겔하임 'SIM0709' 독일 PEI 1상 승인(NCT07958015, 88명 SAD/MAD, 12/7 첫 투약) — 반감기 연장 이중항체, 전임상서 각 단독항체·병용 대비 우월. 과거 AMG966·RG6730의 100% ADA 한계 극복 여부가 1상 관건, BI 라이선스 선급 €4,200만+마일스톤 최대 €10.58억, 특허 WO2026208780A1(2046년 기대)",
+          "IgG 분해 효소: 한사 'Idefirix' FDA BLA CRL(12/18 공시) — 임상 유효성·안전성 결함 아닌 제3자 위탁제조시설 cGMP 실사 지적, Type A 미팅 요청. EMA 정식 허가 전환은 12/28 CHMP 심사 개시",
+          "NexTreg 이중항체: 호트겐 바이오텍 자회사 슌징 'SGT003' 미국 FDA IND 승인 — NMPA(2026.6 승인·9월 1/2a상 첫 투약)에 이어 세계 최초 임상 진입 NexTreg 플랫폼"
         ],
         "figures": [
           {
@@ -625,9 +630,75 @@
       }
     ],
     "daily": {
-      "label": "2026-12-20 (일) 07:00 업데이트",
+      "label": "2026-12-21 (월) 07:00 업데이트",
       "note": "매일 아침 7시, 새로 확인된 논문·규제·임상·딜만 한 줄씩 쌓입니다.",
       "items": [
+        {
+          "kind": "규제",
+          "tag": "Idefirix FDA CRL",
+          "text": "FDA, 한사 바이오파마 'Idefirix(imlifidase)' BLA 보완요구서한(CRL) 수령(12/18 공시) — 임상 유효성·안전성 결함이나 추가 임상시험 요구는 없고, 심사 후반 실사에서 확인된 제3자 위탁제조시설 cGMP 결함만 지적. 재조합 IgG 특이적 분해 효소(투여 2~6시간 내 IgG 항체 절단, 사망 기증자 고감작 신장이식 탈감작), Type A 미팅 요청 예정·현금 여력 2028년까지 확보. 외주 CMC/GMP 실사 리스크가 2027 Q1 미국 출시 일정을 늦춘 대표 사례",
+          "url": "https://novapharmanews.com/eu/news/imlifidase-fda-crl-ema-review-28-dec"
+        },
+        {
+          "kind": "임상",
+          "tag": "SIM0709 독일 1상 승인",
+          "text": "심세레(Simcere)·베링거인겔하임 공동개발 IBD 타깃 반감기 연장 이중항체 'SIM0709'(TL1A × IL-23p19) 독일 PEI·윤리위원회 1상 승인 — 88명 건강한 성인 대상 NCT07958015, 12월 초 첫 투약. 전임상서 각 단독항체(RG6631·guselkumab) 및 병용 대비 우월한 Th17 억제·조직학적 개선, 고용해도 SC 제형. BI 라이선스 선급 €4,200만+마일스톤 최대 €10.58억",
+          "url": "https://gmteight.com/flash/detail/1599065"
+        },
+        {
+          "kind": "임상",
+          "tag": "SGT003 FDA IND",
+          "text": "호트겐 바이오텍 자회사 슌징, 'NexTreg' 기술 플랫폼 기반 세계 최초 임상 진입 이중항체 'SGT003' 주사제 미국 FDA IND 승인 — 중국 NMPA(2026.6 승인, 9월 1/2a상 첫 투약)에 이어 미국 임상 진입",
+          "url": "https://gmteight.com/flash/detail/1629489"
+        },
+        {
+          "kind": "임상",
+          "tag": "INHBE siRNA 중국 임상",
+          "text": "레푸 메디컬 자회사 상하이 민웨이 'MWN117'(간 유래 INHBE 억제 siRNA 비만 주사제) 중국 NMPA 과체중·비만 임상 승인 — 12/14 미국 FDA IND(IND 182860)에 이어 미·중 동시 임상 진입. 영장류 비임상에서 단회 투여 시 최대 12주간 체지방·내장지방 감소·근육량 증가",
+          "url": "https://gmt8press.com/flash/detail/1517930"
+        },
+        {
+          "kind": "규제",
+          "tag": "FDA 임상규정 39년 만 개편",
+          "text": "FDA, 1987년 이후 39년 만에 21 CFR part 312 subpart D(스폰서·연구자 의무) 전면 개편안을 연방관보에 게재(12/21, 의견 수렴 2027-03-21까지) — 품질관리(QbD) 위험평가 의무화, Form FDA 1572 폐지·간소화(연 $4,962만 절감 추산), CRO 용어를 '서비스 제공자(Service Providers)'로 통합, 전자시스템·원격 약물배송 유연화, ICH E6(R3) 정합",
+          "url": "https://www.hlc.com/en/publications/fda-proposes-overhaul-of-clinical-trial-rules"
+        },
+        {
+          "kind": "딜",
+          "tag": "케이캡 유럽 47개국 €529.5M",
+          "text": "HK이노엔 ↔ 이탈리아 메나리니, '케이캡(테고프라잔)' 유럽 5대국(이·스·프·독·영) 포함 유럽·튀르키예·CIS 47개국 독점 등록·상업화 권리 부여(12/17 계약) — 마일스톤 포함 최대 €529.5M(약 7,631억 원), 선급금 비공개+순매출 연동 로열티(최장 20년). 12/15 후지파마 일본 계약에 이어 누적 107개국, 유럽 GERD 시장($3.1B) 최초 P-CAB 허가 노림",
+          "url": "https://www.menarini.com/en-us/news/news-detail/hk-inno-n-and-menarini-group-sign-licensing-agreement-for-tegoprazan.html"
+        },
+        {
+          "kind": "딜",
+          "tag": "소세이·이도르시아 인수",
+          "text": "소세이 헵타레스 ↔ 이도르시아, 일본·한국 법인과 일본·APAC(중국 제외) 판권 인수(12/21 보도) — 시판 'PIVLAZ'(clazosentan)·'daridorexant', 3상 'cenerimod'(SLE)·'lucerastat'(파브리병) 독점 옵션, 최대 5개 추가 임상 후보물질 권리 확보. GPCR 신약개발사에서 통합형(fully integrated) 빅바이오파마로 전환하는 볼트온 M&A",
+          "url": "https://clival.com/news/sosei-heptares-acquires-idorsias-pharmaceuticals-business-in-japan-and-apac"
+        },
+        {
+          "kind": "시장",
+          "tag": "중국 선급금 65%·M&A 공백",
+          "text": "JP모건 집계, 올해 3분기까지 선급금 $50M 이상 글로벌 빅파마 기술도입 딜에서 중국 자산 비중 51%(전년 39%)·중국 기업 선급금 비중 65% — 한국은 플랫폼 L/O 성과에도 2/3상 후기 자산 부족으로 $1B+ 기업 통매각 M&A 사례가 전무하다는 구조적 진단",
+          "url": "https://www.cashfeed.co.kr/posts/16589988"
+        },
+        {
+          "kind": "특허",
+          "tag": "SIM0709 특허 WO2026208780",
+          "text": "심세레 국제특허출원 WO2026208780A1('Anti-TL1AxIL23 bispecific molecule and use thereof', 출원 CN2026/086896 2026-03-30, 공개 2026-10-08) — 정상 존속 시 2046년까지 물질·용도 보호 기대, 각국 진입·심사 진행 중",
+          "url": "https://patentscope.wipo.int/search/en/WO2026208780"
+        },
+        {
+          "kind": "특허",
+          "tag": "케이캡 국내 특허 만료",
+          "text": "케이캡(tegoprazan) 국내 물질특허, 존속기간 연장 등록으로 2031-08-25 만료(2025-02 특허법원 2심 제네릭 소극적 권리범위확인심판 승소 확정)·결정형 특허는 2036-03-12 만료(제네릭사와 별도 무효/항소 소송 진행). 미국은 승인 시 NCE 5년 독점권 기대(Orange Book 등재는 2027-01 FDA 허가 후 확정)",
+          "url": "https://www.koreabiomed.com/news/articleView.html?idxno=26512"
+        },
+        {
+          "kind": "임상",
+          "tag": "임상 진행 추적",
+          "text": "임상 진행 추적 — SIM0709 1상 NCT07958015(건강한 성인 88명 무작위·위약대조 SAD/MAD, 독일 베를린 Charité Research Organisation, 2026-12-07 첫 투약) / 케이캡 TRIUMpH 미국 3상 NCT05587309(미란성 식도염, 1,250명)·NCT05587322(NERD, 800명), Sebela 2026-01-09 NDA 제출(PDUFA 2027-01)",
+          "url": "https://clinicaltrials.gov/study/NCT07958015"
+        },
         {
           "kind": "규제",
           "tag": "FDA 초기임상 가속 9쌍",
