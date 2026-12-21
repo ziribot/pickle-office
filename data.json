@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21",
-  "updatedLabel": "12월 21일 월요일",
+  "updated": "2026-12-22",
+  "updatedLabel": "12월 22일 화요일",
   "status": {
     "label": "피히클 출근 중",
     "state": "working"
@@ -364,7 +364,8 @@
           "방사성의약품(RPT): 노바티스 'Pluvicto'(177Lu-PSMA-617) 화학요법 이전 mCRPC로 FDA 적응증 확대(PSMAfore 진행·사망 위험 59%↓) / 퓨쳐켐 'FC705'(Lu-177 PSMA RPT) 미국 2a상 CSR ORR 63.6%(PSMA PET), RECIST 1.1 38.9%",
           "FDA 초기임상 가속: 'Operation TrialBlazer' 신속 IND 파일럿 첫 9개 스폰서-적격연구기관(QRI) 파트너십 — CBER 4쌍 등 세포·유전자치료제(CGT) 포함, IND→FIH 6~12개월 단축 롤링 제출",
           "INHBE siRNA: 레푸메디컬·상하이 민웨이 'MWN117'(간 유래 INHBE 억제 비만 주사제) 중국 NMPA 임상 승인(12/21) — 12/14 미국 FDA IND(IND 182860)에 이어 미·중 동시 진입, 영장류 비임상 단회 투여 최대 12주 체지방·내장지방 감소·근육량 증가",
-          "FDA 임상시험 규정 개편: 21 CFR 312 subpart D 39년 만의 전면 개편안 연방관보 게재(12/21, 의견 수렴 2027-03-21) — QbD 위험평가 의무화·Form FDA 1572 폐지/간소화(연 $4,962만 절감)·CRO→'서비스 제공자' 통합·원격 약물배송 유연화, ICH E6(R3) 정합"
+          "FDA 임상시험 규정 개편: 21 CFR 312 subpart D 39년 만의 전면 개편안 연방관보 게재(12/21, 의견 수렴 2027-03-21) — QbD 위험평가 의무화·Form FDA 1572 폐지/간소화(연 $4,962만 절감)·CRO→'서비스 제공자' 통합·원격 약물배송 유연화, ICH E6(R3) 정합",
+          "간 외 표적 siRNA 플랫폼: 암젠 ↔ 수플레 테라퓨틱스 'REMEDY™'(수용체 매개 전달, 심장·골격근 제외 간 외 조직·세포 특이적 수용체 리간드에 siRNA 페이로드 접합) 전략 제휴 — 선급금 $500M+지분 투자 $150M~$200M+마일스톤 최대 $6.35B(총 최대 $7.1B), 양사 각자 타깃 선정해 독립 개발"
         ],
         "figures": [
           {
@@ -475,7 +476,9 @@
           "abatacept 바이오시밀러: 닥터 레디스 IV 제형(CTLA-4-Ig) FDA BLA 보완요구서한(CRL, 12/18 공시) — 류마티스·건선성·소아 특발성 관절염",
           "TL1A×IL-23p19 이중항체: 심세레·베링거인겔하임 'SIM0709' 독일 PEI 1상 승인(NCT07958015, 88명 SAD/MAD, 12/7 첫 투약) — 반감기 연장 이중항체, 전임상서 각 단독항체·병용 대비 우월. 과거 AMG966·RG6730의 100% ADA 한계 극복 여부가 1상 관건, BI 라이선스 선급 €4,200만+마일스톤 최대 €10.58억, 특허 WO2026208780A1(2046년 기대)",
           "IgG 분해 효소: 한사 'Idefirix' FDA BLA CRL(12/18 공시) — 임상 유효성·안전성 결함 아닌 제3자 위탁제조시설 cGMP 실사 지적, Type A 미팅 요청. EMA 정식 허가 전환은 12/28 CHMP 심사 개시",
-          "NexTreg 이중항체: 호트겐 바이오텍 자회사 슌징 'SGT003' 미국 FDA IND 승인 — NMPA(2026.6 승인·9월 1/2a상 첫 투약)에 이어 세계 최초 임상 진입 NexTreg 플랫폼"
+          "NexTreg 이중항체: 호트겐 바이오텍 자회사 슌징 'SGT003' 미국 FDA IND 승인 — NMPA(2026.6 승인·9월 1/2a상 첫 투약)에 이어 세계 최초 임상 진입 NexTreg 플랫폼",
+          "혈액암 ADC: 입센 ↔ 코렐리아 전임상 신규 타깃 혈액암 ADC 글로벌 독점 라이선스 — 선급금+마일스톤 최대 $880M+한 자릿수 로열티, IND-enabling 및 후속 임상 전체 주도",
+          "bevacizumab 바이오시밀러: 오로빈도 자회사 큐라텍 바이오로직스 'Bevqolva' EMA CHMP 긍정 의견(12/21) — 항-VEGF-A 인간화 단일클론항체 100·400mg, 전이성 대장암·비편평 비소세포폐암 등, 3개월 내 EC 최종 승인 전망. 오로빈도 유럽 4번째 바이오시밀러"
         ],
         "figures": [
           {
@@ -630,9 +633,93 @@
       }
     ],
     "daily": {
-      "label": "2026-12-21 (월) 07:00 업데이트",
+      "label": "2026-12-22 (화) 07:00 업데이트",
       "note": "매일 아침 7시, 새로 확인된 논문·규제·임상·딜만 한 줄씩 쌓입니다.",
       "items": [
+        {
+          "kind": "규제",
+          "tag": "Lohypto FDA 승인",
+          "text": "FDA, 미네랄리스 테라퓨틱스 'Lohypto(lorundrostat)' 승인 — 조절되지 않는 성인 고혈압 대상 고선택적 알도스테론 합성효소 억제제(ASI), 25mg·50mg 1일 1회 경구. Launch-HTN 3상 50mg 6주차 수축기혈압 위약보정 −8.9 mmHg·12주차 −11.6 mmHg, 5개 임상 약 1,500명. eGFR 30 mL/min/1.73 m²까지 라벨이 허용된 유일한 ASI(2026년 5월 아스트라제네카 baxdrostat에 이은 미국 2번째 ASI), 2027년 1월 초 미국 상업화 예정",
+          "url": "https://ir.mineralystx.com/news-events/press-releases/detail/132/fda-approves-mineralys-therapeutics-lohypto"
+        },
+        {
+          "kind": "규제",
+          "tag": "Cam2029 FDA CRL",
+          "text": "FDA, 카무루스 'Cam2029(Oclaiz)' 말단비대증 NDA에 보완요구서한(CRL) 발행(12/21) — 임상 효능·안전성·제품 품질 결함은 없고 유럽 위탁제조소(CDMO)의 미해결 실사 지적만 사유. 카무루스는 11/30·12/2 미국 내 제조소 교체 및 생물학적동등성 자료를 냈으나 이번 심사 주기 내 미검토. 12/18 한사 'Idefirix' CRL에 이어 연말 FDA의 제3자 CDMO cGMP 실사 엄격화 기조 재확인(EU·영국·호주·캐나다에서는 기승인)",
+          "url": "https://www.pharmexec.com/view/fda-sends-complete-response-letter-hansa-camurus"
+        },
+        {
+          "kind": "규제",
+          "tag": "Bevqolva CHMP 긍정 의견",
+          "text": "유럽의약품청(CHMP), 오로빈도 바이오시밀러 자회사 큐라텍 바이오로직스 'Bevqolva'(아바스틴 bevacizumab 바이오시밀러, 100·400mg) 긍정 의견 — 전이성 대장암·비편평 비소세포폐암 등, 향후 3개월 내 EC 최종 승인 전망. 오로빈도의 유럽 4번째 바이오시밀러",
+          "url": "https://www.pharmaceuticalweekly.com/articles/aurobindo-curateq-wins-positive-chmp-opinion-for-bevqolva-a-bevacizumab-biosimilar"
+        },
+        {
+          "kind": "임상",
+          "tag": "보팡글루타이드 국내 3상 승인",
+          "text": "식약처, JW중외제약 '보팡글루타이드(GZR18)' 국내 2형 당뇨병 3상 승인 — 2주 1회(Q2W) 장기지속형 GLP-1 수용체 작용제(연간 투여 52회→26회), 메트포르민·SGLT-2 억제제 병용에도 혈당 미조절 성인 174명 대상 무작위·이중눈가림·위약대조(분당서울대병원 등). 간앤리에서 도입한 국내 독점 권리로 비만 3상도 병행 심사 중. HK이노엔 주 1회 GLP-1 '이노엔에크노글루타이드펜'은 12/10 GIFT 지정",
+          "url": "https://www.yna.co.kr/view/AKR20261221133400017?section=economy%2Fall"
+        },
+        {
+          "kind": "규제",
+          "tag": "식약처 OPEN 공동심사 개정",
+          "text": "식약처, EMA 주관 바이오의약품 규제기관간 공동심사 'OPEN' 지침서 개정(12/21) — 사전협의→허가신청→서면 공동심사→허가결정 전 과정의 세부절차 구체화, 참여의향서 제출 시 30일 이내 참여 여부 회신. EMA와 병행 심사하되 최종 허가는 국내 독립 결정",
+          "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50620"
+        },
+        {
+          "kind": "딜",
+          "tag": "AbbVie·RAY1225 $2.2B",
+          "text": "애브비 ↔ 중국 광둥 레이노벤트 바이오텍, 2주 1회(Q2W) 편향 작용 GLP-1/GIP 이중작용제 'RAY1225' 중화권 제외 글로벌 독점 개발·제조·상업화 라이선스 — 선급금 $150M+마일스톤 최대 $2.05B(총 최대 $2.2B)+순매출 두 자릿수 로열티. 반감기 약 10일로 월 1회 유지요법 가능성, 중국 3상 REBUILDING-2 52주 위약보정 −20.46%(9mg)·GI 중단율 0%. 주 1회 표준인 위고비·젭바운드 시장에 Q2W 카드",
+          "url": "https://news.abbvie.com/2026-12-21-AbbVie-Enters-into-Exclusive-Licensing-Agreement-with-Raynovent,-Expanding-Obesity-Pipeline"
+        },
+        {
+          "kind": "딜",
+          "tag": "Amgen·REMEDY siRNA $7.1B",
+          "text": "암젠 ↔ 미국 매사추세츠 수플레 테라퓨틱스, 간 외 조직 표적 siRNA 전달 플랫폼 'REMEDY'(수용체 매개 전달, 심장·골격근 제외) 전략 제휴 — 선급금 $500M+지분 투자 $150M~$200M+조건부 마일스톤 최대 $6.35B(총 최대 $7.1B, 로열티 별도), 양사가 각자 타깃을 선정해 독립 개발. RNAi 최대 병목인 간 외 전달 한계를 플랫폼 단위로 선점하려는 초대형 베팅",
+          "url": "https://www.prnewswire.com/news-releases/amgen-and-souffle-therapeutics-announce-broad-strategic-collaboration-to-advance-sirna-medicines-302972380.html"
+        },
+        {
+          "kind": "딜",
+          "tag": "아리바이오 AR1001 $4.7B",
+          "text": "아리바이오 ↔ 중국 푸싱제약, 경구 BBB 투과 PDE5 억제제 기반 알츠하이머병 치료제 'AR1001(mirodenafil)' 본계약 — 5월 글로벌 독점 판권 옵션을 CTAD 2026 3상 톱라인 공개 약 한 달 만에 조기 행사, 중국·동남아 10개국에 미국·유럽·일본 독점 판권 추가. 총 $4.7B(약 6.2조 원, 마일스톤·로열티 포함), 계약 후 30일 내 추가 선급금 1차 $20M, 2027년 하반기 FDA NDA 제출 목표",
+          "url": "https://www.etnews.com/20261221000384"
+        },
+        {
+          "kind": "딜",
+          "tag": "Ipsen·Corellia ADC $880M",
+          "text": "입센 ↔ 코렐리아, 전임상 혈액암 신규 타깃 ADC 글로벌 독점 라이선스 — 선급금+마일스톤 최대 $880M+단계별 한 자릿수 로열티. 같은 날 길리어드·텐타릭스 면역항암 옵션 행사 선급금 $80M, J&J·베락사 T세포 engager 최대 $1.15B, 아스트라제네카·디잘 'Zegfrovy'(sunvozertinib) 총 $1.5B 등 연말 딜 러시",
+          "url": "https://www.ipsen.com/press-release/ipsen-strengthens-oncology-pipeline-through-exclusive-licensing-agreement-with-corellia-to-advance-differentiated-antibody-drug-conjugate-3424868/"
+        },
+        {
+          "kind": "시장",
+          "tag": "국내 기술수출 17건 23.2조",
+          "text": "한국제약바이오협회 집계, 2026년 국내 기업 해외 기술수출 17건·공개 총액 약 23조 2,000억 원(2025년 20건·27조 6,000억 원 대비 약 −16%) — 알테오젠 4건(6.2조)·한미약품 3건(6조)·아리바이오 포함 상위 3사가 전체 80% 이상 차지(전년 59%). 공개 적응증 기준 신규 항암 후보물질 라이선스 아웃 0건, 대사·희귀·CNS·자가면역으로 다변화",
+          "url": "https://www.yna.co.kr/view/AKR20261221119600017"
+        },
+        {
+          "kind": "임상",
+          "tag": "Opzelura HS 3상 혼조",
+          "text": "인사이트 'Opzelura(ruxolitinib cream 1.5%)' 화농성 한선염 TRuE-HS 프로그램 톱라인 — 16주 HiSCR75 1차 지표가 TRuE-HS1 충족(p=0.0001)·TRuE-HS2 미충족(수치상 우위만), 통합 분석 p=0.0034 및 주요 2차 지표는 충족. 신규 안전성 신호 없음",
+          "url": "https://investor.incyte.com/news-releases/news-release-details/incyte-reports-topline-results-phase-3-true-hs-program"
+        },
+        {
+          "kind": "임상",
+          "tag": "Novartis ianalumab 3상 실패",
+          "text": "노바티스 'ianalumab(Khondaya)' 신규 진단 면역혈소판감소증(ITP) 1차 치료 VAYHIT1 3상 — 12개월 투약 종료 후 안정 반응 1차 지표가 통계적 유의성 미충족(수치상 우위만 확인). 2차 치료 3상 VAYHIT2는 앞서 긍정적이었던 만큼 전체 데이터셋으로 규제기관 협의 예정",
+          "url": "https://www.globenewswire.com/news-release/2026/12/21/3424864/0/en/novartis-provides-update-on-phase-iii-vayhit1-study-of-ianalumab-in-first-line-immune-thrombocytopenia.html"
+        },
+        {
+          "kind": "특허",
+          "tag": "RAY1225·AR1001 특허",
+          "text": "RAY1225 핵심 폴리펩타이드 특허 일본 JP 7886963(출원 2023-04-04 기준 2043년 만료 예정, 권리자 레이노벤트) / AR1001은 아밀로이드베타 형성 억제 용도 특허 US 2025/0025468 A1(미국·일본 등록, EPO 등록 결정 통지, 2040년까지 존속)과 PDE5 억제제+GR 길항제 병용 특허 패밀리(2041-04-23 만료 예정)",
+          "url": "https://protocolsignal.co/research/ray1225-bilpatide/"
+        },
+        {
+          "kind": "임상",
+          "tag": "임상 진행 추적",
+          "text": "임상 진행 추적 — RAY1225 비만 3상 NCT06893016(REBUILDING-2) Completed·중국 50개 기관 641명·1차 완료 2026-08-15, T2D 3상 NCT07139535·NCT07139548은 레지스트리 상태 미갱신 / AR1001 글로벌 3상 NCT05531526(POLARIS-AD) Active, not recruiting·13개국 약 230개 기관 1,535명, 최종 종료 예정 2027-10-01, 2027년 하반기 FDA NDA 제출 목표",
+          "url": "https://clinicaltrials.gov/study/NCT06893016"
+        },
         {
           "kind": "규제",
           "tag": "Idefirix FDA CRL",
