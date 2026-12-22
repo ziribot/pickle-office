@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22",
-  "updatedLabel": "12월 22일 화요일",
+  "updated": "2026-12-23",
+  "updatedLabel": "12월 23일 수요일",
   "status": {
     "label": "피히클 출근 중",
     "state": "working"
@@ -365,7 +365,10 @@
           "FDA 초기임상 가속: 'Operation TrialBlazer' 신속 IND 파일럿 첫 9개 스폰서-적격연구기관(QRI) 파트너십 — CBER 4쌍 등 세포·유전자치료제(CGT) 포함, IND→FIH 6~12개월 단축 롤링 제출",
           "INHBE siRNA: 레푸메디컬·상하이 민웨이 'MWN117'(간 유래 INHBE 억제 비만 주사제) 중국 NMPA 임상 승인(12/21) — 12/14 미국 FDA IND(IND 182860)에 이어 미·중 동시 진입, 영장류 비임상 단회 투여 최대 12주 체지방·내장지방 감소·근육량 증가",
           "FDA 임상시험 규정 개편: 21 CFR 312 subpart D 39년 만의 전면 개편안 연방관보 게재(12/21, 의견 수렴 2027-03-21) — QbD 위험평가 의무화·Form FDA 1572 폐지/간소화(연 $4,962만 절감)·CRO→'서비스 제공자' 통합·원격 약물배송 유연화, ICH E6(R3) 정합",
-          "간 외 표적 siRNA 플랫폼: 암젠 ↔ 수플레 테라퓨틱스 'REMEDY™'(수용체 매개 전달, 심장·골격근 제외 간 외 조직·세포 특이적 수용체 리간드에 siRNA 페이로드 접합) 전략 제휴 — 선급금 $500M+지분 투자 $150M~$200M+마일스톤 최대 $6.35B(총 최대 $7.1B), 양사 각자 타깃 선정해 독립 개발"
+          "간 외 표적 siRNA 플랫폼: 암젠 ↔ 수플레 테라퓨틱스 'REMEDY™'(수용체 매개 전달, 심장·골격근 제외 간 외 조직·세포 특이적 수용체 리간드에 siRNA 페이로드 접합) 전략 제휴 — 선급금 $500M+지분 투자 $150M~$200M+마일스톤 최대 $6.35B(총 최대 $7.1B), 양사 각자 타깃 선정해 독립 개발",
+          "BCMA CAR-T: 길리어드·카이트 'Zenddmya(anito-cel)' FDA 가속승인(12/21) — 아셀렉스 D-Domain 자가 BCMA CAR-T, 3차 이상 이전 치료 r/r 다발골수종, iMMagine-1 ORR 95%·CR/sCR 61.0%·mDoR 25.6개월, EU JCA 진행 중",
+          "AAV 유전자치료제: 엘리시젠 'NG101'(AAV8 망막하, aflibercept, CAT311 프로모터, 초저용량 1×10⁹~8×10⁹ vg/eye) FDA 2b상 IND 승인 — wAMD, 1/2a상 52주 주사 89% 감소·SAE/DLT 0건",
+          "흡입형 ASO: 아스트라제네카 ↔ 스플라이센스 전임상 흡입형 ASO 호흡기 프로그램 글로벌 독점 라이선스 — 최대 $440M"
         ],
         "figures": [
           {
@@ -478,7 +481,8 @@
           "IgG 분해 효소: 한사 'Idefirix' FDA BLA CRL(12/18 공시) — 임상 유효성·안전성 결함 아닌 제3자 위탁제조시설 cGMP 실사 지적, Type A 미팅 요청. EMA 정식 허가 전환은 12/28 CHMP 심사 개시",
           "NexTreg 이중항체: 호트겐 바이오텍 자회사 슌징 'SGT003' 미국 FDA IND 승인 — NMPA(2026.6 승인·9월 1/2a상 첫 투약)에 이어 세계 최초 임상 진입 NexTreg 플랫폼",
           "혈액암 ADC: 입센 ↔ 코렐리아 전임상 신규 타깃 혈액암 ADC 글로벌 독점 라이선스 — 선급금+마일스톤 최대 $880M+한 자릿수 로열티, IND-enabling 및 후속 임상 전체 주도",
-          "bevacizumab 바이오시밀러: 오로빈도 자회사 큐라텍 바이오로직스 'Bevqolva' EMA CHMP 긍정 의견(12/21) — 항-VEGF-A 인간화 단일클론항체 100·400mg, 전이성 대장암·비편평 비소세포폐암 등, 3개월 내 EC 최종 승인 전망. 오로빈도 유럽 4번째 바이오시밀러"
+          "bevacizumab 바이오시밀러: 오로빈도 자회사 큐라텍 바이오로직스 'Bevqolva' EMA CHMP 긍정 의견(12/21) — 항-VEGF-A 인간화 단일클론항체 100·400mg, 전이성 대장암·비편평 비소세포폐암 등, 3개월 내 EC 최종 승인 전망. 오로빈도 유럽 4번째 바이오시밀러",
+          "소아 IBD: 다케다 'Entyvio(vedolizumab)' IV FDA 2세 이상 소아 궤양성 대장염·크론병 승인 — 최초·유일 장 선택적 α4β7 인테그린 항체(Kepler·Webb 3상)"
         ],
         "figures": [
           {
@@ -615,7 +619,8 @@
           "규제 표준화: 식약처 「AI 활용 의약품 개발 시 고려사항」 가이드라인 제정 — 모델 신뢰성 평가 기준·생애주기 관리·규제기관 협의 절차·표준 평가 서식",
           "AI 파트너링: 주가이(로슈) ↔ 프런티어 메디신스 'CovalentAI' 플랫폼 총 $1.046B(선급 $20M) — 난공략성 항암 표적 공유결합 저분자 발굴",
           "제조 QC AI: 마티카바이오랩스 ↔ 큐어닉스, 바이오의약품 품질시험법(QC) AI 적용·공동개발·사업화 MOU 체결",
-          "AI 신약발굴: Terray Therapeutics, AI/ML 기반 저분자 신약 발굴 플랫폼 확장 위해 $157M Series C 유치"
+          "AI 신약발굴: Terray Therapeutics, AI/ML 기반 저분자 신약 발굴 플랫폼 확장 위해 $157M Series C 유치",
+          "AI 네이티브 라이선스: 포메이션 바이오 ↔ 메디비르 'MIV-711'(카텝신 K 억제제) 최대 $397.5M(선급 $30M) — 자회사 그린포인트 바이오에서 희귀 골질환(OI·페르테스병) 후기 개발"
         ],
         "figures": [
           {
@@ -633,9 +638,75 @@
       }
     ],
     "daily": {
-      "label": "2026-12-22 (화) 07:00 업데이트",
+      "label": "2026-12-23 (수) 07:00 업데이트",
       "note": "매일 아침 7시, 새로 확인된 논문·규제·임상·딜만 한 줄씩 쌓입니다.",
       "items": [
+        {
+          "kind": "규제",
+          "tag": "Zenddmya FDA 가속승인",
+          "text": "FDA, 길리어드·카이트 'Zenddmya(anitocabtagene autoleucel, anito-cel)' 가속승인(12/21 결정·12/22 발표) — 아셀렉스 공동개발 자가 BCMA CAR-T(합성 D-Domain 결합 도메인+4-1BB/CD3ζ), 프로테아좀 억제제·IMiD·항-CD38 3차 이상 이전 치료 재발·불응성 다발골수종. iMMagine-1(NCT05396885, n=113) ORR 95%·CR/sCR 61.0%·mDoR 25.6개월(추적 중앙값 14.0개월). EU는 EMA JCA 진행 중, Carvykti·Abecma와 BCMA CAR-T 3파전",
+          "url": "https://europepharmatoday.com/news/fda-zenddmya-anitocabtagene-autoleucel-ema-jca-december-2026"
+        },
+        {
+          "kind": "규제",
+          "tag": "Entyvio 소아 FDA 승인",
+          "text": "FDA, 다케다 'Entyvio(vedolizumab)' 정맥주사 2세 이상 소아 중등도~중증 궤양성 대장염·크론병 승인 — 장 선택적 α4β7 인테그린 단클론항체, 소아 3상 Kepler·Webb. 해당 연령대 최초이자 유일한 장 선택적 생물학적제제",
+          "url": "https://www.pharmexec.com/view/daily-fda-approves-zenddmya-entyvio"
+        },
+        {
+          "kind": "규제",
+          "tag": "NG101 FDA 2b상 IND",
+          "text": "FDA, 엘리시젠 'NG101' 2b상 IND 승인(No Objection) — AAV8 망막하(subretinal) 투여 항-VEGF(aflibercept) 유전자치료제+합성 프로모터 CAT311, 습성 연령관련 황반변성(wAMD). 1/2a상(AAO 2026) 저·중용량 52주 항-VEGF 주사 89% 감소·고용량 24주 평균 보충 0.5회·BCVA 59→67 ETDRS 글자, 약물 관련 SAE/DLT 0건, 초저용량 1×10⁹~8×10⁹ vg/eye. 2027년 투약 개시 목표",
+          "url": "https://thepharmanews.net/en/article/ng101-aav-gene-therapy-mxy5n6ne"
+        },
+        {
+          "kind": "규제",
+          "tag": "CU06 FDA 2b상 IND",
+          "text": "FDA, 큐라클 'CU06(리바스테랏)' 2b상 IND 승인 — First-in-Class 경구 혈관내피기능장애 차단제, 당뇨병성 황반부종(DME) 156명(200·300mg vs 위약 24주, 1차 지표 BCVA 변화). 미국 2a상 300mg 12주 BCVA 약 +6글자·중대 이상반응 없음. DME·wAMD 경구 허가제 부재",
+          "url": "https://www.edaily.co.kr/news/read?mediaCodeNo=257&newsid=04595286645681144"
+        },
+        {
+          "kind": "규제",
+          "tag": "PHI-501 식약처 IND 변경",
+          "text": "식약처, 파로스아이바이오 'PHI-501' 1상 IND 변경 승인 — BRAF·KRAS·NRAS 변이 진행성 고형암 표적항암제('역설적 활성화' 억제). 국내 용량증량 PK 데이터에서 예상보다 높은 혈중 노출 확인돼 후속 투여 용량 최적화",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=04769126645681144"
+        },
+        {
+          "kind": "규제",
+          "tag": "trenibotE FDA BLA 재제출",
+          "text": "애브비, 'trenibotulinumtoxinE(trenibotE, Boey)' FDA BLA 재제출 — First-in-class 보툴리눔 독소 E형(빠른 발현 8시간·짧은 지속 2~3주), 중등도~중증 미간주름. 2026년 4월 FDA CMC CRL 지적사항 보완 완료(임상·안전성 이슈 없음), 미국 외 33개국 승인",
+          "url": "https://news.abbvie.com/2026-12-22-AbbVie-Announces-Resubmission-of-TrenibotulinumtoxinE-trenibotE-Biologics-License-Application-to-U-S-Food-and-Drug-Administration"
+        },
+        {
+          "kind": "딜",
+          "tag": "AstraZeneca·흡입형 ASO $440M",
+          "text": "아스트라제네카 ↔ 스플라이센스, 전임상 흡입형 안티센스 올리고뉴클레오티드(ASO) 호흡기 질환 프로그램 글로벌 독점 라이선스 — 선급금+개발·허가·상업화 마일스톤 포함 최대 $440M(세부 비공개). 비침습 폐 표적 RNA 조절로 파이프라인 다변화",
+          "url": "https://www.prnewswire.com/il/news-releases/splisense-announces-exclusive-global-licensing-agreement-with-astrazeneca-302973449.html"
+        },
+        {
+          "kind": "딜",
+          "tag": "Formation Bio·MIV-711 $397.5M",
+          "text": "포메이션 바이오 ↔ 메디비르 'MIV-711'(카텝신 K 억제제) 글로벌 도입 — 선급금 $30M+마일스톤 최대 $367.5M(총 최대 $397.5M, 로열티 별도), 골형성부전증·페르테스병 등 희귀 골질환. AI 네이티브 임상 가속 플랫폼 기업이 $600M 액셀러레이터 펀드 기반 자회사 그린포인트 바이오로 후기 개발",
+          "url": "https://www.formation.bio/press/formation-bio-in-licenses-exclusive-worldwide-rights-to-medivir-miv-711"
+        },
+        {
+          "kind": "특허",
+          "tag": "Zenddmya D-Domain 특허",
+          "text": "아셀렉스 D-Domain 플랫폼 4개 특허 패밀리(2025 10-K) — 라이브러리·조성물·용도 패밀리 1은 2036년, 상업 표적 결합 D-Domain 패밀리 2는 2038년, 후속 패밀리 3·4는 2042년 만료 예정(PTA/PTE 제외). 비교: 경쟁 Carvykti(cilta-cel) 미국 물질특허는 2036년",
+          "url": "https://europepharmatoday.com/news/fda-zenddmya-anitocabtagene-autoleucel-ema-jca-december-2026"
+        },
+        {
+          "kind": "논문",
+          "tag": "AAV wAMD 비교 논문",
+          "text": "Kim T.H. 등 'AAV-based gene therapies for neovascular AMD'(Gene Therapy, 2026-02-13) — NG101(AAV8 망막하·CAT311·초저용량 1×10⁹~8×10⁹ vg/eye)을 RGX-314(AAV8 3상)·ADVM-022(AAV2.7m8 IVT 3상)·4D-150(4D-R100 IVT 2b)과 비교, 초저용량 망막하 전략의 염증·독성 부담 저감 정리",
+          "url": "https://www.nature.com/articles/s41434-026-00595-4"
+        },
+        {
+          "kind": "임상",
+          "tag": "임상 진행 추적",
+          "text": "임상 진행 추적 — Zenddmya iMMagine-1(NCT05396885) 2상 Active, not recruiting·실제 등록 136명, 3상 iMMagine-3은 2026년 중반 등록 완료 목표 / NG101 1/2a상(NCT05984927) Active, not recruiting·실제 등록 20명·1차 완료 2026-05-27·최종 완료 예정 2030-01-01, 2b상은 2027년 투약 개시 목표",
+          "url": "https://clinicaltrials.gov/study/NCT05396885"
+        },
         {
           "kind": "규제",
           "tag": "Lohypto FDA 승인",
