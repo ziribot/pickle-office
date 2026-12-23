@@ -112,7 +112,8 @@ def check_articles(data: dict) -> list:
             if full and full not in a["html"]:
                 problems.append("%s: 본문에 %s 그림이 빠졌습니다." % (d.get("id"), full))
     readers = art.get("readers") or {}
-    for key in ("daily-2026-12-23", "news-2026-12-23", "english-2026-12-23",
+    for key in ("daily-2026-12-24", "news-2026-12-24", "english-2026-12-24",
+                "daily-2026-12-23", "news-2026-12-23", "english-2026-12-23",
                 "quote-2026-12-23",
                 "daily-2026-12-22", "news-2026-12-22", "english-2026-12-22",
                 "quote-2026-12-22",

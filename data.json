@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23",
-  "updatedLabel": "12월 23일 수요일",
+  "updated": "2026-12-24",
+  "updatedLabel": "12월 24일 목요일",
   "status": {
     "label": "피히클 출근 중",
     "state": "working"
@@ -368,7 +368,10 @@
           "간 외 표적 siRNA 플랫폼: 암젠 ↔ 수플레 테라퓨틱스 'REMEDY™'(수용체 매개 전달, 심장·골격근 제외 간 외 조직·세포 특이적 수용체 리간드에 siRNA 페이로드 접합) 전략 제휴 — 선급금 $500M+지분 투자 $150M~$200M+마일스톤 최대 $6.35B(총 최대 $7.1B), 양사 각자 타깃 선정해 독립 개발",
           "BCMA CAR-T: 길리어드·카이트 'Zenddmya(anito-cel)' FDA 가속승인(12/21) — 아셀렉스 D-Domain 자가 BCMA CAR-T, 3차 이상 이전 치료 r/r 다발골수종, iMMagine-1 ORR 95%·CR/sCR 61.0%·mDoR 25.6개월, EU JCA 진행 중",
           "AAV 유전자치료제: 엘리시젠 'NG101'(AAV8 망막하, aflibercept, CAT311 프로모터, 초저용량 1×10⁹~8×10⁹ vg/eye) FDA 2b상 IND 승인 — wAMD, 1/2a상 52주 주사 89% 감소·SAE/DLT 0건",
-          "흡입형 ASO: 아스트라제네카 ↔ 스플라이센스 전임상 흡입형 ASO 호흡기 프로그램 글로벌 독점 라이선스 — 최대 $440M"
+          "흡입형 ASO: 아스트라제네카 ↔ 스플라이센스 전임상 흡입형 ASO 호흡기 프로그램 글로벌 독점 라이선스 — 최대 $440M",
+          "CD19 CAR-T 자가면역: Cabaletta Bio 'rese-cel(resecabtagene autoleucel)' RESET 프로그램 전 IND FDA 구두 Clinical Hold(12/22) — RESET-Myositis Grade 5 사망 사례 여파, 30일 내 공식 서한 예정",
+          "iPSC 세포치료제: Sana Biotechnology 'SC451'(저면역 변형 iPSC 유래 췌장 소도, 제1형 당뇨병) FDA 1/2상 IND 승인(12/21) — 첫 인체 진입, in vivo CD19 CAR-T 'SG293' 2027년 초기 데이터 예고",
+          "AAV vs BBB 투과 ERT: 경쟁 AAV9 'RGX-111'(MPS I)이 PLAG1 삽입성 종양으로 FDA 임상 보류된 가운데 JCR 'JR-171'(항-TfR1 J-Brain Cargo 효소대체치료제) 일본 외 글로벌 라이선스아웃(Italfarmaco, 12/23)"
         ],
         "figures": [
           {
@@ -482,7 +485,10 @@
           "NexTreg 이중항체: 호트겐 바이오텍 자회사 슌징 'SGT003' 미국 FDA IND 승인 — NMPA(2026.6 승인·9월 1/2a상 첫 투약)에 이어 세계 최초 임상 진입 NexTreg 플랫폼",
           "혈액암 ADC: 입센 ↔ 코렐리아 전임상 신규 타깃 혈액암 ADC 글로벌 독점 라이선스 — 선급금+마일스톤 최대 $880M+한 자릿수 로열티, IND-enabling 및 후속 임상 전체 주도",
           "bevacizumab 바이오시밀러: 오로빈도 자회사 큐라텍 바이오로직스 'Bevqolva' EMA CHMP 긍정 의견(12/21) — 항-VEGF-A 인간화 단일클론항체 100·400mg, 전이성 대장암·비편평 비소세포폐암 등, 3개월 내 EC 최종 승인 전망. 오로빈도 유럽 4번째 바이오시밀러",
-          "소아 IBD: 다케다 'Entyvio(vedolizumab)' IV FDA 2세 이상 소아 궤양성 대장염·크론병 승인 — 최초·유일 장 선택적 α4β7 인테그린 항체(Kepler·Webb 3상)"
+          "소아 IBD: 다케다 'Entyvio(vedolizumab)' IV FDA 2세 이상 소아 궤양성 대장염·크론병 승인 — 최초·유일 장 선택적 α4β7 인테그린 항체(Kepler·Webb 3상)",
+          "알츠하이머 Aβ mAb: 한국릴리 '키썬라주(Kisunla, donanemab)' 식약처 품목허가(12/23) — 국내 두 번째 Aβ 표적 항체, Q4W IV·PET 플라크 제거 후 투약 종료 가능, ALZ 6 수정 증량법 ARIA-E 15.6%",
+          "CD3/EGFR 이중항체: BioCity Biopharma 'BC3448' FDA 1상 IND 승인(12/23) — 친화도 차등 설계로 CRS 저감, EGFR-TKI·항체 불응성 고형암 타깃",
+          "VHH 항체 플랫폼: Biocytogen ↔ PharmaEssentia(고형암 VHH 단일 후보)·Sanofi(다중 항체 접근권) 완전 인간 VHH 연쇄 라이선스(12/23 보도, 금액 비공개)"
         ],
         "figures": [
           {
@@ -554,7 +560,8 @@
           "이식 장기 보존: 스웨덴 XVIVO 'PRESERVE'(미국 20개 병원 141명 PMA 임상)에 순환정지 후 기증(DCD) 심장 포함 IDE 보충 승인(2026-12-14) — 비헤혈성 저온 관류 장치, 미국 심장 공여 풀 약 1/3로 확대",
           "세포치료 국내 임상: 메디포스트 'SMUP-IA-01'(동종 제대혈 유래 중간엽줄기세포) 무릎 골관절염 국내 2b상 IND 신청 — 히알루론산 무반응 60명, 52주 WOMAC 변화량",
           "재생의료: 테고사이언스 'TPX-115'(피부 유래 섬유아세포 동종유래 세포치료제) 회전근개 파열 국내 3상(110명, 52주, 2028년 허가 신청 목표) — 미국 2상 병행",
-          "MRI 조영제: 바이엘 4량체 '가도콰트란'(Ambelvist) EMA CHMP 승인 권고 — 고이완도 47.2 L/mmol/s, 가돌리늄 0.04 mmol/kg으로 기존 대비 60% 저감하고 진단 비열등성 확보"
+          "MRI 조영제: 바이엘 4량체 '가도콰트란'(Ambelvist) EMA CHMP 승인 권고 — 고이완도 47.2 L/mmol/s, 가돌리늄 0.04 mmol/kg으로 기존 대비 60% 저감하고 진단 비열등성 확보",
+          "보툴리눔 톡신: 아이진·한국비엠아이 '레비톡스(ReviTox)' 식약처 수출허가 승인(12/23) — 대장균 재조합 A1/A2/A6 아형 도메인 조합, 2027년 아시아 수출·국내 IND 목표"
         ],
         "figures": [
           {
@@ -620,7 +627,8 @@
           "AI 파트너링: 주가이(로슈) ↔ 프런티어 메디신스 'CovalentAI' 플랫폼 총 $1.046B(선급 $20M) — 난공략성 항암 표적 공유결합 저분자 발굴",
           "제조 QC AI: 마티카바이오랩스 ↔ 큐어닉스, 바이오의약품 품질시험법(QC) AI 적용·공동개발·사업화 MOU 체결",
           "AI 신약발굴: Terray Therapeutics, AI/ML 기반 저분자 신약 발굴 플랫폼 확장 위해 $157M Series C 유치",
-          "AI 네이티브 라이선스: 포메이션 바이오 ↔ 메디비르 'MIV-711'(카텝신 K 억제제) 최대 $397.5M(선급 $30M) — 자회사 그린포인트 바이오에서 희귀 골질환(OI·페르테스병) 후기 개발"
+          "AI 네이티브 라이선스: 포메이션 바이오 ↔ 메디비르 'MIV-711'(카텝신 K 억제제) 최대 $397.5M(선급 $30M) — 자회사 그린포인트 바이오에서 희귀 골질환(OI·페르테스병) 후기 개발",
+          "유도 근접(induced-proximity) 저분자: 화이자 ↔ HitGen 플랫폼 제휴(12/23) — 분해 없는 단백질 억제 포함 다중 타깃 발굴, 프로그램당 $250M+(선급금 비공개)"
         ],
         "figures": [
           {
@@ -638,9 +646,117 @@
       }
     ],
     "daily": {
-      "label": "2026-12-23 (수) 07:00 업데이트",
+      "label": "2026-12-24 (목) 07:00 업데이트",
       "note": "매일 아침 7시, 새로 확인된 논문·규제·임상·딜만 한 줄씩 쌓입니다.",
       "items": [
+        {
+          "kind": "규제",
+          "tag": "키썬라주 식약처 허가",
+          "text": "식약처, 한국릴리 '키썬라주(Kisunla, donanemab)' 품목허가(12/23) — 뇌 내 Aβ 플라크 N3pG 에피토프 표적 인간화 IgG1 mAb, 알츠하이머병 MCI·경증 AD. 국내 두 번째 Aβ 표적 항체(레켐비 이어)로 4주 1회 30분 IV(연 13회), PET 플라크 제거 기준 충족 시 투약 종료 가능(3상 76주차 69%). 미국(2024-07)·일본(2024-09)·EU(2025-09-24) 승인에 이은 허가, 국내는 비급여",
+          "url": "https://www.dailypharm.com/user/news/346058"
+        },
+        {
+          "kind": "규제",
+          "tag": "한미 엔자론정 식약처 허가",
+          "text": "식약처, 한미약품 '엔자론정(enzalutamide)' 40·80·160mg 품목허가(12/23) — 경구 안드로겐 수용체(AR) 억제제(전립선암), 비정질 고체 분산체(ASD) 제제기술. 성분 특허 만료(6월) 뒤 국내 최초 1일 1회 1정(160mg) 고용량 정제 구현, 내년 2월 발매 후 9개월 우선판매품목허가권(우판권) 확보",
+          "url": "https://www.hanmi.co.kr/about/news-media/press/detail-5622.hm"
+        },
+        {
+          "kind": "규제",
+          "tag": "Cabaletta rese-cel 임상 보류",
+          "text": "FDA, Cabaletta Bio 자가 CD19 CAR-T 'rese-cel(resecabtagene autoleucel)' RESET 프로그램 전 IND에 구두 Clinical Hold 통보(12/22 8-K) — RESET-Myositis Grade 5 사망 사례(12/14 공시) 여파, 30일 내 공식 서한 예정. 자가면역질환 대상 세포치료제의 안전성·위험완화계획(RMP) 규제 허들 재확인",
+          "url": "https://www.sec.gov/Archives/edgar/data/1759138/000119312526507402/d140504d8k.htm"
+        },
+        {
+          "kind": "규제",
+          "tag": "CAM2029 FDA NDA 재제출",
+          "text": "Camurus, 옥트레오타이드 장기지속형 주사제 'CAM2029(Oclaiz)' 말단비대증 FDA NDA 재제출(12/22 발표) — 12/18 CRL(유럽 CDMO 실사 이슈) 나흘 만에 미국 CDMO 전환·생동성 자료(11/30·12/2 제출분) 반영. 접수 시 2개월 또는 6개월 PDUFA 재지정",
+          "url": "https://news.cision.com/camurus-ab/r/camurus-resubmits-nda-to-the-fda-for-cam2029-in-acromegaly-in-the-us,c4440449"
+        },
+        {
+          "kind": "규제",
+          "tag": "Sana SC451 FDA IND",
+          "text": "FDA, Sana Biotechnology 'SC451' 1/2상 IND 승인(12/21) — 저면역(hypoimmune) 변형 iPSC 유래 췌장 소도 세포치료제(제1형 당뇨병), 평생 면역억제 없이 면역거부 회피를 노리는 첫 인체 진입. in vivo CD19 CAR-T 'SG293' 2027년 초기 임상 데이터 예고",
+          "url": "https://www.clinicaltrialvanguard.com/news/fda-approves-sanas-sc451-ind-application-for-type-1-diabetes-trial/"
+        },
+        {
+          "kind": "규제",
+          "tag": "BioCity BC3448 FDA IND",
+          "text": "FDA, BioCity Biopharma 'BC3448' 1상 IND 승인(12/23~24 보도) — CD3/EGFR 이중항체, EGFR·CD3 결합 친화도 차등 설계로 CRS 위험 저감. EGFR-TKI·항체 불응성 고형암(NSCLC·HNSCC·mCRC·식도암) 타깃",
+          "url": "https://clival.com/news/biocity-biopharma-cd3egfr-bispecific-antibody-granted-fda-clearance-for-ind-application"
+        },
+        {
+          "kind": "규제",
+          "tag": "EMA ensartinib·fluzoparib",
+          "text": "EMA 동향(12/24 공시) — Betta/Xcovery 'ensartinib' ALK+ 진행성 NSCLC 성인 CHMP 긍정 의견 / Hengrui Medicine 'fluzoparib' MAA 정식 접수(자체 개발 2번째 EU 허가 신청)",
+          "url": "https://www.gmt8press.com/flash/detail/1526537"
+        },
+        {
+          "kind": "규제",
+          "tag": "레비톡스 식약처 수출허가",
+          "text": "식약처, 아이진·한국비엠아이 '레비톡스(ReviTox)' 수출허가 승인(12/23) — 대장균 유전자 재조합 A1/A2/A6 아형 도메인 조합 보툴리눔 톡신(BL2 생산), 2027년 아시아 수출·국내 IND 목표. 같은 날 식약처 첨단바이오 기술 규제 가이드라인 16종 공개",
+          "url": "https://www.newsis.com/view/NISX20261223_0003920995"
+        },
+        {
+          "kind": "규제",
+          "tag": "HK이노엔 GIFT 지정",
+          "text": "식약처, HK이노엔 '에크노글루타이드' 글로벌 혁신제품 신속심사(GIFT) 지정(12/10 지정·12/23 발표) — 국내 3상 313명 모집 완료, 내년 허가 신청 목표",
+          "url": "https://www.etnews.com/20261223000179"
+        },
+        {
+          "kind": "딜",
+          "tag": "Pfizer↔HitGen 유도 근접 저분자",
+          "text": "화이자 ↔ HitGen, 유도 근접(induced-proximity) 저분자 플랫폼 제휴 — 단백질 분해(PROTAC·분자접착제)를 넘어 분해 없는 억제 등 다중 타깃 발굴, 프로그램당 $250M+(선급금 비공개). 2017년 DEL 플랫폼 협력에 이은 확장",
+          "url": "https://www.fiercebiotech.com/biotech/pfizer-taps-hitgen-250m-program-induced-proximity-pact"
+        },
+        {
+          "kind": "딜",
+          "tag": "JCR↔Italfarmaco JR-171",
+          "text": "JCR Pharmaceuticals ↔ Italfarmaco, 'JR-171(lepunafusp alfa)' 일본 외 글로벌 독점 라이선스아웃(12/23) — 항-TfR1 J-Brain Cargo® BBB 투과 효소대체치료제(MPS I), 선급금·마일스톤·로열티·공급 대가(금액 비공개). 경쟁 AAV9 'RGX-111' FDA 임상 보류(삽입성 종양) 속 비삽입 반복투여 ERT 가치 부각",
+          "url": "https://japanir.jp/en/company/company-4552/ir/4552-20261223-03_wp_m_and_a_alliance/"
+        },
+        {
+          "kind": "딜",
+          "tag": "Foresee↔Mitovera ALDH2",
+          "text": "Foresee Pharmaceuticals ↔ Mitovera Therapeutics, ALDH2 활성제 글로벌 라이선스아웃(12/23) — 'mirivadelgat(FP-045)'(PH-ILD 2상·파킨슨병 2a상) 포함 전임상 2종. 선급금 $5M + 마일스톤 최대 $473M + 로열티 + Mitovera 지분 19%. Camcevi 상업화 집중 목적",
+          "url": "https://www.prnewswire.com/news-releases/foresee-pharmaceuticals-announces-global-licensing-agreement-for-aldh2-activators-with-mitovera-therapeutics-llc-302974269.html"
+        },
+        {
+          "kind": "딜",
+          "tag": "Biocytogen VHH 연쇄 L/O",
+          "text": "Biocytogen ↔ PharmaEssentia·Sanofi, 완전 인간 VHH 항체·라이브러리 계약(12/23 보도) — PharmaEssentia는 고형암용 VHH 단일 후보 도입(12/21), Sanofi는 다중 항체 접근권 확보, 양건 금액 비공개",
+          "url": "https://insights.citeline.com/scrip/business/deals/deal-watch/asia-deal-watch-busy-biocytogen-finds-two-new-partners-in-sanofi-pharmaessentia-M4P2Q3Z6KZGXFINM44YFX5GVOI/"
+        },
+        {
+          "kind": "딜",
+          "tag": "동아ST↔인테론 공동연구",
+          "text": "동아에스티 ↔ 美 인테론(Interon Laboratories), 'CyCLoPs' 플랫폼 기반 면역·염증 저분자 공동연구(12/23) — 사이토카인 신호 조절, 계약 규모 비공개",
+          "url": "https://m.healthcaren.com/news/news_article_yong.jsp?mn_idx=587067"
+        },
+        {
+          "kind": "딜",
+          "tag": "AR1001 계약 구조 공시",
+          "text": "아리바이오 'AR1001' 푸싱제약 계약 후속 공시 — 총 최대 $4.74B(약 7.11조 원) 중 확정 선급금 $140M(약 3%, 옵션 $60M+추가 $80M), 인허가 마일스톤 최대 $100M, 판매 마일스톤 최대 $4.5B(95%). 중국·한국·동남아·중동·중남미 제외 신규 지역 연 순매출 $2.5B 돌파 시 첫 판매 마일스톤 발동. 푸싱제약 내년 상반기 Pre-NDA→하반기 NDA",
+          "url": "https://www.newsway.co.kr/news/view?ud=2026122310262936652"
+        },
+        {
+          "kind": "특허",
+          "tag": "Kisunla 물질특허·독점권",
+          "text": "키썬라주 물질특허 'US 8,679,498' — FDA 규제심사기간 4,137일(임상 3,360+심사 777) 산정 공고(2025-07-14), 릴리 최대 1,827일 PTE 신청. 미국·일본 물질특허 2036년 만료, 미국 데이터 독점 2036-07-02·EU 규제보호 2035-09-24·일본 데이터 보호 2032년, 바이오시밀러 없음",
+          "url": "https://www.federalregister.gov/documents/2025/07/14/2025-13044/determination-of-regulatory-review-period-for-purposes-of-patent-extension-kisunla"
+        },
+        {
+          "kind": "논문",
+          "tag": "2세대 항-Aβ 항체 리뷰",
+          "text": "Kim BH 등 '2세대 항-아밀로이드 항체(레카네맙·도나네맙) 기전·임상·한계'(Transl Neurodegener 2025, PMC11771116) — TRAILBLAZER-ALZ 2 76주 CDR-SB 28.9% 지연, ALZ 6 수정 증량법 ARIA-E 24.0→15.6% 정리",
+          "url": "https://doi.org/10.1186/s40035-025-00465-w"
+        },
+        {
+          "kind": "임상",
+          "tag": "임상 진행 추적",
+          "text": "임상 진행 추적 — 키썬라주 TRAILBLAZER-ALZ 2(NCT04437511) 3상 Active, not recruiting·n=1,736·최종 완료 예상 2028-11-01, TRAILBLAZER-ALZ 6(NCT05738486) n=1,175·최근 갱신 2026-12-11 / JR-171-101(NCT04227600) 1/2상 Completed·n=18, JR-171-102 연장(NCT04453085) Completed·n=14",
+          "url": "https://clinicaltrials.gov/study/NCT04437511"
+        },
         {
           "kind": "규제",
           "tag": "Zenddmya FDA 가속승인",
