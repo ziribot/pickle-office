@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24",
-  "updatedLabel": "12월 24일 목요일",
+  "updated": "2026-12-25",
+  "updatedLabel": "12월 25일 금요일",
   "status": {
     "label": "피히클 출근 중",
     "state": "working"
@@ -371,7 +371,10 @@
           "흡입형 ASO: 아스트라제네카 ↔ 스플라이센스 전임상 흡입형 ASO 호흡기 프로그램 글로벌 독점 라이선스 — 최대 $440M",
           "CD19 CAR-T 자가면역: Cabaletta Bio 'rese-cel(resecabtagene autoleucel)' RESET 프로그램 전 IND FDA 구두 Clinical Hold(12/22) — RESET-Myositis Grade 5 사망 사례 여파, 30일 내 공식 서한 예정",
           "iPSC 세포치료제: Sana Biotechnology 'SC451'(저면역 변형 iPSC 유래 췌장 소도, 제1형 당뇨병) FDA 1/2상 IND 승인(12/21) — 첫 인체 진입, in vivo CD19 CAR-T 'SG293' 2027년 초기 데이터 예고",
-          "AAV vs BBB 투과 ERT: 경쟁 AAV9 'RGX-111'(MPS I)이 PLAG1 삽입성 종양으로 FDA 임상 보류된 가운데 JCR 'JR-171'(항-TfR1 J-Brain Cargo 효소대체치료제) 일본 외 글로벌 라이선스아웃(Italfarmaco, 12/23)"
+          "AAV vs BBB 투과 ERT: 경쟁 AAV9 'RGX-111'(MPS I)이 PLAG1 삽입성 종양으로 FDA 임상 보류된 가운데 JCR 'JR-171'(항-TfR1 J-Brain Cargo 효소대체치료제) 일본 외 글로벌 라이선스아웃(Italfarmaco, 12/23)",
+          "CD19 CAR-T 내구성: Gilead 'Zenddmya(anito-cel)' vs 'Carvykti' — ASH 2026 iMMagine-1 ORR 96%·CR 76%·추정 mPFS 26.5개월(미성숙) vs CARTITUDE-1 34.9개월(장기 플래토), Phase 3 iMMagine-3가 $7.8B 인수 성패 분수령(12/24 전문가 분석)",
+          "맞춤 mRNA 암백신: Merck & Moderna 'intismeran' + Keytruda FDA 우선심사 BLA 접수(12/22~24) — 완전 절제 흑색종 보조요법, PDUFA 2027-06-28",
+          "IgG 분해 효소: Hansa 'imlifidase(Idefirix)' FDA CRL 원인 확인(12/24) — 임상이 아닌 위탁 제조소 GMP 실사 위반, EU는 12/28 정식허가 전환 심사 개시"
         ],
         "figures": [
           {
@@ -488,7 +491,10 @@
           "소아 IBD: 다케다 'Entyvio(vedolizumab)' IV FDA 2세 이상 소아 궤양성 대장염·크론병 승인 — 최초·유일 장 선택적 α4β7 인테그린 항체(Kepler·Webb 3상)",
           "알츠하이머 Aβ mAb: 한국릴리 '키썬라주(Kisunla, donanemab)' 식약처 품목허가(12/23) — 국내 두 번째 Aβ 표적 항체, Q4W IV·PET 플라크 제거 후 투약 종료 가능, ALZ 6 수정 증량법 ARIA-E 15.6%",
           "CD3/EGFR 이중항체: BioCity Biopharma 'BC3448' FDA 1상 IND 승인(12/23) — 친화도 차등 설계로 CRS 저감, EGFR-TKI·항체 불응성 고형암 타깃",
-          "VHH 항체 플랫폼: Biocytogen ↔ PharmaEssentia(고형암 VHH 단일 후보)·Sanofi(다중 항체 접근권) 완전 인간 VHH 연쇄 라이선스(12/23 보도, 금액 비공개)"
+          "VHH 항체 플랫폼: Biocytogen ↔ PharmaEssentia(고형암 VHH 단일 후보)·Sanofi(다중 항체 접근권) 완전 인간 VHH 연쇄 라이선스(12/23 보도, 금액 비공개)",
+          "T-cell engager 바인더: Nona Biosciences ↔ AstraZeneca 차세대 TCE 항체 바인더 라이선스아웃(12/24, 금액 비공개)",
+          "DLL3 ADC: Shanghai Fudan-Zhangjiang ↔ Guozhuan/Guangzhou Pharma 중국 권리 라이선스아웃(12/24) — 선급금 CN¥120M + 마일스톤 CN¥410M",
+          "CD19xCD3 TCE: Antengene 'ATG-201' UCB 마일스톤 $20M 수령 / ESMO Asia·Lancet ADC 후속('TQB2102', 'SYS6010', 'Sone-Ve')"
         ],
         "figures": [
           {
@@ -628,7 +634,8 @@
           "제조 QC AI: 마티카바이오랩스 ↔ 큐어닉스, 바이오의약품 품질시험법(QC) AI 적용·공동개발·사업화 MOU 체결",
           "AI 신약발굴: Terray Therapeutics, AI/ML 기반 저분자 신약 발굴 플랫폼 확장 위해 $157M Series C 유치",
           "AI 네이티브 라이선스: 포메이션 바이오 ↔ 메디비르 'MIV-711'(카텝신 K 억제제) 최대 $397.5M(선급 $30M) — 자회사 그린포인트 바이오에서 희귀 골질환(OI·페르테스병) 후기 개발",
-          "유도 근접(induced-proximity) 저분자: 화이자 ↔ HitGen 플랫폼 제휴(12/23) — 분해 없는 단백질 억제 포함 다중 타깃 발굴, 프로그램당 $250M+(선급금 비공개)"
+          "유도 근접(induced-proximity) 저분자: 화이자 ↔ HitGen 플랫폼 제휴(12/23) — 분해 없는 단백질 억제 포함 다중 타깃 발굴, 프로그램당 $250M+(선급금 비공개)",
+          "AI 박테리아 백신: Evaxion ↔ Merck & Co. 'AI-Immunology™' 확장 연구(12/24) — 난용성 항원 용해도 개선·면역원성 설계, 금액 비공개"
         ],
         "figures": [
           {
@@ -646,9 +653,135 @@
       }
     ],
     "daily": {
-      "label": "2026-12-24 (목) 07:00 업데이트",
+      "label": "2026-12-25 (금) 07:00 업데이트",
       "note": "매일 아침 7시, 새로 확인된 논문·규제·임상·딜만 한 줄씩 쌓입니다.",
       "items": [
+        {
+          "kind": "규제",
+          "tag": "파도프라잔 식약처 허가 신청",
+          "text": "일동제약(유노비아)·대원제약, 경구 P-CAB 'DW4421(파도프라잔)' 미란성 위식도역류질환(ERD) 20·40mg 식약처 품목허가 동시 신청(12/24) — 브랜드 '큐라잔'(일동)·'파도원'(대원). 허가 시 케이캡·펙수클루·자큐보에 이은 국산 4호 P-CAB, 2027년 국산 신약 46호 자리를 두고 JW중외 '에파미뉴라드'(통풍)·셀비온 '포큐보타이드'(방사성)와 경쟁",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800067"
+        },
+        {
+          "kind": "규제",
+          "tag": "COMP360 FDA 우선심사 접수",
+          "text": "Compass Pathways 합성 실로시빈 'COMP360' 치료저항성 우울증(TRD) NDA FDA 우선심사 접수(12/23 발표) — 5-HT2A 작용제 25mg + 심리 지지요법, PDUFA 2027-07-04. 승인 시 최초의 클래식 환각제 기반 TRD 치료제, 상업 출시 전 DEA 스케줄 재분류가 필수 관문",
+          "url": "https://www.psychiatrictimes.com/view/fda-accepts-comp360-psilocybin-nda-for-treatment-resistant-depression"
+        },
+        {
+          "kind": "규제",
+          "tag": "imlifidase FDA CRL 원인 공개",
+          "text": "Hansa Biopharma 'imlifidase(Idefirix)' FDA CRL 사유가 임상 유효성·안전성이 아닌 위탁 제조소 GMP 실사 위반으로 확인(12/24) — 새 임상 요구 없음·Type A 미팅 예정. EU는 12/28 조건부→정식허가 전환 심사 개시(PAES 1년 추적: 이식 실패 무발생 90%, 환자 생존 98%)",
+          "url": "https://thehealthinsights.eu/news/imlifidase-fda-refusal-kidney-transplant"
+        },
+        {
+          "kind": "규제",
+          "tag": "intismeran FDA 우선심사 BLA",
+          "text": "Merck & Moderna 'intismeran' + Keytruda FDA 우선심사 BLA 접수(12/22 발표) — 완전 절제 IIB~IV기 흑색종 보조요법, 개별 맞춤 mRNA 암백신 + PD-1 항체 병용, PDUFA 2027-06-28",
+          "url": "https://europepharmatoday.com/news/merck-moderna-intismeran-fda-priority-review-december-2026"
+        },
+        {
+          "kind": "규제",
+          "tag": "relutrigine FDA CRL",
+          "text": "Praxis Precision Medicines 'relutrigine(PRAX-562)' FDA CRL(12/14 조치·12/24 보도) — 나트륨 채널 차단제(SCN2A/SCN8A 발달성·뇌전증성 뇌병증), Phase 2 EMBOLD 설계·분석 우려(안전성·CMC 이슈 없음). Phase 3 EMERALD(NCT07010471) 결과로 재신청 가능성 시사",
+          "url": "https://www.rarediseaseadvisor.com/news/fda-rejects-relutrigine-nda-dees-emerald-results-may-support-resubmission/"
+        },
+        {
+          "kind": "딜",
+          "tag": "Nona↔AstraZeneca TCE 바인더",
+          "text": "Nona Biosciences ↔ AstraZeneca, 차세대 T-cell engager 항체 바인더 라이선스아웃(12/24) — 항암 TCE 개발, 선급금+마일스톤+단계별 로열티(금액 비공개)",
+          "url": "https://biopharmaapac.com/news/18/8853/nona-biosciences-and-astrazeneca-sign-licensing-deal-to-advance-next-generation-t-cell-engagers-for-cancer.html"
+        },
+        {
+          "kind": "딜",
+          "tag": "Fudan-Zhangjiang DLL3 ADC L/O",
+          "text": "Shanghai Fudan-Zhangjiang ↔ Guozhuan/Guangzhou Pharma, DLL3 ADC 중국 권리 라이선스아웃(12/24) — 선급금 CN¥120M(반환불가)+R&D·허가 마일스톤 CN¥410M, 중국 외 권리 원개발사 보유",
+          "url": "https://www.tipranks.com/news/company-announcements/shanghai-fudan-zhangjiang-agrees-prc-dll3-adc-licensing-deal-with-cn120-million-upfront"
+        },
+        {
+          "kind": "딜",
+          "tag": "Evaxion↔Merck AI 박테리아 백신",
+          "text": "Evaxion ↔ Merck & Co., 'AI-Immunology™' 박테리아 백신 확장 연구(12/24) — 난용성 항원 용해도 개선·면역원성 설계, 금액 비공개",
+          "url": "https://www.rttnews.com/3725468/weekly-buzz-vtrs-mlys-win-fda-nod-abbv-vrax-ink-deals-mnov-nvs-miss-trial-goals.aspx"
+        },
+        {
+          "kind": "딜",
+          "tag": "Ribomic↔MCG 옵션",
+          "text": "Ribomic ↔ MCG Pharma, 연골무형성증 'umedaptanib pegol' 터키 독점 상업화 옵션(12/24) — 옵션 선급금 $1M + 3상 완료 마일스톤 $1M + 최대 $18.5M 매출 잠재력",
+          "url": "https://japanir.jp/en/company/company-4591/ir/4591-20261224-01_wp_m_and_a_alliance/"
+        },
+        {
+          "kind": "딜",
+          "tag": "Cipher↔Almirall Azelex 인수",
+          "text": "Cipher Pharmaceuticals ↔ Almirall, 여드름 치료제 'Azelex'(azelaic acid) 미국 판권 $30M 현금 인수(12/24)",
+          "url": "https://gosset.ai/news/2026-12-24"
+        },
+        {
+          "kind": "딜",
+          "tag": "Antengene UCB 마일스톤",
+          "text": "Antengene, UCB로부터 'ATG-201'(CD19xCD3 TCE) 근단기 마일스톤 $20M 전액 수령(12/23~24)",
+          "url": "https://gosset.ai/news/2026-12-24"
+        },
+        {
+          "kind": "딜",
+          "tag": "Eos↔Pulmatrix 합병 완료",
+          "text": "Eos SENOLYTIX ↔ Pulmatrix 합병 완료(12/24) — 미토콘드리아 표적 노화치료 펩타이드 'MitoXcel', 12/28 나스닥 'MTXL' 거래 개시",
+          "url": "https://gosset.ai/news/2026-12-24"
+        },
+        {
+          "kind": "딜",
+          "tag": "2026 기술수출 결산",
+          "text": "한국제약바이오협회 2026 기술수출 결산(12/24 재조명) — 12/21 기준 17건·약 23.2조 원(전년 20건·27.6조 원 대비 -16%). 알테오젠 ALT-B4 4건($4.45B)·한미약품 3건($4.04B)이 절반 초과, 비만·대사·망막·희귀질환으로 다변화",
+          "url": "https://news.bizwatch.co.kr/article/healthcare/2026/12/23/0040"
+        },
+        {
+          "kind": "임상",
+          "tag": "RAY1225 3상 톱라인",
+          "text": "Zhongsheng(Raynovent) 'RAY1225' 3상 REBUILDING-2 톱라인(12/25) — AbbVie가 12/21 최대 $2.2B에 도입한 GLP-1/GIP 이중작용제, 중국 과체중·비만 성인에서 긍정적 유효성·안전성 확인",
+          "url": "https://gmt8press.com/flash/detail/1546972"
+        },
+        {
+          "kind": "임상",
+          "tag": "anito-cel vs Carvykti 분석",
+          "text": "Gilead 'Zenddmya(anito-cel)' vs 'Carvykti' 전문가 분석(12/24) — ASH 2026 iMMagine-1 ORR 96%·CR 76%·추정 mPFS 26.5개월(미성숙) vs CARTITUDE-1 34.9개월(장기 플래토). Phase 3 iMMagine-3 내구성이 $7.8B 인수 성패 가를 전망",
+          "url": "https://firstwordpharma.com/story/8599866"
+        },
+        {
+          "kind": "임상",
+          "tag": "ESMO Asia ADC 후속",
+          "text": "ESMO Asia/Lancet ADC 후속 — TQB2102(HER2 이중 에피토프, HR+/HER2-low mPFS 16.4 vs 5.5개월, HR 0.29, ILD 2.2%), SYS6010(EGFR-TKI 내성 NSCLC mPFS 10.1 vs 5.7개월, HR 0.36), Sone-Ve(CLDN18.2 ADC, 3L+ 위식도암 mOS 10.8 vs 4.8개월, HR 0.41). 아시아 중심 데이터라 글로벌 확증이 관건",
+          "url": "https://www.cba-usa.news/daily"
+        },
+        {
+          "kind": "특허",
+          "tag": "COMP360 특허·독점권",
+          "text": "COMP360 Orange Book 특허 3층 구조(물질 DS·제형 DP·용도 MoT) — 등록 9건·출원 7건(후속 적응증 등록 5·출원 5). 회사 IR 기준 독점권 2038년 이후(>2038) 기대, 상업화 전 DEA 스케줄 재분류와 세션 공간·수가가 실질 허들",
+          "url": "https://s204.q4cdn.com/927483861/files/doc_presentation/2026/07/FINAL_CMPS_IR-Deck_AUG2026.pdf"
+        },
+        {
+          "kind": "논문",
+          "tag": "COMP360 근거 문헌",
+          "text": "COMP360 근거 문헌 — NEJM 2022 Phase 2b(n=233): 25mg vs 1mg 3주 차 MADRS −6.6점(p<0.001). Neuropsychopharmacology 2023 SSRI 병용 오픈라벨(n=19): 3주 차 반응·관해율 각 42.1%. 경쟁 GH001 JAMA Psychiatry 2026 Phase 2b(n=81): Day 8 관해율 57.5% vs 0%",
+          "url": "https://doi.org/10.1056/nejmoa2206443"
+        },
+        {
+          "kind": "임상",
+          "tag": "COMP360 3상 진행 추적",
+          "text": "COMP360 3상 — COMP005(NCT05624268) Completed·n=258, 6주 차 MADRS 변화 차이 −3.6점(p<0.001). COMP006(NCT05711940) Active not recruiting·n=572, 6주 −3.8점(p<0.001), 10mg −2.5점(p=0.017). Primary Completion 2025-11-13·최종 완료 예상 2026-12-01",
+          "url": "https://clinicaltrials.gov/study/NCT05624268"
+        },
+        {
+          "kind": "임상",
+          "tag": "파도프라잔 3상 데이터",
+          "text": "파도프라잔(DW4421) ERD 3상(NCT07931521, n=328, 국내 22기관, 에소메프라졸 40mg 활성대조, 비열등성 마진 −10.0%) — 40mg 95% CI [−2.50%, +6.87%]·20mg [−3.90%, +6.58%] 모두 비열등성 충족. ADR 40mg 4.59%·20mg 3.74%·대조 3.70%, SAE 0건. 절대 치유율·FAS 미공개",
+          "url": "https://clinicaltrials.gov/study/NCT07931521"
+        },
+        {
+          "kind": "특허",
+          "tag": "파도프라잔 공동개발·권리구조",
+          "text": "파도프라잔 공동개발·권리 — 일동제약(유노비아) 원천 발굴 → 2024-05 대원제약 공동개발·라이선스(국내 2·3상 대원 주도) → 국내 듀얼 브랜드 '큐라잔'·'파도원'. 해외 권리 일동 보유(멕시코 2024-09 대원 추가 확보). DW4421 물질·결정형 특허번호·LOE는 공시·검색 범위에서 미확인",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800067"
+        },
         {
           "kind": "규제",
           "tag": "키썬라주 식약처 허가",
