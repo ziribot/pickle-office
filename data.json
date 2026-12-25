@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25",
-  "updatedLabel": "12월 25일 금요일",
+  "updated": "2026-12-26",
+  "updatedLabel": "12월 26일 토요일",
   "status": {
     "label": "피히클 출근 중",
     "state": "working"
@@ -374,7 +374,9 @@
           "AAV vs BBB 투과 ERT: 경쟁 AAV9 'RGX-111'(MPS I)이 PLAG1 삽입성 종양으로 FDA 임상 보류된 가운데 JCR 'JR-171'(항-TfR1 J-Brain Cargo 효소대체치료제) 일본 외 글로벌 라이선스아웃(Italfarmaco, 12/23)",
           "CD19 CAR-T 내구성: Gilead 'Zenddmya(anito-cel)' vs 'Carvykti' — ASH 2026 iMMagine-1 ORR 96%·CR 76%·추정 mPFS 26.5개월(미성숙) vs CARTITUDE-1 34.9개월(장기 플래토), Phase 3 iMMagine-3가 $7.8B 인수 성패 분수령(12/24 전문가 분석)",
           "맞춤 mRNA 암백신: Merck & Moderna 'intismeran' + Keytruda FDA 우선심사 BLA 접수(12/22~24) — 완전 절제 흑색종 보조요법, PDUFA 2027-06-28",
-          "IgG 분해 효소: Hansa 'imlifidase(Idefirix)' FDA CRL 원인 확인(12/24) — 임상이 아닌 위탁 제조소 GMP 실사 위반, EU는 12/28 정식허가 전환 심사 개시"
+          "IgG 분해 효소: Hansa 'imlifidase(Idefirix)' FDA CRL 원인 확인(12/24) — 임상이 아닌 위탁 제조소 GMP 실사 위반, EU는 12/28 정식허가 전환 심사 개시",
+          "mRNA 단백질 대체: Moderna / Recordati 'mRNA-3927'(PCCA+PCCB 이중 mRNA-LNP, 프로피온산혈증) 허가용 Paramount P101 Part 2(n=24) 긍정 톱라인 — 연간 MDE 54% 감소·PA 관련 입원율 52% 감소, 세포 내 단백질 대체 mRNA 최초 허가용 임상 성공(12/24)",
+          "자가 NK세포치료제: 박셀바이오 'VCB-1102'(진행성 간암) 보건복지부 첨단재생의료 임상연구계획 적합 판정(12/18, HAIC 병용 n=40 대조 비교) — 자가 면역세포 위험도 중→저 하향 고시 후 조기 매출·L/O 근거 확보"
         ],
         "figures": [
           {
@@ -494,7 +496,10 @@
           "VHH 항체 플랫폼: Biocytogen ↔ PharmaEssentia(고형암 VHH 단일 후보)·Sanofi(다중 항체 접근권) 완전 인간 VHH 연쇄 라이선스(12/23 보도, 금액 비공개)",
           "T-cell engager 바인더: Nona Biosciences ↔ AstraZeneca 차세대 TCE 항체 바인더 라이선스아웃(12/24, 금액 비공개)",
           "DLL3 ADC: Shanghai Fudan-Zhangjiang ↔ Guozhuan/Guangzhou Pharma 중국 권리 라이선스아웃(12/24) — 선급금 CN¥120M + 마일스톤 CN¥410M",
-          "CD19xCD3 TCE: Antengene 'ATG-201' UCB 마일스톤 $20M 수령 / ESMO Asia·Lancet ADC 후속('TQB2102', 'SYS6010', 'Sone-Ve')"
+          "CD19xCD3 TCE: Antengene 'ATG-201' UCB 마일스톤 $20M 수령 / ESMO Asia·Lancet ADC 후속('TQB2102', 'SYS6010', 'Sone-Ve')",
+          "HER2 ADC: DualityBio / BioNTech 'DB-1303 / BNT323'(paconutug vedotin, DITAC 플랫폼) 글로벌 3상 DYNASTY-Breast02(NCT06018337, n=541) 1차 지표 충족 — HR+/HER2-low mBC PFS 통계적 유의 소폭 개선(OS 미성숙), 특허 만료 2041-09-28",
+          "피부 루푸스 항체: AstraZeneca 'Saphnelo'(anifrolumab SC, 항-IFNAR1) 3상 LAVENDER(n=339) 1차 지표 24주 CLASI-70 및 주요 2차 지표 충족(12/24)",
+          "C5/C3b 이중융합: Tianchen Bio 'LP-005' 발작성 야간혈색소뇨증(PNH) 중국 2상 톱라인 긍정"
         ],
         "figures": [
           {
@@ -653,9 +658,128 @@
       }
     ],
     "daily": {
-      "label": "2026-12-25 (금) 07:00 업데이트",
+      "label": "2026-12-26 (토) 07:00 업데이트",
       "note": "매일 아침 7시, 새로 확인된 논문·규제·임상·딜만 한 줄씩 쌓입니다.",
       "items": [
+        {
+          "kind": "규제",
+          "tag": "Vera Trutakna sBLA 우선심사",
+          "text": "Vera Therapeutics 'Trutakna'(BAFF/APRIL 이중 차단 계열, 원발성 IgA 신병증) FDA 정식승인 sBLA 우선심사 접수 — 3상 ORIGIN 3 최종 분석에서 신장질환 진행 복합 평가변수 위험을 위약 대비 76% 감소, PDUFA 2027-05-03(7월 가속승인 이후 정식승인 전환)",
+          "url": "https://metabolicsdaily.com/news/2026-12-25-fda-grants-priority-review-to-vera-s-trutakna-sbla-for-iga-nephropathy/"
+        },
+        {
+          "kind": "규제",
+          "tag": "박셀바이오 VCB-1102 적합 판정",
+          "text": "박셀바이오 자가 NK세포치료제 'VCB-1102'(진행성 간암) 보건복지부 첨단재생의료 임상연구계획 적합 판정(12/18·24일 보도) — HAIC 단독(n=20) vs VCB-1102 병용(n=20) 대조군 비교. 2a상 ORR 68.75%(16명 중 CR 3·PR 8)·mTTP 16.82개월, 자가 면역세포 위험도 중→저 하향 고시(10/30) 후 조기 매출·L/O 근거 확보",
+          "url": "https://www.edaily.co.kr/news/read?mediaCodeNo=257&newsid=03680166645681800"
+        },
+        {
+          "kind": "규제",
+          "tag": "Dr. Reddy's DRL_AB PAAL 수령",
+          "text": "Dr. Reddy's 'DRL_AB'(abatacept 바이오시밀러 IV) FDA PAAL 수령(12/22) — 12/19 CRL에 이어 바추팔리 바이오의약품 제조소 PLI 지적사항 반영, 인도 거래소·미국 SEC 6-K 공시(12/23)",
+          "url": "https://thewitfire.in/post-application-action-letter-dr-reddys-usfda-paal-bachupally-biologics-unit-22-december-2026-abatacept-biosimilar-drl-ab-crl-pre-licence-inspection/"
+        },
+        {
+          "kind": "규제",
+          "tag": "imsidolimab CRL 사유 공개",
+          "text": "AnaptysBio / Vanda 'imsidolimab'(전신성 농포성 건선 GPP) FDA CRL(12/11) 원인이 임상 유효성·안전성이 아닌 위탁 제조소 실사 결함 및 바이알 캡핑·크림핑 공정 검증 추가 요구 — AnaptysBio 8-K 공시(12/25 보도). 연말 FDA CRL에서 CMC·GMP 실사 리스크 비중 부각",
+          "url": "https://www.minichart.com.sg/2026/12/24/mc-hkex-cbf355e24e2d1c6faa86c2b632653783-anaptysbio-8-k-fda-complete-response-letter-for-imsidolimab-bla-cites-manufacturing-issues/"
+        },
+        {
+          "kind": "규제",
+          "tag": "vamorolone 일본 ODD 지정",
+          "text": "Nxera Pharma 'vamorolone(AGAMREE)'(뒤센 근이영양증) 일본 후생노동성 희귀의약품(ODD) 지정(12/24) — Santhera와 일본·한국·호주·뉴질랜드 독점 라이선스(총 최대 $215M, 선급금 $30M 현금 + $10M 지분), 2027년 일본 승인 신청·2028년 출시 목표",
+          "url": "https://business-news-today.com/nxera-pharma-advances-215m-santhera-partnership-with-japanese-orphan-drug-designation-for-agamree/"
+        },
+        {
+          "kind": "딜",
+          "tag": "Gedeon Richter↔Mayne 인수",
+          "text": "Gedeon Richter(헝가리) ↔ Mayne Pharma(호주) 인수 — 여성건강·피부과 라인업 + 미국 상업 인프라(DistributeRx), A$604M($407.8M)·주당 A$6.4(11/17 종가 대비 +99.4% 프리미엄), 2027년 3월 클로징 목표(국제사업부 Evaris 매각 A$55.5M 선행)",
+          "url": "https://www.akm.ru/eng/news/hungarian-pharmaceutical-company-gedeon-richter-to-buy-out-australian-mayne-pharma-/"
+        },
+        {
+          "kind": "딜",
+          "tag": "Innovent↔Puhe 인수",
+          "text": "Innovent Biologics ↔ Puhe Biopharma 저분자 표적항암제 파이프라인(분자접착제 PH033·PH020 PRMT5 등) 및 R&D팀 100% 인수 — 현금 CN¥1.5B(약 $225M) + 향후 L/O 수익 연동 조건부 지급. 항체 중심 Innovent의 표적단백질분해제(TPD) 역량 내재화",
+          "url": "https://cdmo.org/insights/2026-12-25-innovent-puhe-biopharma-acquisition-small-molecule/"
+        },
+        {
+          "kind": "딜",
+          "tag": "Harbin Sanlian P-CAB 도입",
+          "text": "Harbin Sanlian(002900.SZ) ↔ 선양약학대학교, 전임상 P-CAB 위식도역류질환 신약 글로벌 독점권 라이선스인 — CN¥20M(마일스톤·로열티 별도). 일동·대원 '파도프라잔' 허가 신청에 이어 중국에서도 차세대 P-CAB 초기 기술도입 지속",
+          "url": "https://www.nbd.com.cn/articles/2026-12-25/4687420.html"
+        },
+        {
+          "kind": "딜",
+          "tag": "Strides↔Sandoz 아프리카 종결",
+          "text": "Strides Pharma ↔ Sandoz, 사하라 이남 아프리카 브랜드 제네릭 라인업 거래 종결(12/22 완료, 금액 미공개) — Sandoz 지역 라인업 효율화 / Strides 아프리카 상위 5위 도약"
+        },
+        {
+          "kind": "딜",
+          "tag": "2026 기술수출 결산 심층",
+          "text": "한국제약바이오협회 2026 기술수출 결산(12/18 기준) 17건·금액 공개 15건 약 23.2조 원(전년 20건·27.6조 원 대비 건수 −15%·금액 −16%) — 상위 3사(아리바이오·알테오젠·한미약품)가 83%(약 19.3조 원), 상위 3사 제외 금액은 3.94조 원으로 전년(11.3조 원) 대비 65% 급감. 한 자릿수 선급금 비중 확대",
+          "url": "https://www.mydaily.co.kr/page/view/2026122317210055267"
+        },
+        {
+          "kind": "임상",
+          "tag": "DB-1303 3상 1차 지표 충족",
+          "text": "DualityBio / BioNTech 'DB-1303 / BNT323'(paconutug vedotin, anti-HER2 ADC) 글로벌 3상 DYNASTY-Breast02 1차 지표 충족 — 내분비요법 진행 후 항암 미경험 HR+/HER2-low 전이성 유방암 541명, 8 mg/kg Q3W vs 연구자 선택 항암제, BICR PFS 통계적 유의한 소폭 개선(OS 미성숙·mPFS·HR 추후 학회 공개)",
+          "url": "https://www.gmt8press.com/flash/detail/1574734"
+        },
+        {
+          "kind": "임상",
+          "tag": "mRNA-3927 Paramount 톱라인",
+          "text": "Moderna / Recordati 'mRNA-3927'(PCCA+PCCB 이중 mRNA-LNP, 프로피온산혈증) 허가용 임상 Paramount(P101 Part 2) 긍정 톱라인 — 1세 이상 24명, 2주 간격 IV 최대 26회, 중앙 판정 연간 대사성 보상부전 사건(MDE) 54% 감소·PA 관련 입원율 52% 감소. 세포 내 단백질 대체 mRNA 최초 허가용 임상 성공",
+          "url": "https://www.globenewswire.com/news-release/2026/12/24/3427316/0/en/moderna-and-recordati-announce-positive-results-from-pivotal-study-of-mrna-3927-in-propionic-acidemia.html"
+        },
+        {
+          "kind": "임상",
+          "tag": "Saphnelo CLE 3상 LAVENDER",
+          "text": "AstraZeneca 'Saphnelo'(anifrolumab SC, 항-IFNAR1) 피부 루푸스(CLE) 3상 LAVENDER 성공 — 항말라리아제 불응/불내성 만성·아급성 CLE 339명, SC anifrolumab + 표준요법 vs 위약 24주. 1차 지표(24주 CLASI-70) 및 모든 주요 2차 지표 충족, CLE 전용 표적 승인 치료제 부재",
+          "url": "https://news.europawire.eu/astrazenecas-lupus-antibody-shows-promise-in-a-phase-iii-study-focused-on-skin-disease/2026/12/25/19/21/06/197316/"
+        },
+        {
+          "kind": "임상",
+          "tag": "BGE-102 NLRP3 2상 QUELL-CV",
+          "text": "BioAge Labs 'BGE-102'(경구 NLRP3 억제제) 2상 QUELL-CV — 비만+고위험 심혈관 인자 성인 157명, 30/60/90mg 12주. hsCRP 중앙값 −71~−78%(위약 −10%), 노출 유지군 60mg −81%, IL-6 −58~−63%(위약 +2%). 체중 감량 효과 없어 심대사 염증 타깃으로 포지셔닝",
+          "url": "https://www.themarketsdaily.com/2026/12/25/bioage-labs-drug-cuts-inflammation-marker-by-up-to-78-in-phase-2-trial.html"
+        },
+        {
+          "kind": "임상",
+          "tag": "LP-005·OT-101 톱라인",
+          "text": "Tianchen Bio 'LP-005'(C5/C3b 이중융합, 발작성 야간혈색소뇨증 PNH) 중국 2상 톱라인 긍정 / Ocumension 'OT-101'(0.01% 아트로핀 점안액) 글로벌 3상 36개월 주요 분석",
+          "url": "https://gmteight.com/flash/detail/1566585"
+        },
+        {
+          "kind": "임상",
+          "tag": "PA 경쟁 파이프라인 구도",
+          "text": "프로피온산혈증 경쟁 구도 — Mayo Clinic 'AAVrh10-PCCA'(PCCA 단일 변이, 1상 NCT07643844, 6개월~2세 9명·1차 완료 2032-12 예상), HemoShear 'HST5040'·BridgeBio 'BBP-671'은 개발 중단. mRNA-3927은 PCCA·PCCB 두 변이 모두 커버",
+          "url": "https://clinicaltrials.gov/study/NCT07643844"
+        },
+        {
+          "kind": "특허",
+          "tag": "DB-1303 특허·딜 구조",
+          "text": "DB-1303 물질·제조·용도 특허 US 11,685,742 B2·US 11,607,459 B1·US 12,091,418 B2·CN115925796B — 만료 예정일 2041-09-28(Duality Biologics Suzhou 보유). 2023-03-16 BioNTech과 중국 본토·홍콩·마카오 제외 글로벌 독점 라이선스 계약",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0415/11626327/sehk25022701097.pdf"
+        },
+        {
+          "kind": "논문",
+          "tag": "mRNA-3927 근거 문헌",
+          "text": "Nature 2024(Koeberl et al., DOI 10.1038/s41586-024-07266-7) 1/2상 중간분석(n=16): MDE 상대위험 0.30(70% 감소 시사), 95% CI 0.066–1.315(P=0.0927)로 비유의·DLT 없음·TEAEs 93.8%. 간 LNP 표적 효소 대체 플랫폼 최초 인간 입증, 메틸말론산혈증(MMA) 확장 가능성 제시",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11156579/"
+        },
+        {
+          "kind": "임상",
+          "tag": "DYNASTY-Breast02 진행 추적",
+          "text": "NCT06018337 DYNASTY-Breast02 — Active, not recruiting·실제 등록 541명(목표 532명 초과), 17개국 258개 사이트(한국 14곳 포함), 시작 2024-01-18·1차 완료 2026-08-12·전체 완료 예상 2028-08-01",
+          "url": "https://clinicaltrials.gov/study/NCT06018337"
+        },
+        {
+          "kind": "임상",
+          "tag": "PARAMOUNT 진행 추적",
+          "text": "NCT04159103 PARAMOUNT(mRNA-3927) — Recruiting(Part 3 영아 <1세 평가), 목표 77명, 2021-04 시작·전체 완료 예상 2027-08, 연장연구 NCT05130437 병행",
+          "url": "https://clinicaltrials.gov/study/NCT04159103"
+        },
         {
           "kind": "규제",
           "tag": "파도프라잔 식약처 허가 신청",
