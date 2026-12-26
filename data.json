@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26",
-  "updatedLabel": "12월 26일 토요일",
+  "updated": "2026-12-27",
+  "updatedLabel": "12월 27일 일요일",
   "status": {
     "label": "피히클 출근 중",
     "state": "working"
@@ -376,7 +376,9 @@
           "맞춤 mRNA 암백신: Merck & Moderna 'intismeran' + Keytruda FDA 우선심사 BLA 접수(12/22~24) — 완전 절제 흑색종 보조요법, PDUFA 2027-06-28",
           "IgG 분해 효소: Hansa 'imlifidase(Idefirix)' FDA CRL 원인 확인(12/24) — 임상이 아닌 위탁 제조소 GMP 실사 위반, EU는 12/28 정식허가 전환 심사 개시",
           "mRNA 단백질 대체: Moderna / Recordati 'mRNA-3927'(PCCA+PCCB 이중 mRNA-LNP, 프로피온산혈증) 허가용 Paramount P101 Part 2(n=24) 긍정 톱라인 — 연간 MDE 54% 감소·PA 관련 입원율 52% 감소, 세포 내 단백질 대체 mRNA 최초 허가용 임상 성공(12/24)",
-          "자가 NK세포치료제: 박셀바이오 'VCB-1102'(진행성 간암) 보건복지부 첨단재생의료 임상연구계획 적합 판정(12/18, HAIC 병용 n=40 대조 비교) — 자가 면역세포 위험도 중→저 하향 고시 후 조기 매출·L/O 근거 확보"
+          "자가 NK세포치료제: 박셀바이오 'VCB-1102'(진행성 간암) 보건복지부 첨단재생의료 임상연구계획 적합 판정(12/18, HAIC 병용 n=40 대조 비교) — 자가 면역세포 위험도 중→저 하향 고시 후 조기 매출·L/O 근거 확보",
+          "AAV 심장 유전자치료: Tenaya 'TN-201'(AAV9-MYBPC3, 비대성 심근병증) MyPEAK-1 1b/2상 최대 3년 데이터(12/25) — 9명 투약, 코호트 1·2 전원 LVMI 10~37% 감소·NYHA Class I, 코호트 2 6MWD +175m. 'TN-401'(PKP2-ARVC) 52주 PVC 29~46% 감소",
+          "CD19/CD20 이중타깃 CAR-T: Lyell 'ronde-cel'(OR-gate tandem CAR, CD62L+ 농축) PiNACLE(3L+ LBCL, n=75) ORR 92%·CR 79%·12개월 PFS 64% — 2L 직접비교 3상 PiNACLE-H2H(NCT07188558, n=400) 진행 중"
         ],
         "figures": [
           {
@@ -499,7 +501,10 @@
           "CD19xCD3 TCE: Antengene 'ATG-201' UCB 마일스톤 $20M 수령 / ESMO Asia·Lancet ADC 후속('TQB2102', 'SYS6010', 'Sone-Ve')",
           "HER2 ADC: DualityBio / BioNTech 'DB-1303 / BNT323'(paconutug vedotin, DITAC 플랫폼) 글로벌 3상 DYNASTY-Breast02(NCT06018337, n=541) 1차 지표 충족 — HR+/HER2-low mBC PFS 통계적 유의 소폭 개선(OS 미성숙), 특허 만료 2041-09-28",
           "피부 루푸스 항체: AstraZeneca 'Saphnelo'(anifrolumab SC, 항-IFNAR1) 3상 LAVENDER(n=339) 1차 지표 24주 CLASI-70 및 주요 2차 지표 충족(12/24)",
-          "C5/C3b 이중융합: Tianchen Bio 'LP-005' 발작성 야간혈색소뇨증(PNH) 중국 2상 톱라인 긍정"
+          "C5/C3b 이중융합: Tianchen Bio 'LP-005' 발작성 야간혈색소뇨증(PNH) 중국 2상 톱라인 긍정",
+          "CD19 ADC: ADC Therapeutics 'ZYNLONTA'(loncastuximab tesirine, PBD 다이머) ASH 2026 — LOTIS-7(+글로피타맙, n=100) ORR 89.0%·CR 75.0%·12m DoCR 82.1%, MZL 2상 ORR 93.5%·2년 PFS 92.2%, LOTIS-5 PFS HR=0.73(p=0.008)·Grade 5 TEAE 13.2% vs 4.6%. ODE 만료 2028-04-23",
+          "HER2 ADC 후속: DualityBio / BioNTech 'DB-1303 / BNT323'(paconutug vedotin) 3상 DYNASTY-Breast02 후속 공시(12/27) — HR+/HER2-low 전이성 유방암 PFS 통계적으로 유의한 개선 확인(OS 미성숙, HR·mPFS 미공개)",
+          "연말 항체·ADC 딜: Contract Pharma 12/24 주간 정리 — J&J–Veraxa(T세포 인게이저), Adagene–ConjugateBio(이중항체 ADC용 항체 매각), Amgen–Soufflé(siRNA), Gilead–Tentarix(면역항암 옵션 행사)"
         ],
         "figures": [
           {
@@ -658,9 +663,135 @@
       }
     ],
     "daily": {
-      "label": "2026-12-26 (토) 07:00 업데이트",
+      "label": "2026-12-27 (일) 07:00 업데이트",
       "note": "매일 아침 7시, 새로 확인된 논문·규제·임상·딜만 한 줄씩 쌓입니다.",
       "items": [
+        {
+          "kind": "규제",
+          "tag": "Abivax obefazimod UC NDA 제출",
+          "text": "Abivax 'obefazimod'(경구용 miR-124 발현 증진제) 성인 중등도~중증 궤양성 대장염 미국 NDA 제출(12/23 제출·12/24 보도) — 3상 ABTECT-1/ABTECT-2 유도(50mg 1일 1회·8주 임상적 관해) 및 유지(25·50mg 44주 임상적·내시경적 관해) 충족. Abivax 첫 미국 NDA로 FDA 접수 전 PDUFA 미확정",
+          "url": "https://europepharmatoday.com/news/abivax-obefazimod-uc-fda-nda-december-2026"
+        },
+        {
+          "kind": "규제",
+          "tag": "FDA CDER 2026년 61개 신약 승인",
+          "text": "FDA CDER 2026년 신약 승인 61개(세포·유전자치료제 제외) 결산 — CBER 관할 세포·유전자치료제·백신·혈액제제를 뺀 NME·신규 생물의약품 61건(항암제·인크레틴 주도). Drugs@FDA 기준 12/18까지 원신약 NDA/BLA 145건·효능 추가 225건 승인",
+          "url": "https://healthcarequant.com/news/fda-cder-logs-61-novel-drug-approvals-in-2026-oncology-incretins/"
+        },
+        {
+          "kind": "규제",
+          "tag": "Eagle 풀베스트란트 CRL 후속",
+          "text": "FDA 보완요구서한(CRL) 후속 확인 — Eagle 'Fulvestrant Injection'(12/6자, 12/24 업데이트): 임상 효능 결함 없음, 제조소 CGMP 실사 Form 483 대응 미완료 및 라벨링(SRPI/SPL)·안전성 업데이트 서류 보완 요구",
+          "url": "https://crl.help/crl/NDA220045_20261207/complete-response-nda-eagle-pharmaceuticals-inc-small-molecules"
+        },
+        {
+          "kind": "규제",
+          "tag": "국내 2026년 허가 결산",
+          "text": "식약처 기준 2026년 국산 신약 4개(누적 45호) — 큐로셀 '림카토'(국내 첫 CAR-T, 4월 허가·12월 급여), 퓨쳐켐 '프로스타뷰', 아주약품·지엘팜텍 '라티카점안액', 한미약품 '에페'(비만). 주요 10개사 국내 허가 118건(전년 137건)·자사 주도 임상 78건(3상 17건)",
+          "url": "https://www.news1.kr/bio/pharmaceutical-bio/6395507"
+        },
+        {
+          "kind": "딜",
+          "tag": "2026 국내 기술수출 결산",
+          "text": "메디게이트뉴스 2026 국내 기술수출 결산 17건(공개 13건 약 22조 원) — 아리바이오('AR1001' 푸싱제약 최대 $4.74B)·알테오젠('ALT-B4' 4건 $4.452B)·한미약품(3건 $3.8025B) 상위 3사가 86%. 달러 공개 8건 총액 $11.387B 대비 선급금 $548M(4.8%), 큰 선급금 딜·지분 수취형 딜 혼재",
+          "url": "https://www.medigatenews.com/news/1768640508"
+        },
+        {
+          "kind": "딜",
+          "tag": "대형 L/I 확대·관세 리스크",
+          "text": "국내 대형 라이선스 인 확대 — SK바이오팜 '오파칼림'·Kv7 플랫폼 최대 $795M(선급 $400M), 셀트리온 'KG013' $580.5M·고바이오랩 2,052억, JW중외 '보팡글루타이드' $81.1M, 종근당 'KIO-301' $16.5M, 대웅 'ONV-008' 6,625억. 해외 L/I 마일스톤의 임상약 수입 과세가격 합산 관세 리스크(조세심판원 한미약품 FLX475 취소)도 변수",
+          "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=908091"
+        },
+        {
+          "kind": "딜",
+          "tag": "Foresee↔Mitovera ALDH2 L/O",
+          "text": "Foresee Pharmaceuticals ↔ Mitovera Therapeutics, ALDH2 활성제('mirivadelgat/FP-045' 등) 최대 $478M 글로벌 L/O(12/24) — 선급금 $5M+마일스톤 최대 $473M+한 자릿수 로열티+지분 19%, 개발비 전액 Mitovera 부담. PH-ILD 2상 WINDWARD(NCT06475781) 진행 중, 2027 중간 결과 예상",
+          "url": "https://www.pharmaceutical-technology.com/news/foresee-mitovera-aldh2-rights/"
+        },
+        {
+          "kind": "딜",
+          "tag": "연말 빅파마 딜 정리",
+          "text": "Contract Pharma 12/24 주간 정리 — AbbVie–Raynovent(비만 L/I), J&J–Veraxa(T세포 인게이저), Amgen–Soufflé(siRNA 다년 협력), Gilead–Tentarix(면역항암 옵션 행사), Innovent–Puhe Biopharma(RMB 1.5B·~$225M 인수), Adagene–ConjugateBio(이중항체 ADC용 항체 매각)",
+          "url": "https://www.contractpharma.com/video/the-friday-brief-for-december-24-2026-late-december-deals/"
+        },
+        {
+          "kind": "딜",
+          "tag": "종근당 2027 R&D 일정",
+          "text": "종근당 2027년 R&D 일정 점검(12/26 보도) — 노바티스 기술수출 'CKD-510'(PKN605, HDAC6) 심방세동 글로벌 2상(n=165, 2027년 9월 종료 예상, 1차 AF Burden)·바이오시밀러 'CKD-704'(스카이리치)·'CKD-706'(듀피젠트) 유럽 1상 결과 2027년 상반기·자체 c-MET ADC 'CKD-703' 유럽 CTA 추진",
+          "url": "https://www.fnnews.com/news/202612260903123160"
+        },
+        {
+          "kind": "임상",
+          "tag": "Tenaya TN-201/TN-401 장기 데이터",
+          "text": "Tenaya 'TN-201'(AAV9-MYBPC3, HCM) MyPEAK-1 1b/2상 최대 3년 데이터 — 9명 투약, 코호트 1·2 전원 LVMI 10~37% 감소·NYHA Class I, 5/6 NT-proBNP 감소·트로포닌 정상화, 코호트 2 6MWD 평균 +175m(무증상·가역적 간효소 상승, 코호트 2 1명 TMA 후 회복). 'TN-401'(PKP2-ARVC) 52주 PVC 코호트 1 46%·코호트 2 29% 감소(12/25 공시)",
+          "url": "https://www.biopharmcatalyst.com/company/TNYA/news/350922"
+        },
+        {
+          "kind": "임상",
+          "tag": "DB-1303 DYNASTY-Breast02 후속 공시",
+          "text": "DualityBio/BioNTech 'DB-1303(BNT323, paconutug vedotin, HER2 ADC)' 3상 DYNASTY-Breast02 후속 공시(12/27) — HR+/HER2-low 전이성 유방암(내분비 치료 후·항암 미경험)에서 연구자 선택 화학요법 대비 통계적으로 유의한 PFS 개선 확인(OS 미성숙, HR·mPFS 수치 미공개)",
+          "url": "https://gmteight.com/flash/detail/1574734"
+        },
+        {
+          "kind": "임상",
+          "tag": "ronde-cel PiNACLE ASH 구두",
+          "text": "Lyell 'ronde-cel'(CD19/CD20 이중타깃 CAR-T) PiNACLE(3L+ LBCL, 효능평가 n=75, 11/10 컷) ASH 2026 구두 발표 — ORR 92%(69/75)·CR 79%(59/75), 6/12개월 DoCR 84%/71%, 6/12개월 PFS 75%/64%(mPFS·mDoCR 미도달)",
+          "url": "https://www.biopharmcatalyst.com/company/LYEL/news/350543"
+        },
+        {
+          "kind": "임상",
+          "tag": "ZYNLONTA ASH 2026 업데이트",
+          "text": "ADC Therapeutics 'ZYNLONTA'(loncastuximab tesirine, CD19 ADC) ASH 2026 — LOTIS-7(+글로피타맙, ≥1차 LBCL n=100) ORR 89.0%·CR 75.0%·12개월 DoCR 82.1%(mPFS 미도달, 추적 14.7개월). MZL 2상 IIT ORR 93.5%·CR 73.9%·2년 PFS 92.2%(2027 상반기 BTD 신청). LOTIS-5 3상 PFS HR=0.73(p=0.008), Grade 5 TEAE 13.2% vs 4.6%",
+          "url": "https://www.biopharmcatalyst.com/company/ADCT/news/350485"
+        },
+        {
+          "kind": "임상",
+          "tag": "ronde-cel 경쟁 CAR-T 비교",
+          "text": "1세대 CD19 CAR-T 3L+ 허가임상 참고 비교(교차임상) — Yescarta(ZUMA-1, n=101) ORR 83%·CR 58%·mPFS 5.9개월, Breyanzi(TRANSCEND, n=269) ORR 73%·CR 53%·mPFS 6.8개월, Kymriah(JULIET, n=111) ORR 52~54%·CR 40%. 2L 직접비교 3상 PiNACLE-H2H가 핵심 검증 지표",
+          "url": "https://www.biopharmcatalyst.com/company/LYEL/news/350543"
+        },
+        {
+          "kind": "임상",
+          "tag": "ZYNLONTA 경쟁 구도",
+          "text": "R/R LBCL 기성품 경쟁 구도 — ZYNLONTA(CD19 ADC, PBD 다이머) vs Columvi(glofitamab, CD20×CD3 3L+)·Epkinly(epcoritamab SC)·Polivy(polatuzumab vedotin, CD79b ADC). LOTIS-7에서 CAR-T 경험군 ORR 74.1%·CR 63.0%",
+          "url": "https://www.biopharmcatalyst.com/company/ADCT/news/350485"
+        },
+        {
+          "kind": "특허",
+          "tag": "ronde-cel 특허 현황",
+          "text": "Lyell 2025년 연차보고서(Form 10-K, 2026-03-12 제출) 기준 자체 보유·라이선스 등록 특허 최소 45건·출원 150건(ImmPACT Bio 2024-10 인수 자산 포함) — 개별 물질특허 만료일(LOE)·소송 여부는 본 검색에서 미확인",
+          "url": "https://ir.lyell.com/static-files/bddca8f8-1778-4048-8112-880812b9e93c"
+        },
+        {
+          "kind": "특허",
+          "tag": "ZYNLONTA ODE·특허",
+          "text": "FDA BLA761196(2021-04-23 가속승인) 희귀의약품 독점권(ODE) 만료 2028-04-23(3L+ R/R DLBCL) — 개별 조성물·링커 특허 만료일(LOE)·소송 여부는 Purple Book 특허 비공개 구조상 미확인",
+          "url": "https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=572716"
+        },
+        {
+          "kind": "논문",
+          "tag": "ronde-cel 항원 소실·소진 근거",
+          "text": "1세대 CD19 CAR-T 네트워크 메타분석(3L+ R/R LBCL) — axi-cel·liso-cel 대비 tisa-cel 열위 및 장기 재발 주요 원인으로 항원 소실·T세포 소진 지적 → CD19/CD20 이중타깃 확장 근거(DOI 10.1080/14737140.2024.2343801 · PMC12994129 2026 DLBCL 리뷰)",
+          "url": "https://doi.org/10.1080/14737140.2024.2343801"
+        },
+        {
+          "kind": "논문",
+          "tag": "ZYNLONTA LOTIS-7 기전 문헌",
+          "text": "CD19 ADC 세포독성과 CD20×CD3 이중항체의 T세포 활성화가 상호 보완 — T세포 margination·CD4+/CD8+ 지속 활성화로 CAR-T 실패군 포함 공격성 림프종에서 시너지(DOI 10.1002/hon.70093_78 · Blood 2026-11-04 10.1182/blood-2026-619)",
+          "url": "https://doi.org/10.1182/blood-2026-619"
+        },
+        {
+          "kind": "임상",
+          "tag": "ronde-cel 3상 PiNACLE-H2H 추적",
+          "text": "NCT05826535 PiNACLE(1/2상, Recruiting·목표 270명, 3L+ 단일군 확장 100~120명) / NCT07188558 PiNACLE-H2H(3상 vs axi-cel·liso-cel, Recruiting·목표 400명·1:1, 2L R/R LBCL, 1차 EFS, 2026년 2월 투약 개시)",
+          "url": "https://clinicaltrials.gov/study/NCT07188558"
+        },
+        {
+          "kind": "임상",
+          "tag": "LOTIS-7 진행 추적",
+          "text": "NCT04970901 LOTIS-7(1b상) — Active, not recruiting·실제 등록 154명, 예상 1차 완료일 2027-03-31(전체 완료 2028-04-30)",
+          "url": "https://clinicaltrials.gov/study/NCT04970901"
+        },
         {
           "kind": "규제",
           "tag": "Vera Trutakna sBLA 우선심사",
