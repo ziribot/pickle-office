@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27",
-  "updatedLabel": "12월 27일 일요일",
+  "updated": "2026-12-28",
+  "updatedLabel": "12월 28일 월요일",
   "status": {
     "label": "피히클 출근 중",
     "state": "working"
@@ -378,7 +378,8 @@
           "mRNA 단백질 대체: Moderna / Recordati 'mRNA-3927'(PCCA+PCCB 이중 mRNA-LNP, 프로피온산혈증) 허가용 Paramount P101 Part 2(n=24) 긍정 톱라인 — 연간 MDE 54% 감소·PA 관련 입원율 52% 감소, 세포 내 단백질 대체 mRNA 최초 허가용 임상 성공(12/24)",
           "자가 NK세포치료제: 박셀바이오 'VCB-1102'(진행성 간암) 보건복지부 첨단재생의료 임상연구계획 적합 판정(12/18, HAIC 병용 n=40 대조 비교) — 자가 면역세포 위험도 중→저 하향 고시 후 조기 매출·L/O 근거 확보",
           "AAV 심장 유전자치료: Tenaya 'TN-201'(AAV9-MYBPC3, 비대성 심근병증) MyPEAK-1 1b/2상 최대 3년 데이터(12/25) — 9명 투약, 코호트 1·2 전원 LVMI 10~37% 감소·NYHA Class I, 코호트 2 6MWD +175m. 'TN-401'(PKP2-ARVC) 52주 PVC 29~46% 감소",
-          "CD19/CD20 이중타깃 CAR-T: Lyell 'ronde-cel'(OR-gate tandem CAR, CD62L+ 농축) PiNACLE(3L+ LBCL, n=75) ORR 92%·CR 79%·12개월 PFS 64% — 2L 직접비교 3상 PiNACLE-H2H(NCT07188558, n=400) 진행 중"
+          "CD19/CD20 이중타깃 CAR-T: Lyell 'ronde-cel'(OR-gate tandem CAR, CD62L+ 농축) PiNACLE(3L+ LBCL, n=75) ORR 92%·CR 79%·12개월 PFS 64% — 2L 직접비교 3상 PiNACLE-H2H(NCT07188558, n=400) 진행 중",
+          "간 외 표적 siRNA 후속: Amgen ↔ Soufflé Therapeutics(12/27 유럽 매체) — 선급금 $500M은 미국 HSR 반독점 심사 통과 후 지급, 지분 $150~200M·마일스톤 최대 $6.35B(총 최대 $7.1B). 심장·골격근 표적은 제외(Soufflé 자체 파이프라인 SFL-0821 FSHD·SFL-0419 HFrEF 유지)"
         ],
         "figures": [
           {
@@ -504,7 +505,8 @@
           "C5/C3b 이중융합: Tianchen Bio 'LP-005' 발작성 야간혈색소뇨증(PNH) 중국 2상 톱라인 긍정",
           "CD19 ADC: ADC Therapeutics 'ZYNLONTA'(loncastuximab tesirine, PBD 다이머) ASH 2026 — LOTIS-7(+글로피타맙, n=100) ORR 89.0%·CR 75.0%·12m DoCR 82.1%, MZL 2상 ORR 93.5%·2년 PFS 92.2%, LOTIS-5 PFS HR=0.73(p=0.008)·Grade 5 TEAE 13.2% vs 4.6%. ODE 만료 2028-04-23",
           "HER2 ADC 후속: DualityBio / BioNTech 'DB-1303 / BNT323'(paconutug vedotin) 3상 DYNASTY-Breast02 후속 공시(12/27) — HR+/HER2-low 전이성 유방암 PFS 통계적으로 유의한 개선 확인(OS 미성숙, HR·mPFS 미공개)",
-          "연말 항체·ADC 딜: Contract Pharma 12/24 주간 정리 — J&J–Veraxa(T세포 인게이저), Adagene–ConjugateBio(이중항체 ADC용 항체 매각), Amgen–Soufflé(siRNA), Gilead–Tentarix(면역항암 옵션 행사)"
+          "연말 항체·ADC 딜: Contract Pharma 12/24 주간 정리 — J&J–Veraxa(T세포 인게이저), Adagene–ConjugateBio(이중항체 ADC용 항체 매각), Amgen–Soufflé(siRNA), Gilead–Tentarix(면역항암 옵션 행사)",
+          "키썬라 국내 허가·용법 근거: 한국릴리 '키썬라(Kisunla, donanemab)' 식약처 품목허가(2026-12-23, 2027년 1분기 출시 목표) — 4주 1회 30분 IV, 플라크 제거 기준 충족 시 투약 종료(1년 47%·18개월 69%), 수정 증량 요법 ARIA-E 24.2%→15.6%(76주, DOI 10.1016/j.tjpad.2025.100266, PubMed 40619285, NCT05738486)"
         ],
         "figures": [
           {
@@ -645,7 +647,8 @@
           "AI 신약발굴: Terray Therapeutics, AI/ML 기반 저분자 신약 발굴 플랫폼 확장 위해 $157M Series C 유치",
           "AI 네이티브 라이선스: 포메이션 바이오 ↔ 메디비르 'MIV-711'(카텝신 K 억제제) 최대 $397.5M(선급 $30M) — 자회사 그린포인트 바이오에서 희귀 골질환(OI·페르테스병) 후기 개발",
           "유도 근접(induced-proximity) 저분자: 화이자 ↔ HitGen 플랫폼 제휴(12/23) — 분해 없는 단백질 억제 포함 다중 타깃 발굴, 프로그램당 $250M+(선급금 비공개)",
-          "AI 박테리아 백신: Evaxion ↔ Merck & Co. 'AI-Immunology™' 확장 연구(12/24) — 난용성 항원 용해도 개선·면역원성 설계, 금액 비공개"
+          "AI 박테리아 백신: Evaxion ↔ Merck & Co. 'AI-Immunology™' 확장 연구(12/24) — 난용성 항원 용해도 개선·면역원성 설계, 금액 비공개",
+          "AI 발굴 ADC: Corellia AI(Champions Oncology 자회사) × Ipsen — 15년 환자 유래 다중오믹스 데이터+AI lab-in-the-loop가 혈액암 전임상 ADC 글로벌 독점 라이선스(최대 $880M, 선급+초기 마일스톤 최대 $45M)로 직결된 사례"
         ],
         "figures": [
           {
@@ -663,9 +666,117 @@
       }
     ],
     "daily": {
-      "label": "2026-12-27 (일) 07:00 업데이트",
+      "label": "2026-12-28 (월) 07:00 업데이트",
       "note": "매일 아침 7시, 새로 확인된 논문·규제·임상·딜만 한 줄씩 쌓입니다.",
       "items": [
+        {
+          "kind": "규제",
+          "tag": "키썬라 국내 허가 후속·출시 계획",
+          "text": "한국릴리 '키썬라(Kisunla, donanemab)' 식약처 품목허가(12/23) 후속 보도(12/27) — 초기 알츠하이머병(경도인지장애·경증 치매) 성인 환자 대상, 2027년 1분기 국내 출시 목표. 항-Aβ N3pG 표적 인간화 IgG1 mAb로 4주 1회 30분 IV(연 13회·6.5시간) — 레켐비(2주 1회 1시간·연 26시간) 대비 편의성 개선, 플라크 제거 기준 충족 시 투약 종료(1년 47%·18개월 69%), 단계적 증량(350→700→1,050→1,400mg)으로 뇌부종(ARIA-E) 부담 저감",
+          "url": "https://www.hankyung.com/article/2026122740971"
+        },
+        {
+          "kind": "규제",
+          "tag": "식약처 생물학적제제 심사규정 개정안",
+          "text": "식약처 「생물학적제제 등의 품목허가·심사 규정」 일부개정고시안 행정예고(공고 제2026-589호, 12/8 예고·의견 12/29 마감) — ① 일반시험법 명칭만 바뀐 경미 변경을 연차보고 대상에 포함(제3조의2) ② 심사대상 문구에서 세포·유전자치료제 정리(첨단재생바이오법 체계 반영) ③ 위해성 관리 계획(RMP) 제출 대상을 고시에서 삭제하고 약사법령으로 상향 정비(제출 의무 유지) ④ '시판 후 조사 계획'을 '추가적인 의약품 감시활동 계획'으로 정비. 시행일 이후 신규·변경허가 신청 품목부터 적용",
+          "url": "https://www.mfds.go.kr/brd/m_209/view.do?seq=44341"
+        },
+        {
+          "kind": "규제",
+          "tag": "FDA 12월 승인·결정 결산",
+          "text": "FDA 12월 승인·결정 결산(12/27 기준, Drugs@FDA·pdufa.bio) — 신규 NDA/BLA 12건·적응증 확대(효능추가) 14건, 연간 CDER 신약 61호는 'Lohypto'(lorundrostat). 주요 품목 재확인 — 길리어드 BCMA CAR-T 'Zenddmya'(anito-cel, 12/21 가속승인), 노보 노디스크 'Glemway'(CagriSema, 12/17), 노바티스 'Khondaya'(ianalumab-bdux, 12/14), 셀트리온 'Eydenzelt'(aflibercept-boav, 12/3), 알보텍 'Gomosdi'·'Jyelei'. 반다/아납티스바이오 'imsidolimab' CRL(제3자 제조소 사유, 12/11)·프락시스 'relutrigine' CRL(12/14)",
+          "url": "https://www.pdufa.bio/fda-approvals/2026/december"
+        },
+        {
+          "kind": "딜",
+          "tag": "Ipsen↔Corellia AI 계약 구조(8-K)",
+          "text": "Ipsen ↔ Corellia AI(Champions Oncology 전액 출자 나스닥 상장 자회사) 혈액암 ADC 글로벌 독점 라이선스 계약 구조(SEC 8-K, 12/18 체결·12/21 공시) — 비환급 선급금+초기 개발 마일스톤 합산 최대 $45M(선급 단독 비공개), 전체 개발·허가·상업화 마일스톤 포함 최대 $880M+매출 연동 한 자릿수 단계별 로열티. Champions Oncology의 15년 이상 환자 유래 다중오믹스 데이터·AI lab-in-the-loop 플랫폼으로 신규 종양 취약점을 발굴한 전임상 단계 자산, Ipsen이 IND 신청 준비 및 후속 임상 전 과정 담당",
+          "url": "https://www.sec.gov/Archives/edgar/data/771856/000162828026080560/csbr-20261218.htm"
+        },
+        {
+          "kind": "딜",
+          "tag": "Amgen↔Soufflé 간 외 siRNA 딜 구조",
+          "text": "Amgen ↔ Soufflé Therapeutics 간 외(extra-hepatic) 표적 siRNA 제휴 분석(12/27 유럽 매체) — 선급금 $500M+별도 지분 투자 $150M~$200M+마일스톤 최대 $6.35B(로열티 별도, 총 최대 $7.1B), 미국 HSR 반독점 심사 통과 후 선급금 지급. REMEDY 플랫폼으로 특정 세포에 선택적 내재화되는 수용체·항체 리간드에 siRNA를 결합해 간 이외 조직으로 전달(심장·골격근 표적은 제외, Soufflé 자체 파이프라인 'SFL-0821' FSHD·'SFL-0419' HFrEF는 유지)",
+          "url": "https://europepharmatoday.com/news/amgen-souffle-sirna-collaboration-december-2026"
+        },
+        {
+          "kind": "딜",
+          "tag": "2026 국내 바이오 IPO 위축·자금 경색",
+          "text": "2026 국내 제약·바이오 자금 결산(뉴시스·이데일리 12/27) — 한국제약바이오협회 집계(12/21 기준) 기술수출 17건·약 23조 2,000억 원(전년 20건·27.6조 원 대비 소폭 감소, 2년 연속 20조 원 돌파). 상위 3사(아리바이오·알테오젠·한미약품) 83~86% 쏠림, 공개 8건 선급금 비중 평균 4.8%($548M/$11.39B). 국내 바이오 IPO 15곳·공모액 약 4,754억 원(전년 절반), 아델·이노보테라퓨틱스·마더스제약 상장 철회·중단 — 전임상 중심 딜 비중이 구조적 숙제",
+          "url": "https://www.newsis.com/view/NISX20261224_0003923823"
+        },
+        {
+          "kind": "규제",
+          "tag": "국산 신약 4종 결산·차기 46호 후보",
+          "text": "2026 국산 신약 4종 결산(누적 45호, 뉴시스 12/27) — 42호 '림카토'(큐로셀, CAR-T, 12월 급여 적용), 43호 '프라스타뷰주사액'(퓨쳐켐, PSMA 진단 방사성의약품), 44호 '라티카점안액5%'(아주약품·지엘팜텍, 안구건조증), 45호 '에페'(한미약품, 국산 첫 GLP-1 비만치료제). 차기 46호 후보로 셀비온 '포큐보타이드'(Lu-177 PSMA 치료제) 심사 중",
+          "url": "https://www.newsis.com/view/NISX20261224_0003923756"
+        },
+        {
+          "kind": "임상",
+          "tag": "키썬라 TRAILBLAZER-ALZ 2/6 핵심 수치",
+          "text": "키썬라 TRAILBLAZER-ALZ 2/6 핵심 수치 — CDR-SB 76주 전체 -0.70(-28.9% 지연)·저/중 타우 -0.67(-36.0%, MMRM), 1차 지표 iADRS 전체 -22.3%·저/중 타우 -35.1%(p<0.001). ARIA-E 표준 24.0~24.2%→수정 증량 15.6%(76주, p=0.015 중증도↓)·증상성 4.8%→2.8%. 투약 4주 1회 30분(연 13회·6.5시간), 1년 47%·18개월 69% 투약 종료 기준 충족",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40619285/"
+        },
+        {
+          "kind": "임상",
+          "tag": "키썬라 vs 레켐비 수치 비교",
+          "text": "키썬라·레켐비 국내 허가 기사·학회 수치 비교 — 레켐비(lecanemab) 18개월 CDR-SB -27% 지연·ARIA-E 12.6%·IV 2주 1회 1시간(연 26시간, 미국 주 1회 SC 제형 확대), 키썬라 4주 1회 30분(연 13회·6.5시간)·1년 47%/18개월 69% 투약 종료·수정 증량 ARIA-E 15.6%. 여기에 경구 PDE5 억제제 'AR1001'(ARIA 위험 없음)까지 더해져 알츠하이머병 치료 옵션 3파전 구도",
+          "url": "https://www.hankyung.com/article/2026122740971"
+        },
+        {
+          "kind": "논문",
+          "tag": "TRAILBLAZER-ALZ 6 수정 증량 문헌",
+          "text": "TRAILBLAZER-ALZ 6(76주 최종 결과) 수정 증량 근거 문헌 — Wang H et al., J Prev Alzheimers Dis(2025-07-05, DOI 10.1016/j.tjpad.2025.100266, PubMed 40619285, PMC12413699): 350→700→1,050→1,400mg 수정 증량으로 아밀로이드 제거 효과는 동등하게 유지하면서 ARIA-E 발생률·중증도를 유의하게 낮춤. Wang H et al., Alzheimers Dement(2025-04-01, DOI 10.1002/alz.70062, PubMed 40172303)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40619285/"
+        },
+        {
+          "kind": "특허",
+          "tag": "키썬라 생물의약품 독점권",
+          "text": "키썬라(BLA 761248) FDA Purple Book 적용 대상(Orange Book 미등재) — PHSA 12년 생물의약품 독점권 예상 만료 시점 2036-07-02(소아 독점권 부여 시 +6개월 가능). DrugPatentWatch(12/27 기준)상 바이오시밀러 소송이나 개별 미국 차단 특허 목록은 아직 공개되지 않음(항체 서열·적응증·투여 간격/중단 기준·타우 층화 관련 특허군 예상)",
+          "url": "https://www.drugpatentwatch.com/p/biologics/tradename/KISUNLA"
+        },
+        {
+          "kind": "임상",
+          "tag": "TRAILBLAZER-ALZ 6·3 진행 추적",
+          "text": "NCT05738486 TRAILBLAZER-ALZ 6 — Phase 3b, n=843(4개 투여군 1:1:1:1), 수정 증량 요법, 24·52·76주 ARIA-E 및 아밀로이드 감소 결과 발표 완료. TRAILBLAZER-ALZ 3(전임상 AD)의 2026-12 최신 1차 완료일은 이번 검색에서 미확인",
+          "url": "https://clinicaltrials.gov/study/NCT05738486"
+        },
+        {
+          "kind": "딜",
+          "tag": "AR1001 푸싱제약 옵션 행사 조건",
+          "text": "아리바이오 'AR1001' 푸싱제약 글로벌 옵션 조기 행사(12/21 통지·12/24 공시) — 2026-05 옵션 계약(계약금 $60M) 후 'POLARIS-AD' 결과 수령 시 90일 검토 기한 전 행사. 총 최대 $4.7B(약 6.3~7조 원), 총 선급금 $140M(옵션금 $60M+추가 $80M, 이 중 $20M은 30일 내 수령), 미국·유럽·일본·중국·동남아 10개국 글로벌 권리 포괄",
+          "url": "https://www.fosunpharma.com/en/content/details37_18786.html"
+        },
+        {
+          "kind": "임상",
+          "tag": "AR1001 POLARIS-AD 1차 결과",
+          "text": "아리바이오 'AR1001' 3상 POLARIS-AD(CTAD 2026, 11/17) — 13개국 ~230개 기관 초기 AD n=1,535, 30mg 1일 1회 vs 위약 52주 이중맹검. CDR-SB 52주: 사전 지정 단독요법군(n=604) -0.44점(31% 지연, p=0.0266, α=0.03 충족) / 전체 모집단(n=1,535) -0.11점(7% 지연, p=0.4015, α=0.02 미충족)",
+          "url": "https://www.fiercepharma.com/pharma/aribio-oral-alzheimers-drug-meets-monotherapy-goal-phase-3-fosun-weighs-licensing-option"
+        },
+        {
+          "kind": "임상",
+          "tag": "AR1001 2차 지표·안전성",
+          "text": "AR1001 POLARIS-AD 2차 지표(단독군) — ADAS-Cog13 -1.16점(p=0.0798), MMSE +0.7점(명목 p=0.0232). 안전성 TEAE 69.0% vs 위약 66.4%, 중대한 이상반응(SAE) 10.0% vs 9.8%, 투약 중단 5.2% vs 1.7%. 전체군 미충족이라는 규제 리스크에도 단독군 유의성·경구 안전성으로 푸싱제약이 옵션을 조기 행사 — FDA가 단독요법 적응증 NDA를 수용할지가 핵심 관건",
+          "url": "https://www.neurologylive.com/view/aribio-oral-alzheimers-drug-meets-monotherapy-goal-phase-3-fosun-weighs-licensing-option"
+        },
+        {
+          "kind": "임상",
+          "tag": "AR1001 CSF 바이오마커",
+          "text": "AR1001 기전·바이오마커(CTAD 2026 구두 발표) — 뇌척수액(CSF) cGMP 상승(전체 명목 p<0.0001, 단독군 명목 p=0.0058)으로 중추신경계 표적 결합 확인. CSF p-tau217 단독군 -5.34 pg/mL(명목 p=0.0402)로 개선 방향, CSF Aβ42/40 비율 변화는 없음(비아밀로이드 기전 확인)",
+          "url": "https://www.fosunpharma.com/en/content/details37_17696.html"
+        },
+        {
+          "kind": "임상",
+          "tag": "AR1001 POLARIS-AD 진행 추적",
+          "text": "NCT05531526 POLARIS-AD(글로벌 3상, n=1,535) — 52주 본연구 88%(1,349명) 완료, 적격 환자 95% 이상 52주 공개연장연구(OLE) 진입, 2027년 하반기 FDA NDA 제출 목표",
+          "url": "https://clinicaltrials.gov/study/NCT05531526"
+        },
+        {
+          "kind": "특허",
+          "tag": "AR1001 특허 확인 한계",
+          "text": "AR1001(mirodenafil 최적화 유도체)의 정확한 미국 물질·용도 특허 번호와 만료 연도(LOE)는 이번 공개 보도·프레스릴리스에 포함되지 않아 미확인으로 남김",
+          "url": "https://www.fosunpharma.com/en/content/details37_18786.html"
+        },
         {
           "kind": "규제",
           "tag": "Abivax obefazimod UC NDA 제출",
