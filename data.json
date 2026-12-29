@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29",
-  "updatedLabel": "12월 29일 화요일",
+  "updated": "2026-12-30",
+  "updatedLabel": "12월 30일 수요일",
   "status": {
     "label": "피히클 출근 중",
     "state": "working"
@@ -381,7 +381,10 @@
           "CD19/CD20 이중타깃 CAR-T: Lyell 'ronde-cel'(OR-gate tandem CAR, CD62L+ 농축) PiNACLE(3L+ LBCL, n=75) ORR 92%·CR 79%·12개월 PFS 64% — 2L 직접비교 3상 PiNACLE-H2H(NCT07188558, n=400) 진행 중",
           "간 외 표적 siRNA 후속: Amgen ↔ Soufflé Therapeutics(12/27 유럽 매체) — 선급금 $500M은 미국 HSR 반독점 심사 통과 후 지급, 지분 $150~200M·마일스톤 최대 $6.35B(총 최대 $7.1B). 심장·골격근 표적은 제외(Soufflé 자체 파이프라인 SFL-0821 FSHD·SFL-0419 HFrEF 유지)",
           "RNA·백신 옵트아웃 정산: AstraZeneca × Ionis(Akcea) 'Wainua'(eplontersen) — ATTR-CM 3상(CARDIO-TTRansform) 실패 후 Akcea 옵트아웃(8/1)으로 AZ가 $374M(2026년 말 $187M+2027년 중반 $187M) 지급·글로벌 단독 권리 인수, 로열티 한 자릿수 중반 이하로 하향(ATTR-PN 2026년 1~9월 매출 $189M)",
-          "WT1 암백신: SELLAS 'galinpepimut-S' 3상 REGAL(NCT04229979, AML CR2+ 유지요법 n=126) 최종 OS — mOS 24.0개월 vs BAT 14.7개월(HR 0.59, p=0.035), 2027년 상반기 FDA 허가 전략 협의 계획"
+          "WT1 암백신: SELLAS 'galinpepimut-S' 3상 REGAL(NCT04229979, AML CR2+ 유지요법 n=126) 최종 OS — mOS 24.0개월 vs BAT 14.7개월(HR 0.59, p=0.035), 2027년 상반기 FDA 허가 전략 협의 계획",
+          "CD19 CAR-T 2상 톱라인: 앱클론 '네스페셀(nespe-cel, AT101)' — r/r DLBCL 2상(FAS n=79, IRC) ORR 86.08%·CR 67.09%, 1상(n=12) ORR 91.7%·CR 75.0%(G≥3 CRS·ICANS 각 8.3%). 인간화 항체 h1218(세포막 근접 CD19 에피토프, 4-1BB), 8대 시장 특허 등록 완비(최소 2038년), DOI 10.1186/s12943-023-01886-9(PMID 38066564)",
+          "간 외(심장) 표적 RNA 딜: Bayer × Suzhou Ribo 심장 표적 siRNA 접합체 2개(+6개 옵션) 선급 €34M·최대 €1B, Hotgen 관계사 Yaojing Gene 'Kardia Shuttle' 소핵산 글로벌 최대 $2.52B — 2026년 연말 빅파마 핵심 테마",
+          "황반변성 RNAi: 올릭스 'OLX301A(OLX10212)' — FDA 2a상 IND 승인(10/31 신청·60일 만료 2026-12-29), 호주·뉴질랜드 기승인·식약처 2a상 신청 완료"
         ],
         "figures": [
           {
@@ -509,7 +512,10 @@
           "HER2 ADC 후속: DualityBio / BioNTech 'DB-1303 / BNT323'(paconutug vedotin) 3상 DYNASTY-Breast02 후속 공시(12/27) — HR+/HER2-low 전이성 유방암 PFS 통계적으로 유의한 개선 확인(OS 미성숙, HR·mPFS 미공개)",
           "연말 항체·ADC 딜: Contract Pharma 12/24 주간 정리 — J&J–Veraxa(T세포 인게이저), Adagene–ConjugateBio(이중항체 ADC용 항체 매각), Amgen–Soufflé(siRNA), Gilead–Tentarix(면역항암 옵션 행사)",
           "키썬라 국내 허가·용법 근거: 한국릴리 '키썬라(Kisunla, donanemab)' 식약처 품목허가(2026-12-23, 2027년 1분기 출시 목표) — 4주 1회 30분 IV, 플라크 제거 기준 충족 시 투약 종료(1년 47%·18개월 69%), 수정 증량 요법 ARIA-E 24.2%→15.6%(76주, DOI 10.1016/j.tjpad.2025.100266, PubMed 40619285, NCT05738486)",
-          "이중융합 항체 L/I: 유한양행 × 지아이이노베이션 'GI-305/307/308'(AI 정밀 항체 설계 IgE + IL-4Rα 동시 차단, 전임상) — 일본 제외 글로벌 독점, 총 최대 5,035억 원(선급 25억 원·마일스톤 최대 5,010억 원), 제3자 L/O 시 수익 50:50 배분. 선행 GI-301(YH35324) 1b상 DOI 10.1016/j.intimp.2026.117275(PMID 42594832)"
+          "이중융합 항체 L/I: 유한양행 × 지아이이노베이션 'GI-305/307/308'(AI 정밀 항체 설계 IgE + IL-4Rα 동시 차단, 전임상) — 일본 제외 글로벌 독점, 총 최대 5,035억 원(선급 25억 원·마일스톤 최대 5,010억 원), 제3자 L/O 시 수익 50:50 배분. 선행 GI-301(YH35324) 1b상 DOI 10.1016/j.intimp.2026.117275(PMID 42594832)",
+          "SC FcRn 저해제: 셀트리온 'CT-P77'(미국 카이진 도입, gMG) — FDA·식약처 1상 IND 동시 제출(2026-12-29), ADC 3종·다중항체 1종 포함 연내 신약 5종 임상 진입 목표",
+          "KRAS-EGFR ADC: HUTCHMED × GSK 'HMPL-A830' 중화권 제외 독점 라이선스 최종 종결(2026-12-30, 반독점 심사 완료)",
+          "인슐린 수용체 항체: Rezolute 'ersodetug' — 종양성 고인슐린혈증 upLIFT(n=16) 14/16(88%) 반응·전원 정맥 포도당 중단, 2027 Q2 pre-BLA·하반기 BLA 목표"
         ],
         "figures": [
           {
@@ -583,7 +589,9 @@
           "재생의료: 테고사이언스 'TPX-115'(피부 유래 섬유아세포 동종유래 세포치료제) 회전근개 파열 국내 3상(110명, 52주, 2028년 허가 신청 목표) — 미국 2상 병행",
           "MRI 조영제: 바이엘 4량체 '가도콰트란'(Ambelvist) EMA CHMP 승인 권고 — 고이완도 47.2 L/mmol/s, 가돌리늄 0.04 mmol/kg으로 기존 대비 60% 저감하고 진단 비열등성 확보",
           "보툴리눔 톡신: 아이진·한국비엠아이 '레비톡스(ReviTox)' 식약처 수출허가 승인(12/23) — 대장균 재조합 A1/A2/A6 아형 도메인 조합, 2027년 아시아 수출·국내 IND 목표",
-          "타액 혈당 AI: 동운아나텍 '디썰라이프' — 디지털의료제품법 적용 식약처 사전검토 최종 결과 수령(12/24), 탐색 임상 설계·AI 혈당 추정 알고리즘 근거·타액 검체 신뢰성 요구사항 확정, IRB 후 다기관 탐색 임상 착수 예정"
+          "타액 혈당 AI: 동운아나텍 '디썰라이프' — 디지털의료제품법 적용 식약처 사전검토 최종 결과 수령(12/24), 탐색 임상 설계·AI 혈당 추정 알고리즘 근거·타액 검체 신뢰성 요구사항 확정, IRB 후 다기관 탐색 임상 착수 예정",
+          "CDMO 특별법 시행(2026-12-31): '바이오의약품 수출제조업' 신설·위탁제조 GMP 적합인증 법적 근거·세포주·배지 반복 수입 확인서로 수입요건 확인 7일→1~2일 단축",
+          "국내 제약 규제: 동아에스티 '슈가노바서방정' 제2형 당뇨병 3제 복합제 식약처 품목허가(2026-12-29)"
         ],
         "figures": [
           {
@@ -672,9 +680,153 @@
       }
     ],
     "daily": {
-      "label": "2026-12-29 (화) 07:00 업데이트",
+      "label": "2026-12-30 (수) 07:00 업데이트",
       "note": "매일 아침 7시, 새로 확인된 논문·규제·임상·딜만 한 줄씩 쌓입니다.",
       "items": [
+        {
+          "kind": "규제",
+          "tag": "JW중외제약 GZR18 비만 3상 IND 승인",
+          "text": "JW중외제약 '보팡글루타이드(GZR18)' — 2주 1회(Q2W) 장기지속형 GLP-1 수용체 작용제, 성인 비만·과체중 국내 3상 IND 식약처 승인(2026-12-29, 8/14 신청 후 4.5개월). 중국 간앤리 개발·2026년 4월 국내 독점 개발·상업화 권리 확보, 국내 3상 n=640 다기관·무작위·이중눈가림·위약대조(52주 체중 변화율·≥5% 감량 비율, +32주 안전성 연장, 2027-03~2030-02). 12/21 제2형 당뇨병 3상(n=174)과 합쳐 814명 규모",
+          "url": "https://www.yna.co.kr/view/AKR20261229119800017"
+        },
+        {
+          "kind": "규제",
+          "tag": "셀트리온 CT-P77 1상 IND 제출",
+          "text": "셀트리온 'CT-P77'(미국 카이진 도입 피하주사형 FcRn 저해제, 전신성 중증근무력증 gMG) — FDA·식약처 1상 IND 동시 제출(2026-12-29). 기존 ADC 3종·다중항체 1종에 더해 연내 신약 5종 임상 진입 목표",
+          "url": "https://dealsite.co.kr/articles/175460"
+        },
+        {
+          "kind": "규제",
+          "tag": "올릭스 OLX301A 황반변성 2a상 IND 승인",
+          "text": "올릭스 'OLX301A(OLX10212)'(노인성 황반변성 AMD RNAi) — FDA 2a상 IND 승인 확인(10/31 신청, 최대심사기간 60일 만료 2026-12-29 공시). 호주·뉴질랜드 기승인, 식약처 2a상 신청 완료로 4개국 추진",
+          "url": "https://www.biospectator.com/section/section_list?MID=11100&page=01"
+        },
+        {
+          "kind": "규제",
+          "tag": "CDMO 특별법 12/31 시행",
+          "text": "세계 최초 'CDMO 특별법'(바이오의약품 위탁개발생산 기업 등의 규제 특례에 관한 특별법) 12월 31일 시행 — 약사법 체계에서 분리한 '바이오의약품 수출제조업' 신설, 위탁제조 GMP 적합인증 법적 근거 마련, 세포주·배지 등 반복 수입 시 확인서 발급으로 수입요건 확인 기간 7일→1~2일 단축. 국내 CDMO 해외 수주 납기 경쟁력 강화",
+          "url": "https://www.fnnews.com/news/202612290933431062"
+        },
+        {
+          "kind": "규제",
+          "tag": "동아에스티 슈가노바서방정 3제 복합제 허가",
+          "text": "동아에스티 '슈가노바서방정' — 제2형 당뇨병 3제 복합제 식약처 품목허가(2026-12-29 공시)",
+          "url": "https://bioweekly.co.kr/news/clinical?date=2026-12-29"
+        },
+        {
+          "kind": "딜",
+          "tag": "Bayer×Suzhou Ribo 심장 표적 siRNA 최대 €1B",
+          "text": "Bayer × Suzhou Ribo Life Science(6938.HK) — 심장 표적 siRNA 접합체 2개 프로그램 공동 연구·개발(+추가 6개 옵션), 선급금 €34M + 개발·허가·상업화 마일스톤 최대 €1B. Ribo는 일주일 전 SOBI 최대 $4.4B 딜에 이은 유럽 빅파마 연속 계약, Bayer는 11월 Hansoh($3.3B 항암) 이후 중국발 RNA·간 외 전달 플랫폼 확보 가속",
+          "url": "https://www.pharmawire.org/latest-news/bayer-strikes-1-1bn-rna-therapy-deal-with-chinas-suzhou-ribo"
+        },
+        {
+          "kind": "딜",
+          "tag": "Hotgen Yaojing Gene 심장 표적 핵산 최대 $2.52B",
+          "text": "Hotgen 관계사 Yaojing Gene × 비공개 해외 파트너 — 자체 심장 전달 플랫폼 'Kardia Shuttle' 기반 소핵산 후보의 중화권 제외 글로벌 독점권(추가 2개 프로젝트 옵션), 선급+단기 마일스톤 $28.5M + 총 최대 $2.52B(로열티율·상대방 비공개). Bayer×Ribo와 나란히 '간 외(심장) 표적 RNA'가 2026년 연말 빅파마 핵심 도입 테마로 부상",
+          "url": "https://gosset.ai/news/2026-12-29/hotgen-affiliate-yaojing-gene-licenses-cardiac-candidate-in-deal-worth-e7c096a7"
+        },
+        {
+          "kind": "딜",
+          "tag": "HUTCHMED×GSK HMPL-A830 라이선스 종결",
+          "text": "HUTCHMED(00013) × GSK — KRAS-EGFR ADC 'HMPL-A830' 중화권 제외 독점 라이선스 계약 최종 종결(반독점 심사 완료, 2026-12-30 공시)",
+          "url": "http://www.gmt8press.com/flash/detail/1565714"
+        },
+        {
+          "kind": "딜",
+          "tag": "RemeGen pan-RAS 저분자 글로벌 독점 도입",
+          "text": "RemeGen(관계사 거래) — pan-RAS 저분자 억제제 글로벌 독점권 도입, 선급 RMB 50M + 마일스톤 최대 RMB 4.87B + 로열티 3~7%. 주주총회 승인 예정",
+          "url": "https://www.gmt8press.com/flash/detail/1599656"
+        },
+        {
+          "kind": "딜",
+          "tag": "HitGen 피투자사 ZM-02 안과 최대 $110M",
+          "text": "HitGen 피투자사 Zhongmou Medical — 안과 주사제 'ZM-02' 중화권 제외 라이선스, 선급+마일스톤 최대 $110M(파트너 비공개)",
+          "url": "https://www.gmt8press.com/flash/detail/1634037"
+        },
+        {
+          "kind": "딜",
+          "tag": "지엘팜텍×Lotus 레코듀점안액 태국 최대 $12.5M",
+          "text": "지엘팜텍 × Lotus Pharmaceutical(태국 법인) — 안구건조증 신약 '레코듀점안액5%' 태국 독점 실시권·공급 계약, 최대 $12.5M(계약금 $25만 + 허가 $25만 + 매출 마일스톤 + 두 자릿수 로열티)",
+          "url": "https://www.medigatenews.com/section/pharmacy/list"
+        },
+        {
+          "kind": "딜",
+          "tag": "Journey Medical×Maruho Qbrexza 중국 선급 $7.5M",
+          "text": "Journey Medical × Maruho — 다한증 치료제 'Qbrexza/Rapifort' 중국 권리 확대, 선급 $7.5M + 두 자릿수 로열티",
+          "url": "https://gosset.ai/news/2026-12-29/journey-medical-licenses-qbrexza-to-maruho-for-china-with-7-5-million-dd54374b"
+        },
+        {
+          "kind": "임상",
+          "tag": "앱클론 네스페셀 2상 톱라인 ORR 86.08%",
+          "text": "앱클론 '네스페셀(nespe-cel, AT101)'(신규 에피토프 CD19 CAR-T) — r/r DLBCL 국내 2상 톱라인(FAS n=79, IRC) ORR 86.08%(68/79, 95% CI 76.45~92.84%, p<0.0001), CR 67.09%(53/79), PR 18.99%(15/79). GIFT 지정, 식약처 시판허가 신청 추진(안전성 CRS/ICANS 세부는 2027 상반기 CSR 후 공개)",
+          "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284824"
+        },
+        {
+          "kind": "임상",
+          "tag": "네스페셀 1상·상용 CAR-T 비교",
+          "text": "네스페셀 1상(ASH 2023·Molecular Cancer, n=12) ORR 91.7%·CR 75.0%(고용량 DL2/3 CR 100%), G≥3 CRS 8.3%·G≥3 ICANS 8.3%. 기존 상용 3종 허가 임상(JULIET·ZUMA-1·TRANSCEND) ORR 52~73%·CR 40~53% 대비 환자군·평가 시점이 달라 우월성 단정 불가, 안전성·장기 지속성(DoR/mPFS) 확인 필요. 인간화 항체 h1218(세포막 근접 CD19 에피토프, 빠른 결합·해리 'Flying Kiss') + 4-1BB 공자극",
+          "url": "https://www.abclon.com/board/bbs/board.php?bo_table=news&wr_id=282"
+        },
+        {
+          "kind": "임상",
+          "tag": "네스페셀 NCT05338931 추적",
+          "text": "NCT05338931(앱클론 AT101) — Phase 1/2 단일군, 목표 82명(국내 7개 기관 실제 투여 81명·FAS 79명), 레지스트리상 Recruiting 표기(2022-05-26 이후 미갱신·국내 2상 톱라인 수령 완료), 5년 추적 포함 1차 완료 2030-03-15",
+          "url": "https://clinicaltrials.gov/study/NCT05338931"
+        },
+        {
+          "kind": "임상",
+          "tag": "GZR18 중국 3상 데이터",
+          "text": "GZR18 중국 3상(NCT06728124, n=640, 52주) — 24mg −15.12%, 48mg −18.54% vs 위약 −1.11%, 48mg군 ≥5% 감량 비율 98.1%. Q4W 유지요법 전환 24주(n=155) 24mg +0.41%·48mg −0.12% vs 위약 +8.52%. ADA 2024 1b/2a상(n=36, 35주) 위약 보정 감량 QW −18.6%·Q2W −13.5%",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12948953/"
+        },
+        {
+          "kind": "임상",
+          "tag": "GZR18 임상 진행 추적·위고비 직접비교",
+          "text": "NCT06728124(중국 위약대조 3상 n=640) Completed(2026-03-26 1차 완료, 결과 미게시), NCT07292441(Q2W→Q4W 연장 3상 n=224) Completed(2026-09-22). NCT07150975(위고비 직접비교 3상 n=477) Recruiting, 예상 1차 완료 2027-08-12. 국내 3상은 2026-12-29 식약처 승인(n=640, 2027-03~2030-02, NCT 미부여)",
+          "url": "https://clinicaltrials.gov/study/NCT07150975"
+        },
+        {
+          "kind": "임상",
+          "tag": "CSPC becotatug+osimertinib 3상 PFS 유의",
+          "text": "CSPC Pharmaceutical 'becotatug(JMT101)' + osimertinib — EGFR exon 20 삽입(ex20ins) 국소진행·전이성 NSCLC 1차 치료 3상 중간분석에서 백금+페메트렉시드 대비 1차 지표 PFS 유의 연장 달성(OS 개선 추세)",
+          "url": "https://gmteight.com/flash/detail/1529950"
+        },
+        {
+          "kind": "임상",
+          "tag": "Rezolute ersodetug upLIFT 14/16 반응",
+          "text": "Rezolute 'ersodetug'(인슐린 수용체 완전 인간항체) — 종양성 고인슐린혈증 upLIFT 단일군(n=16: 악성 인슐린종 12·비도세포종양 4) 14/16(88%, p<0.0001) 반응 및 전원 정맥 포도당 중단. 약물 관련 중대 이상반응 없음(경증 다모증 2명). 2027 Q2 pre-BLA·하반기 BLA 목표",
+          "url": "https://thelifesciencesreport.com/article/2026/12/29/pharma-co-s-88-uplift-result-announced-after-rare-diseases-best-quarter.html"
+        },
+        {
+          "kind": "임상",
+          "tag": "Micot MT1013 3상 골밀도 우월성",
+          "text": "Micot(02335.HK) 'MT1013'(CaSR/OGP 이중표적 펩타이드) — 투석 만성콩팥병 이차성 부갑상선기능항진증(CKD-SHPT) 중국 3상(n=435)에서 시나칼세트 대비 iPTH >50%·>30% 감소 및 골밀도(BMD) 우월성 달성",
+          "url": "https://www.acnnewswire.com/press-release/english/112567/dual-primary-endpoint-superiority!-micot's-(02335.hk)-first-in-class-dual-target-peptide-drug-mt1013-achieves-better-than-expected-topline-results-in-"
+        },
+        {
+          "kind": "논문",
+          "tag": "네스페셀 h1218 기전 문헌",
+          "text": "네스페셀 h1218 기전 문헌 — Zhang et al. (2023-12-09) Molecular Cancer, DOI 10.1186/s12943-023-01886-9·PMID 38066564·PMC10709913: h1218 CAR-T가 FMC63 CAR-T 재발 환자의 CD19 점돌연변이(L174V·R163L) 모델에서도 림프종을 제거하고 빠른 on/off 속도로 활성화 유도 세포사멸(AICD)을 줄임",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10709913/"
+        },
+        {
+          "kind": "논문",
+          "tag": "GZR18 임상 문헌·ADA 초록",
+          "text": "GZR18 문헌 — Ji et al. (2026-02-27) Signal Transduction and Targeted Therapy, DOI 10.1038/s41392-026-02586-8·PMC12948953(2b상 n=340, 30주 −9.75%~−16.69% vs 위약 −1.15%); Liu et al. (2026-06-19) Cell Reports Medicine, DOI 10.1016/j.xcrm.2026.102874·PMID 42320483(1b/2a T2D n=72, HbA1c Part A −1.32%·Part B −1.81%); ADA 2026 1822-P(DOI 10.2337/db26-1822-p, GZR4+보팡글루타이드 고정비율 복합제 GZR102 PK/PD)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12948953/"
+        },
+        {
+          "kind": "특허",
+          "tag": "네스페셀 8대 시장 특허 등록",
+          "text": "네스페셀 특허 — 2026-11-11 유럽특허청(EPO) 최종 등록으로 한·미·일·중·캐·호주·홍콩·유럽 주요 8대 시장 특허 등록 완비. h1218 항체 및 CAR 용도 원천권리로 최소 2038년까지 배타적 독점권·FTO 확보(회사 발표), GC녹십자·스웨덴 스트라이크파마 인비보 CAR-T 공동개발의 IP 장벽",
+          "url": "https://www.abclon.com/board/bbs/board.php?bo_table=news&wr_id=265"
+        },
+        {
+          "kind": "특허",
+          "tag": "GZR18 물질특허 LOE 미확인",
+          "text": "GZR18 물질특허 만료(LOE) 연도는 공개 검색 범위에서 미확인 — Cell Reports Medicine 논문상 원개발사 Gan & Lee가 IP 보호를 이유로 물질 제공을 제한. 국내 독점 권리는 JW중외제약이 2026-04 확보",
+          "url": "https://www.yna.co.kr/view/AKR20261229119800017"
+        },
         {
           "kind": "규제",
           "tag": "Rafael/Cyclo remibetadex NPC NDA 우선심사",
