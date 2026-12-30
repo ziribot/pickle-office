@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30",
-  "updatedLabel": "12월 30일 수요일",
+  "updated": "2026-12-31",
+  "updatedLabel": "12월 31일 목요일",
   "status": {
     "label": "피히클 출근 중",
     "state": "working"
@@ -384,7 +384,10 @@
           "WT1 암백신: SELLAS 'galinpepimut-S' 3상 REGAL(NCT04229979, AML CR2+ 유지요법 n=126) 최종 OS — mOS 24.0개월 vs BAT 14.7개월(HR 0.59, p=0.035), 2027년 상반기 FDA 허가 전략 협의 계획",
           "CD19 CAR-T 2상 톱라인: 앱클론 '네스페셀(nespe-cel, AT101)' — r/r DLBCL 2상(FAS n=79, IRC) ORR 86.08%·CR 67.09%, 1상(n=12) ORR 91.7%·CR 75.0%(G≥3 CRS·ICANS 각 8.3%). 인간화 항체 h1218(세포막 근접 CD19 에피토프, 4-1BB), 8대 시장 특허 등록 완비(최소 2038년), DOI 10.1186/s12943-023-01886-9(PMID 38066564)",
           "간 외(심장) 표적 RNA 딜: Bayer × Suzhou Ribo 심장 표적 siRNA 접합체 2개(+6개 옵션) 선급 €34M·최대 €1B, Hotgen 관계사 Yaojing Gene 'Kardia Shuttle' 소핵산 글로벌 최대 $2.52B — 2026년 연말 빅파마 핵심 테마",
-          "황반변성 RNAi: 올릭스 'OLX301A(OLX10212)' — FDA 2a상 IND 승인(10/31 신청·60일 만료 2026-12-29), 호주·뉴질랜드 기승인·식약처 2a상 신청 완료"
+          "황반변성 RNAi: 올릭스 'OLX301A(OLX10212)' — FDA 2a상 IND 승인(10/31 신청·60일 만료 2026-12-29), 호주·뉴질랜드 기승인·식약처 2a상 신청 완료",
+          "계절성 mRNA 독감백신: 모더나 'mFlusiva(mRNA-1010)' — EMA CHMP 허가 권고(2026-12, EU 최초), FDA BLA 125869 승인(2026-08-05, 50~64세 정식·65세 이상 가속). P304 3상 rVE 26.6%(≥65세 27.4%), NEJM DOI 10.1056/NEJMoa2516491",
+          "흡입형 ASO 딜: AstraZeneca × SpliSense — 호흡기 질환 표적 전임상 흡입형 안티센스 올리고뉴클레오티드 글로벌 독점, 최대 $440M",
+          "국산 CAR-T 첫 상업 투여: 큐로셀 '림카토(anbalcabtagene autoleucel)' — 12/1 건강보험 급여(상한금액 약 2.8억 원) 후 첫 상업 처방 환자 투여 완료(2026-12-30)"
         ],
         "figures": [
           {
@@ -515,7 +518,12 @@
           "이중융합 항체 L/I: 유한양행 × 지아이이노베이션 'GI-305/307/308'(AI 정밀 항체 설계 IgE + IL-4Rα 동시 차단, 전임상) — 일본 제외 글로벌 독점, 총 최대 5,035억 원(선급 25억 원·마일스톤 최대 5,010억 원), 제3자 L/O 시 수익 50:50 배분. 선행 GI-301(YH35324) 1b상 DOI 10.1016/j.intimp.2026.117275(PMID 42594832)",
           "SC FcRn 저해제: 셀트리온 'CT-P77'(미국 카이진 도입, gMG) — FDA·식약처 1상 IND 동시 제출(2026-12-29), ADC 3종·다중항체 1종 포함 연내 신약 5종 임상 진입 목표",
           "KRAS-EGFR ADC: HUTCHMED × GSK 'HMPL-A830' 중화권 제외 독점 라이선스 최종 종결(2026-12-30, 반독점 심사 완료)",
-          "인슐린 수용체 항체: Rezolute 'ersodetug' — 종양성 고인슐린혈증 upLIFT(n=16) 14/16(88%) 반응·전원 정맥 포도당 중단, 2027 Q2 pre-BLA·하반기 BLA 목표"
+          "인슐린 수용체 항체: Rezolute 'ersodetug' — 종양성 고인슐린혈증 upLIFT(n=16) 14/16(88%) 반응·전원 정맥 포도당 중단, 2027 Q2 pre-BLA·하반기 BLA 목표",
+          "안과 이중 미니바디: J&J × Ollin Biosciences 'OLN324(IBI324)'(VEGF/Ang-2, 41 kDa) — 선급 $2.2B 인수 종결(12/28), JADE 1b상 DME 12주 CST −180 vs faricimab −121 µm, 글로벌 3상 4건(예상 1차 완료 2028-12)",
+          "삼중항체 L/O: Mabworks & Kyinno × Bravera Bio 'MBS314'(CD3·BCMA·GPRC5D) — 중화권 제외 글로벌 독점, 최대 $1.195B+로열티",
+          "CD3/EGFR 이중항체: BioCity 'BC3448' — 고형암 FDA 1상 IND 승인(2026-12-31), EGFR/CD3 결합 친화도 차별 설계로 CRS 저감",
+          "키트루다 바이오시밀러: Zydus × Formycon 'FYB206' — 유럽 21개국 독점 판매·공급(2027 Q1 유럽 허가 신청), 북미 계약에 이어 확장",
+          "FOP 첫 질병조절 항체: Regeneron 'Pasatru(garetosmab)' — 진행성 골화성 섬유이형성증(FOP) EU CHMP 허가 권고"
         ],
         "figures": [
           {
@@ -591,7 +599,10 @@
           "보툴리눔 톡신: 아이진·한국비엠아이 '레비톡스(ReviTox)' 식약처 수출허가 승인(12/23) — 대장균 재조합 A1/A2/A6 아형 도메인 조합, 2027년 아시아 수출·국내 IND 목표",
           "타액 혈당 AI: 동운아나텍 '디썰라이프' — 디지털의료제품법 적용 식약처 사전검토 최종 결과 수령(12/24), 탐색 임상 설계·AI 혈당 추정 알고리즘 근거·타액 검체 신뢰성 요구사항 확정, IRB 후 다기관 탐색 임상 착수 예정",
           "CDMO 특별법 시행(2026-12-31): '바이오의약품 수출제조업' 신설·위탁제조 GMP 적합인증 법적 근거·세포주·배지 반복 수입 확인서로 수입요건 확인 7일→1~2일 단축",
-          "국내 제약 규제: 동아에스티 '슈가노바서방정' 제2형 당뇨병 3제 복합제 식약처 품목허가(2026-12-29)"
+          "국내 제약 규제: 동아에스티 '슈가노바서방정' 제2형 당뇨병 3제 복합제 식약처 품목허가(2026-12-29)",
+          "식약처 품질 가이드(2026-12-30): 합성 펩타이드·마이크로니들 등 의약품 품질자료 작성 방법 안내 보도참고 배포",
+          "2026 국내 기술수출 결산(한국제약바이오협회): 17건·약 23조 1,977억 원(전년 27.6조·20건 대비 소폭 감소), 상위 3사(아리바이오·한미약품·알테오젠) 약 19.3조 원 80% 이상 쏠림, 국산 신약 허가 4종(림카토·프로스타뷰·라티카·에페)",
+          "FDA 심사 연장: Cogent 'bezuclastinib'(NonAdvSM) PDUFA 2026-12-30 → 2027-03-30(REMS/ETASU 수립 목적), SUMMIT 임상 간효소 상승 투약 중단 5.9%·Hy's law 0건"
         ],
         "figures": [
           {
@@ -662,7 +673,9 @@
           "AI 박테리아 백신: Evaxion ↔ Merck & Co. 'AI-Immunology™' 확장 연구(12/24) — 난용성 항원 용해도 개선·면역원성 설계, 금액 비공개",
           "AI 발굴 ADC: Corellia AI(Champions Oncology 자회사) × Ipsen — 15년 환자 유래 다중오믹스 데이터+AI lab-in-the-loop가 혈액암 전임상 ADC 글로벌 독점 라이선스(최대 $880M, 선급+초기 마일스톤 최대 $45M)로 직결된 사례",
           "AI 정밀 항체 설계: 지아이이노베이션 GI-305 계열 — 단백질 시뮬레이션으로 듀피젠트 기반 항체 결합력·병변 도달률 개선(2026-01 특허 출원), 유한양행에 일본 제외 글로벌 권리 이전(총 최대 5,035억 원)",
-          "저분자 표적치료제 참고: Sumitomo Pharma 'enzomenib'(DSP-5336, 경구 menin-KMT2A 억제제) — R/R KMT2Ar 급성백혈병 등록용 2상 중간분석 1차 충족(CR+CRh 55.4%, CR 42.9%, 12개월 DoR 50.4%, NCT04988555 예상 1차 완료 2027-06-30)"
+          "저분자 표적치료제 참고: Sumitomo Pharma 'enzomenib'(DSP-5336, 경구 menin-KMT2A 억제제) — R/R KMT2Ar 급성백혈병 등록용 2상 중간분석 1차 충족(CR+CRh 55.4%, CR 42.9%, 12개월 DoR 50.4%, NCT04988555 예상 1차 완료 2027-06-30)",
+          "저분자 표적치료제 참고: Ascletis 'ASC30'(경구 소분자 GLP-1 RA) — T2D 미국 2상(NCT07321678, 13주, n=100) 12주차 위약 보정 HbA1c 최대 −1.7%, 1·2차 지표 전원 충족",
+          "저분자 표적치료제 참고: Yifan Biologics 'nomelcitinib'(경구 선택적 TYK2 JH2 저해제) — 판상 건선 등록 3상(n=391) 1차 충족, 16주차 PASI 90 >70%·PGA 0/1 >80%"
         ],
         "figures": [
           {
@@ -680,9 +693,165 @@
       }
     ],
     "daily": {
-      "label": "2026-12-30 (수) 07:00 업데이트",
+      "label": "2026-12-31 (목) 07:00 업데이트",
       "note": "매일 아침 7시, 새로 확인된 논문·규제·임상·딜만 한 줄씩 쌓입니다.",
       "items": [
+        {
+          "kind": "규제",
+          "tag": "EMA CHMP 모더나 mRNA 독감백신 허가 권고",
+          "text": "EMA CHMP가 12월 회의에서 유럽연합 최초 계절성 mRNA 인플루엔자 백신 'mFlusiva(mRNA-1010)'(모더나, 3가 HA mRNA-LNP, 50세 이상)를 포함해 신약 10종 허가 권고(12/10 채택·12/30 보도). 통상 약 67일 내 EC 최종 승인 전망. 앞서 FDA는 2026-08-05 BLA 125869 승인(50~64세 정식·65세 이상 가속)",
+          "url": "https://www.ema.europa.eu/en/documents/smop-initial/chmp-summary-positive-opinion-mflusiva_en.pdf"
+        },
+        {
+          "kind": "규제",
+          "tag": "EMA CHMP 동반 허가 권고 10종",
+          "text": "Regeneron 'Pasatru(garetosmab)' — 진행성 골화성 섬유이형성증(FOP), EU 최초 질병조절 치료제(희귀약); BeOne Medicines 'Beqalzi(sonrotoclax)' — r/r 외투세포림프종 BCL-2 저해제 조건부; Dr Falk 'Yorlivi(norucholic acid)' — 원발성 경화성 담관염 조건부; Eisai 'Talemqi(taletrectinib)' — ROS1 양성 NSCLC; CuraTeQ 'Bevqolva' — 베바시주맙 바이오시밀러",
+          "url": "https://gxpnews.net/en/2026/12/ema-recommends-first-mrna-flu-vaccine-and-nine-other-medicines-for-eu-approval/"
+        },
+        {
+          "kind": "규제",
+          "tag": "FDA bezuclastinib 심사 3개월 연장",
+          "text": "Cogent Biosciences 'bezuclastinib'(NonAdvSM) — 12/30 공시, 당초 PDUFA 2026-12-30 → 2027-03-30으로 3개월 연장(중증 간손상 위험 관련 REMS/ETASU 프로그램 수립 시간 확보). SUMMIT 임상에서 간효소 상승으로 인한 투약 중단 5.9%, Hy's law 0건",
+          "url": "https://www.fdaweb.com/fda-extends-cogents-bezuclastinib-review-by-three-months/"
+        },
+        {
+          "kind": "규제",
+          "tag": "BioCity BC3448 CD3/EGFR FDA 1상 IND",
+          "text": "BioCity Biopharma 'BC3448'(CD3/EGFR 이중항체) — 고형암(NSCLC·HNSCC·mCRC 등) 대상 FDA 1상 IND 승인(12/31). CRS 저감을 위해 EGFR/CD3 결합 친화도를 차별 설계",
+          "url": "https://clival.com/news/biocity-biopharma-cd3egfr-bispecific-antibody-granted-fda-clearance-for-ind-application"
+        },
+        {
+          "kind": "규제",
+          "tag": "Relmada NDV-01 방광암 3상 IND 제출",
+          "text": "Relmada Therapeutics 'NDV-01'(비근침윤성 방광암 NMIBC, 방광내 서방형 젬시타빈+도세탁셀) — FDA 3상 IND 제출(2027 Q1 SPECTRUM 3상 개시 목표)",
+          "url": "https://www.indianpharmapost.com/clinical-trials/relmada-submits-ind-application-to-fda-for-phase-3-bladder-cancer-drug-programme-22808"
+        },
+        {
+          "kind": "규제",
+          "tag": "Anavex blarcamesine FDA·EMA 불충분 결론",
+          "text": "Anavex Life Sciences 'blarcamesine(AVXL)' — FDA·EMA 모두 AD-004 2b/3상 알츠하이머 데이터가 승인에 불충분하다고 결론(12/29 공시)",
+          "url": "https://www.gurufocus.com/news/9274861/avxl-alzheimers-trial-deemed-insufficient-by-fda-ema"
+        },
+        {
+          "kind": "규제",
+          "tag": "큐로셀 림카토 첫 상업 투여",
+          "text": "큐로셀 '림카토(anbalcabtagene autoleucel)' — 12/1 건강보험 급여(상한금액 약 2.8억 원) 적용 이후 국산 1호 CAR-T 첫 상업 처방 환자 투여 완료(12/30)",
+          "url": "https://dealsite.co.kr/articles/175556"
+        },
+        {
+          "kind": "규제",
+          "tag": "식약처 펩타이드·마이크로니들 품질 가이드",
+          "text": "식약처 — 합성 펩타이드·마이크로니들 등 의약품 품질자료 작성 방법 안내 보도참고 배포(12/30)",
+          "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50645"
+        },
+        {
+          "kind": "규제",
+          "tag": "2026 국내 기술수출 17건 23.2조 결산",
+          "text": "한국제약바이오협회 — 2026년 국내 기술수출 총 17건·약 23조 1,977억 원(2년 연속 20조 원대, 전년 약 27.6조·20건 대비 소폭 감소). 상위 3사(아리바이오·한미약품·알테오젠) 합산 약 19.3조 원(80% 이상 쏠림). 2026년 국산 신약 허가 총 4종(림카토·프로스타뷰·라티카·에페)",
+          "url": "https://m.ekn.kr/view.php?key=20261230029569640"
+        },
+        {
+          "kind": "딜",
+          "tag": "J&J×Ollin OLN324 선급 $2.2B 인수 종결",
+          "text": "Johnson & Johnson — 안과 이중항체 'OLN324(IBI324)' 보유 Ollin Biosciences 인수 종결. 선급금 $2.2B + 허가·상업화 마일스톤(자산 인수 회계, 12/28 발표·12/30 보도). 중국 Innovent 원개발 소형 VEGF/Ang-2 이중특이 미니바디 융합 단백질(41 kDa), 습성 황반변성(wAMD)·당뇨병성 황반부종(DME) 글로벌 3상 4건 진행, 로슈 'Vabysmo' 정면 도전",
+          "url": "https://investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-Completes-Acquisition-of-Ollin-Biosciences-Strengthening-Ophthalmology-Pipeline/default.aspx"
+        },
+        {
+          "kind": "딜",
+          "tag": "Mabworks·Kyinno×Bravera MBS314 최대 $1.195B",
+          "text": "Mabworks & Kyinno × Bravera Bio — CD3·BCMA·GPRC5D 삼중특이 항체 'MBS314' 중화권 제외 글로벌 독점권(현금+지분+마일스톤 최대 $1.195B+로열티, 중화권 일부 권리 유보)",
+          "url": "https://www.cooley.com/news/coverage/2026/2026-12-30-mabworks-and-kyinno-biotechnology-announce-license-agreement-with-bravera-bio"
+        },
+        {
+          "kind": "딜",
+          "tag": "AstraZeneca×SpliSense 흡입형 ASO 최대 $440M",
+          "text": "AstraZeneca × SpliSense — 호흡기 질환 대상 비공개 전임상 흡입형 안티센스 올리고뉴클레오티드(ASO) 글로벌 독점권 확보, 최대 $440M",
+          "url": "https://www.oindpnews.com/2026/12/splisense-announces-that-astrazeneca-has-acquired-exclusive-rights-to-an-inhaled-antisense-oligonucleotide/"
+        },
+        {
+          "kind": "딜",
+          "tag": "Zydus×Formycon FYB206 유럽 21개국",
+          "text": "Zydus × Formycon — 키트루다 바이오시밀러 'FYB206' 유럽 21개국(연 Keytruda 매출 약 $10.6B 시장) 독점 판매·공급 계약(북미 계약에 이어 확장). 2027 Q1 유럽 허가 신청 예정, 재무 조건 비공개",
+          "url": "https://www.prnewswire.com/news-releases/zydus-and-formycon-sign-exclusive-licensing-agreement-for-pembrolizumab-biosimilar-fyb206-for-european-market-302976464.html"
+        },
+        {
+          "kind": "딜",
+          "tag": "Sosei Heptares×Idorsia 일본·APAC 사업부 인수",
+          "text": "Sosei Heptares × Idorsia — 일본·APAC(중국 제외) 사업부 및 'PIVLAZ'·'daridorexant' 권리, 임상 3상('cenerimod'·'lucerastat') 옵트인 인수",
+          "url": "https://clival.com/news/sosei-heptares-acquires-idorsias-pharmaceuticals-business-in-japan-and-apac"
+        },
+        {
+          "kind": "딜",
+          "tag": "Gland Pharma×JTW Therapeutics 19.9% 지분",
+          "text": "Gland Pharma × JTW Therapeutics(싱가포르) — 19.9% 지분 $2M 투자(최대 $8M 추가 투자로 49.91% 옵션). 중국 혁신신약의 인도·신흥국 상업화 사업개발 거점 확보",
+          "url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/gland-pharma-to-acquire-19-9-stake-in-singapores-jtw-therapeutics-for-2-mn/137155703"
+        },
+        {
+          "kind": "임상",
+          "tag": "Ascletis ASC30 경구 GLP-1 2상 HbA1c −1.7%",
+          "text": "Ascletis 'ASC30'(경구 소분자 GLP-1 수용체 작용제) — 제2형 당뇨(T2D) 미국 2상(NCT07321678, 13주, n=100) 톱라인 긍정적. 40/60/80mg 모두 12주차 위약 보정 HbA1c 최대 −1.7%, 1·2차 지표(체중 포함) 전원 충족",
+          "url": "https://gmteight.com/flash/detail/1580634"
+        },
+        {
+          "kind": "임상",
+          "tag": "Yifan nomelcitinib TYK2 건선 3상 1차 충족",
+          "text": "Yifan Biologics 'nomelcitinib'(경구 선택적 TYK2 JH2 저해제) — 중등도~중증 판상 건선 등록 3상(n=391) 1차 지표 충족. 16주차 양 투여군 모두 PASI 90 >70%·PGA 0/1 >80%, deucravacitinib 직접비교 3상 별도 진행",
+          "url": "https://gmteight.com/flash/detail/1586425"
+        },
+        {
+          "kind": "임상",
+          "tag": "Pharming leniolisib CVID 2상 긍정적",
+          "text": "Pharming Group 'leniolisib' — 면역 조절 장애 동반 공통 가변성 면역결핍증(CVID) 2상 긍정적 톱라인",
+          "url": "https://amsterdamtimes.com/leiden-biotechnology-firm-pharming-reports-positive-phase-two-clinical-trial-results-for-immune-disorder-therapy"
+        },
+        {
+          "kind": "임상",
+          "tag": "OLN324 JADE 1b상 DME CST −180 vs −121 µm",
+          "text": "J&J/Ollin 'OLN324 4mg' JADE 1b상(n>160, 월 1회×3회, faricimab 6mg 직접비교) — DME 12주차 평균 CST 감소 −180 µm vs −121 µm(+50%), 1주차 −79 vs −45 µm, 12주차 CST <325 µm 완전 소실 ~90% vs 57%. 안내염증·망막혈관염 0건 vs faricimab군 IOI 1건. 1b상 규모로 우월성 입증 설계는 아니므로 3상 검증 필수",
+          "url": "https://iovs.arvojournals.org/article.aspx?articleid=2808342"
+        },
+        {
+          "kind": "임상",
+          "tag": "OLN324 3상 4건 진행 추적",
+          "text": "NCT07816315(MOJAVE, wAMD, n=500, vs aflibercept, 48주 BCVA, 예상 1차 완료 2028-12-15)·NCT07816289(SAHARA, wAMD, n=400, vs ranibizumab, 36주)·NCT07842016(GOBI, DME, n=450, 48주)·NCT07841899(ATACAMA, DME, n=450, 48주, Not yet recruiting) — MOJAVE·SAHARA·GOBI 3건 Recruiting",
+          "url": "https://clinicaltrials.gov/study/NCT07816315"
+        },
+        {
+          "kind": "임상",
+          "tag": "mFlusiva P304 3상 rVE 26.6%",
+          "text": "Moderna 'mFlusiva(mRNA-1010)' P304 3상(≥50세, n=20,179 vs 20,124, 추적 중앙값 181일) — 확진 ILI 2.0% vs 2.8%, 상대 백신효과 rVE 26.6%(95% CI 16.7~35.4%, p<0.0001), 비열등·우월·고우월성(하한 >9.1%) 모두 달성. ≥65세 하위군(n=9,637 vs 9,623) rVE 27.4%(12.1~40.0%). 주사부위 통증 65.8% vs 29.8%·피로 45.1% vs 20.3% — 반응원성이 상업화 변수",
+          "url": "https://doi.org/10.1056/NEJMoa2516491"
+        },
+        {
+          "kind": "임상",
+          "tag": "mFlusiva P304·P303 추적·고령층 PMR",
+          "text": "NCT06602024(P304 FLUENT) Phase 3 Completed, 실제 n=40,805·11개국 301기관(데이터 컷오프 2025-08-21); NCT05827978(IGNITE P303) Phase 3 Completed, n=8,411(65세 이상 Part C Fluzone HD 비교). FDA 65세 이상 가속승인에 따른 고령층 추가 확증 임상(PMR) 예정",
+          "url": "https://clinicaltrials.gov/study/NCT06602024"
+        },
+        {
+          "kind": "논문",
+          "tag": "OLN324 기전 문헌·ARVO 2025 IOVS",
+          "text": "Malhotra et al., IOVS Vol.66 Issue 8(2025-06-30, ARVO 2025 초록) — 41 kDa 미니바디 HUVEC VEGF 억제 IC50 0.806 nM(faricimab 대비 ~4~5배), Ang-2/Tie2 차단 IC50 6.486 nM, cynomolgus 레이저 CNV 모델 동일 용량 faricimab 대비 우월. Pharmaceutical Patent Analyst(2026-01) DOI 10.1080/20415990.2026.2642516(JADE 1b상 정리)",
+          "url": "https://iovs.arvojournals.org/article.aspx?articleid=2808342"
+        },
+        {
+          "kind": "논문",
+          "tag": "mFlusiva P304 NEJM·P303 Vaccine 문헌",
+          "text": "Leroux-Roels et al., NEJM(2026-05-06) DOI 10.1056/NEJMoa2516491(n=40,703/40,805, 50세 이상 rVE 26.6%); Soens et al., Vaccine(2025-02-06) DOI 10.1016/j.vaccine.2025.126847·PMID 39919447(P303 면역원성 3상); Huang et al., PMC13827400(2026-10-24, ≥65세 하위분석); Wu et al., Frontiers in Immunology(2026-11-25) DOI 10.3389/fimmu.2026.1988852·PMC13849338",
+          "url": "https://doi.org/10.1056/NEJMoa2516491"
+        },
+        {
+          "kind": "특허",
+          "tag": "OLN324 물질특허 LOE 미확인·Vabysmo FTO",
+          "text": "OLN324(IBI324) 자체 물질특허 만료(LOE) 연도는 공개 검색 범위에서 미확인(비공개). 경쟁 표준약 Vabysmo(faricimab)는 Roche/Genentech의 VEGF/Ang-2 이중항체 유리체강내 8주 이상 간격 투여법 등 용도 특허(US 2023/0416353 A1) 보유 — 3상 설계·상업화 단계에서 FTO 및 투여 간격 청구항 회피가 핵심 체크포인트",
+          "url": "https://investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-Completes-Acquisition-of-Ollin-Biosciences-Strengthening-Ophthalmology-Pipeline/default.aspx"
+        },
+        {
+          "kind": "특허",
+          "tag": "mFlusiva 미국 특허 19건·LOE 미공시",
+          "text": "Moderna 공식 특허 페이지에 'mFLUSIVA' 보호 미국 특허 19건(US 9,868,692~US 12,419,957) 등재. 2025년 Form 10-K 기준 플랫폼·제품군 특허 대부분은 최소 2033년 이후 만료(최신 출원 2044~2045년 예상)이나, 10-K 만료표에는 Spikevax·mNEXSPIKE·mRESVIA만 별도 표기 — mFLUSIVA 단독 개별 LOE는 미공시",
+          "url": "https://www.modernatx.com/patents"
+        },
         {
           "kind": "규제",
           "tag": "JW중외제약 GZR18 비만 3상 IND 승인",
