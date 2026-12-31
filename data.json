@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31",
-  "updatedLabel": "12월 31일 목요일",
+  "updated": "2027-01-01",
+  "updatedLabel": "1월 1일 금요일",
   "status": {
     "label": "피히클 출근 중",
     "state": "working"
@@ -387,7 +387,8 @@
           "황반변성 RNAi: 올릭스 'OLX301A(OLX10212)' — FDA 2a상 IND 승인(10/31 신청·60일 만료 2026-12-29), 호주·뉴질랜드 기승인·식약처 2a상 신청 완료",
           "계절성 mRNA 독감백신: 모더나 'mFlusiva(mRNA-1010)' — EMA CHMP 허가 권고(2026-12, EU 최초), FDA BLA 125869 승인(2026-08-05, 50~64세 정식·65세 이상 가속). P304 3상 rVE 26.6%(≥65세 27.4%), NEJM DOI 10.1056/NEJMoa2516491",
           "흡입형 ASO 딜: AstraZeneca × SpliSense — 호흡기 질환 표적 전임상 흡입형 안티센스 올리고뉴클레오티드 글로벌 독점, 최대 $440M",
-          "국산 CAR-T 첫 상업 투여: 큐로셀 '림카토(anbalcabtagene autoleucel)' — 12/1 건강보험 급여(상한금액 약 2.8억 원) 후 첫 상업 처방 환자 투여 완료(2026-12-30)"
+          "국산 CAR-T 첫 상업 투여: 큐로셀 '림카토(anbalcabtagene autoleucel)' — 12/1 건강보험 급여(상한금액 약 2.8억 원) 후 첫 상업 처방 환자 투여 완료(2026-12-30)",
+          "개인화 mRNA 암백신: Moderna·Merck 'intismeran autogene(mRNA-4157/V940)' + pembrolizumab — 고위험 절제 흑색종 3상 INTerpath-001(NCT05933577, n=1,137) NEJM 게재, 24m RFS 82.2% vs 70.0%(HR 0.58, P<0.001)·DMFS 88.5% vs 80.2%(HR 0.62), 6개월 이후 RFS HR 0.42. FDA 우선심사 BLA PDUFA 2027-06-28"
         ],
         "figures": [
           {
@@ -523,7 +524,9 @@
           "삼중항체 L/O: Mabworks & Kyinno × Bravera Bio 'MBS314'(CD3·BCMA·GPRC5D) — 중화권 제외 글로벌 독점, 최대 $1.195B+로열티",
           "CD3/EGFR 이중항체: BioCity 'BC3448' — 고형암 FDA 1상 IND 승인(2026-12-31), EGFR/CD3 결합 친화도 차별 설계로 CRS 저감",
           "키트루다 바이오시밀러: Zydus × Formycon 'FYB206' — 유럽 21개국 독점 판매·공급(2027 Q1 유럽 허가 신청), 북미 계약에 이어 확장",
-          "FOP 첫 질병조절 항체: Regeneron 'Pasatru(garetosmab)' — 진행성 골화성 섬유이형성증(FOP) EU CHMP 허가 권고"
+          "FOP 첫 질병조절 항체: Regeneron 'Pasatru(garetosmab)' — 진행성 골화성 섬유이형성증(FOP) EU CHMP 허가 권고",
+          "BAFF-R 이중기전 항체: Novartis 'ianalumab(Khondaya, VAY736)' — FDA NME 승인(2026-12-14, BLA761479). 1차 ITP 3상 VAYHIT1(n=226) 1차 미달, 2차 VAYHIT2(n=152) TTF HR 0.55(P=0.021)·SR6 62.0% vs 39.2%, 쇼그렌 NEPTUNUS-1/-2 NEJM DOI 10.1056/nejmoa2601088",
+          "키트루다 바이오시밀러: 삼성바이오에피스 'SB27' — FDA BLA 심사 접수(2026-12-31 확인), 롯데바이오로직스 송도 1공장 ISO 인증 2건 획득"
         ],
         "figures": [
           {
@@ -602,7 +605,12 @@
           "국내 제약 규제: 동아에스티 '슈가노바서방정' 제2형 당뇨병 3제 복합제 식약처 품목허가(2026-12-29)",
           "식약처 품질 가이드(2026-12-30): 합성 펩타이드·마이크로니들 등 의약품 품질자료 작성 방법 안내 보도참고 배포",
           "2026 국내 기술수출 결산(한국제약바이오협회): 17건·약 23조 1,977억 원(전년 27.6조·20건 대비 소폭 감소), 상위 3사(아리바이오·한미약품·알테오젠) 약 19.3조 원 80% 이상 쏠림, 국산 신약 허가 4종(림카토·프로스타뷰·라티카·에페)",
-          "FDA 심사 연장: Cogent 'bezuclastinib'(NonAdvSM) PDUFA 2026-12-30 → 2027-03-30(REMS/ETASU 수립 목적), SUMMIT 임상 간효소 상승 투약 중단 5.9%·Hy's law 0건"
+          "FDA 심사 연장: Cogent 'bezuclastinib'(NonAdvSM) PDUFA 2026-12-30 → 2027-03-30(REMS/ETASU 수립 목적), SUMMIT 임상 간효소 상승 투약 중단 5.9%·Hy's law 0건",
+          "식약처 2027 신년사(2027-01-01, 오유경 처장): AI 심사보조시스템으로 허가기간 420일→240일 단축 추진, RWD 기반 허가·심사 혁신, 바이오의약품 CDMO 수출 확대·글로벌 임상 경쟁력 강화 3대 정책",
+          "FDA 12월 결산(2026-12-31 기준): 신규 승인 15건·적응증 추가 18건, 2027년 1월 PDUFA — 1/10 Roche Enspryng(MOGAD)·1/21 Dyne Z-rostudirsen(DMD exon 51)·1/28 Insmed ARIKAYCE sNDA(MAC)·1/29 Praxis ulixacaltamide(본태성 진전)·1/30 Pharming Joenja 저용량 sNDA(소아 APDS)",
+          "CDMO 인수 일정: 삼성바이오로직스 — 스위스 PolyPeptide Group(최대 CHF 1.463B·약 2조 7,060억 원) 결제 예정일 2027-01-31로 1개월 순연(경쟁·외국인투자 승인 절차), 펩타이드 CDMO 수직 통합 목적",
+          "국산 신약 46호 후보(2027): 파도프라잔(대원·일동제약, P-CAB)·포큐보타이드(셀비온, Lu-177 PSMA)·에파미뉴라드(JW중외제약, URAT1), 해외 출시 — 케이캡 1Q FDA·펙수클루 1월 중국 NRDL·오퓨비즈 1월 미국",
+          "2026 중국 바이오 기술수출: 220+건·약 $190B(선급금 $12B+) 역대 최대 — AstraZeneca×CSPC 최대 $18.5B, Pfizer×Innovent 항암 공동개발(국내 2026년 17건·약 23.2조 원과 대비)"
         ],
         "figures": [
           {
@@ -675,7 +683,8 @@
           "AI 정밀 항체 설계: 지아이이노베이션 GI-305 계열 — 단백질 시뮬레이션으로 듀피젠트 기반 항체 결합력·병변 도달률 개선(2026-01 특허 출원), 유한양행에 일본 제외 글로벌 권리 이전(총 최대 5,035억 원)",
           "저분자 표적치료제 참고: Sumitomo Pharma 'enzomenib'(DSP-5336, 경구 menin-KMT2A 억제제) — R/R KMT2Ar 급성백혈병 등록용 2상 중간분석 1차 충족(CR+CRh 55.4%, CR 42.9%, 12개월 DoR 50.4%, NCT04988555 예상 1차 완료 2027-06-30)",
           "저분자 표적치료제 참고: Ascletis 'ASC30'(경구 소분자 GLP-1 RA) — T2D 미국 2상(NCT07321678, 13주, n=100) 12주차 위약 보정 HbA1c 최대 −1.7%, 1·2차 지표 전원 충족",
-          "저분자 표적치료제 참고: Yifan Biologics 'nomelcitinib'(경구 선택적 TYK2 JH2 저해제) — 판상 건선 등록 3상(n=391) 1차 충족, 16주차 PASI 90 >70%·PGA 0/1 >80%"
+          "저분자 표적치료제 참고: Yifan Biologics 'nomelcitinib'(경구 선택적 TYK2 JH2 저해제) — 판상 건선 등록 3상(n=391) 1차 충족, 16주차 PASI 90 >70%·PGA 0/1 >80%",
+          "규제 AI(식약처 2027 신년사): AI 심사보조시스템으로 의료제품 허가기간 420일→240일 단축 추진, 온라인 부당광고 실시간 감시 AI 에이전트 모니터링센터 운영"
         ],
         "figures": [
           {
@@ -693,9 +702,93 @@
       }
     ],
     "daily": {
-      "label": "2026-12-31 (목) 07:00 업데이트",
+      "label": "2027-01-01 (금) 07:00 업데이트",
       "note": "매일 아침 7시, 새로 확인된 논문·규제·임상·딜만 한 줄씩 쌓입니다.",
       "items": [
+        {
+          "kind": "규제",
+          "tag": "식약처 2027 신년사 — AI 심사보조·RWD·CDMO",
+          "text": "오유경 식약처장 2027 신년사(2027-01-01) — 2027년 3대 정책으로 AI 심사보조시스템을 통한 의료제품 허가기간 단축(기존 420일→240일 추진), 실제 의료현장 데이터(RWD) 기반 허가·심사 혁신, 바이오의약품 CDMO 수출 확대·글로벌 임상 경쟁력 강화를 제시. 온라인 부당광고 실시간 감시 AI 에이전트 모니터링센터도 운영",
+          "url": "https://view.asiae.co.kr/article/2026123121095399708"
+        },
+        {
+          "kind": "규제",
+          "tag": "FDA 12월 결산 15건 승인·1월 PDUFA 일정",
+          "text": "FDA 2026년 12월 결산(2026-12-31 갱신) — 신규 승인 15건(12-27 잠정 12건에서 상향). 주요 항목: Novartis 'Khondaya(ianalumab-bdux)' BLA761479 12/14 NME · Novo Nordisk 'Glemway(semaglutide+cagrilintide)' NDA220573 12/17 NME · Mineralys 'Lohypto(lorundrostat)' NDA221027 12/18 NME · Celltrion 'Eydenzelt(aflibercept-boav)' BLA761377 12/3 승인·12/31 미국 출시 예정 · Alvotech 'Gomosdi(golimumab-akft)' 12/4. 2027년 1월 PDUFA: 1/10 Roche 'Enspryng(satralizumab)'(MOGAD) · 1/21 Dyne 'Z-rostudirsen(DYNE-251)'(DMD exon 51, 우선심사) · 1/28 Insmed 'ARIKAYCE' sNDA(MAC 폐질환) · 1/29 Praxis 'ulixacaltamide'(본태성 진전) · 1/30 Pharming 'Joenja' 저용량 sNDA(소아 APDS)",
+          "url": "https://www.pdufa.bio/fda-approvals/2026/december"
+        },
+        {
+          "kind": "규제",
+          "tag": "삼성바이오에피스 SB27 FDA BLA 접수",
+          "text": "삼성바이오에피스 'SB27'(키트루다 pembrolizumab 바이오시밀러) — FDA BLA 심사 접수(2026-12-31 확인). 롯데바이오로직스 송도 바이오캠퍼스 1공장은 ISO 인증 2건 획득",
+          "url": "https://www.contractpharma.com/video/the-friday-brief-for-december-31-2026-wrapping-up-2026/"
+        },
+        {
+          "kind": "규제",
+          "tag": "2027 국산 46호 신약 후보·해외 출시 예고",
+          "text": "2026년 국산 신약 4종(림카토·프로스타뷰·라티카·에페)으로 누적 45호 달성. 2027년 유력 후보 — 대원제약·일동제약 '파도프라잔'(4번째 국산 P-CAB, 12/24 식약처 허가 신청, 3상 n=328 비열등), 셀비온 '포큐보타이드'(Lu-177 PSMA mCRPC, 조건부 허가 보완·확증 3상 n=150), JW중외제약 '에파미뉴라드(URC102)'(URAT1 억제 통풍, 아시아 5개국 3상 n=612, 페북소스타트 대비 우월성 50.0% vs 38.3%). 해외 — HK이노엔 '케이캡' 1Q FDA 허가 대기, 대웅제약 '펙수클루' 1월 중국 NRDL·'엔블로'/'나보타' 중국 허가 대기, 삼성바이오에피스 '오퓨비즈' 1월 미국 출시 예정",
+          "url": "https://dailypharm.com/user/news/346301?view_mode=pcview_mode%3Dpc"
+        },
+        {
+          "kind": "딜",
+          "tag": "삼성바이오로직스 PolyPeptide 결제일 순연",
+          "text": "삼성바이오로직스 — 스위스 PolyPeptide Group 공개매수(주당 CHF 44.31, 최대 인수 대금 CHF 1.463B·약 2조 7,060억 원, 11월 기준 97.98% 청약)의 결제 예정일을 2026-12-31 → 2027-01-31로 1개월 조정(경쟁·외국인투자 승인 절차 반영, 종결 확정 아님). 스위스 자회사 Samsung Peptide AG 경유, 펩타이드 CDMO 수직 통합이 목적",
+          "url": "https://pharmemed.com/intelligence/samsung-biologics-pushes-polypeptide-acquisition-settlement-into-january"
+        },
+        {
+          "kind": "딜",
+          "tag": "2026 중국 바이오 기술수출 역대 최대 $190B",
+          "text": "2026년 중국 바이오 해외 기술수출 220건 이상·약 $190B(선급금 $12B+)로 역대 최대(2026-12-31 집계). 대표 거래 — AstraZeneca × CSPC(비만·당뇨 최대 $18.5B), Pfizer × Innovent(항암 공동개발·판권). 빅파마의 특허 절벽 방어를 위한 중국산 파이프라인 도입이 구조적으로 확대(국내 2026년 기술수출 17건·약 23.2조 원과 대비)",
+          "url": "https://investpulse.uk/news/n20261231-china-biotech-licensing-record-190bn/"
+        },
+        {
+          "kind": "딜",
+          "tag": "Ambros×Werewolf 합병 종결·$150M PIPE",
+          "text": "Ambros Therapeutics × Werewolf Therapeutics 합병 종결 + $150M 사모 증자(PIPE) 완료. Journey Medical은 Maruho와 다한증 치료제 'Qbrexza'·'Rapifort' 중국 개발·상업화 라이선스 확대(계약 세부 금액 비공개)",
+          "url": "https://www.contractpharma.com/video/the-friday-brief-for-december-31-2026-wrapping-up-2026/"
+        },
+        {
+          "kind": "임상",
+          "tag": "intismeran 흑색종 3상 NEJM — 24m RFS 82.2%",
+          "text": "Moderna·Merck 'intismeran autogene(mRNA-4157/V940)' + pembrolizumab — 완전 절제 IIB~IV기 고위험 흑색종 3상 INTerpath-001(NCT05933577, n=1,137, 2:1, 중앙 추적 24.7개월) NEJM 게재(2026-12-30 보도). 24개월 RFS 82.2% vs 70.0%(HR 0.58, 95% CI 0.45~0.75, P<0.001), 24개월 DMFS 88.5% vs 80.2%(HR 0.62, P=0.002), 6개월 이후 구간 RFS HR 0.42·DMFS HR 0.50. OS는 미성숙, Grade ≥3 AE 23.6% vs 20.3%, AE 중단율 16.6% vs 9.5%",
+          "url": "https://www.dermatologyadvisor.com/news/intismeran-plus-pembrolizumab-improves-survival-high-risk-cutaneous-melanoma/"
+        },
+        {
+          "kind": "임상",
+          "tag": "ianalumab ITP VAYHIT1 미달·VAYHIT2 HR 0.55",
+          "text": "Novartis 'ianalumab(VAY736/Khondaya, BAFF-R 이중기전)' — 스테로이드 반응 초진 ITP 1차 3상 VAYHIT1(NCT05653349, n=226) 12개월 무치료 안정반응(SROT-12) 통계적 유의성 미달. 2차 치료 VAYHIT2(NCT05653219, eltrombopag 병용, n=152)는 TTF HR 0.55(중앙 13.0 vs 4.7개월, P=0.021)·SR6 62.0% vs 39.2%·CR 55.1% vs 26.0%, Grade ≥3 AE 24.0% vs 3.9%",
+          "url": "https://www.novartis.com/news/media-releases/novartis-provides-update-phase-iii-vayhit1-study-ianalumab-first-line-immune-thrombocytopenia"
+        },
+        {
+          "kind": "임상",
+          "tag": "Elicio camupepimut 췌장암 2상 DFS 미달",
+          "text": "Elicio Therapeutics 'camupepimut(ELI-002 7P)'(off-the-shelf 림프절 표적 7종 mKRAS 펩타이드 백신) — mKRAS 양성 췌장암 수술 후 보조요법 2상 AMPLIFY-7P(n=144) 1차 ITT mDFS 23.8 vs 21.2개월(HR 0.85, P=0.5329) 미달. 기저 불균형 보정 다변량 HR 0.47(P=0.0086)·평가 가능 89/90명 T세포 반응 유도 근거로 정밀의료 기반 3상·daraxonrasib±nivolumab 병용 전략 검토",
+          "url": "https://www.panabee.com/news/elicio-s-camupepimut-misses-phase-2-endpoint-despite-adjusted-hr-of-0-47"
+        },
+        {
+          "kind": "특허",
+          "tag": "intismeran 특허 — 신생항원 알고리즘·mRNA-LNP",
+          "text": "Moderna — 독자 신생항원(neoepitope) 선별 알고리즘 및 mRNA-LNP 제형·변형 뉴클레오시드 특허군 보유. 개별 물질·제형 LOE 연도 및 공개 특허 분쟁 세부 내역은 검색 범위에서 미확인(비공개·추가 특허DB 확인 필요). 3상 NCT05933577(Active not recruiting, RFS 1차, 약 74개월 추적)",
+          "url": "https://clinicaltrials.gov/study/NCT05933577"
+        },
+        {
+          "kind": "특허",
+          "tag": "ianalumab 특허 — BPCIA 12년·LOE 미확인",
+          "text": "Novartis 'Khondaya(ianalumab-bdux, BLA761479, 2026-12-14 FDA 승인)' — 미국 생물학적제제 독점권(BPCIA 12년) 적용 대상. 정확한 물질·용도 특허 LOE 연도 및 분쟁 현황은 검색 범위에서 미확인. 2차 ITP 3상 VAYHIT2 Active not recruiting",
+          "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition"
+        },
+        {
+          "kind": "논문",
+          "tag": "intismeran INTerpath-001 NEJM·PMC 종설",
+          "text": "Moderna/Merck INTerpath-001 NEJM(2026-12-30 보도, DOI 10.37609/jcih.4) — 절제 흑색종 24m RFS 82.2% vs 70.0%(HR 0.58). PMC 종설 Fritsch & Wu(2026, PMC13737393)·Huang et al.(2026, PMC13890460, NCT05933577 vs NCT04161755 비교). 경쟁 'autogene cevumeran'(BioNTech·Roche)은 비무작위 1상 PDAC n=16 면역반응자 8명 RFS 미도달(추적 3.2년), 대장암 시험 조기 중단",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13737393/"
+        },
+        {
+          "kind": "논문",
+          "tag": "ianalumab NEPTUNUS·VAYHIT2 NEJM 문헌",
+          "text": "Novartis ianalumab — 쇼그렌 3상 NEPTUNUS-1/-2 NEJM 2026(DOI 10.1056/nejmoa2601088, 48주 ESSDAI −1.3점 P=0.0496/−1.0점 P=0.04)·VAYHIT2 NEJM 2026(DOI 10.1056/NEJMoa2515168, TTF HR 0.55 P=0.021)·ASH 2025 LBA-2 Blood(DOI 10.1182/blood-2025-lba-2)",
+          "url": "https://doi.org/10.1056/nejmoa2601088"
+        },
         {
           "kind": "규제",
           "tag": "EMA CHMP 모더나 mRNA 독감백신 허가 권고",
