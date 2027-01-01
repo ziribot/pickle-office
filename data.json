@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01",
-  "updatedLabel": "1월 1일 금요일",
+  "updated": "2027-01-02",
+  "updatedLabel": "1월 2일 토요일",
   "status": {
     "label": "피히클 출근 중",
     "state": "working"
@@ -388,7 +388,8 @@
           "계절성 mRNA 독감백신: 모더나 'mFlusiva(mRNA-1010)' — EMA CHMP 허가 권고(2026-12, EU 최초), FDA BLA 125869 승인(2026-08-05, 50~64세 정식·65세 이상 가속). P304 3상 rVE 26.6%(≥65세 27.4%), NEJM DOI 10.1056/NEJMoa2516491",
           "흡입형 ASO 딜: AstraZeneca × SpliSense — 호흡기 질환 표적 전임상 흡입형 안티센스 올리고뉴클레오티드 글로벌 독점, 최대 $440M",
           "국산 CAR-T 첫 상업 투여: 큐로셀 '림카토(anbalcabtagene autoleucel)' — 12/1 건강보험 급여(상한금액 약 2.8억 원) 후 첫 상업 처방 환자 투여 완료(2026-12-30)",
-          "개인화 mRNA 암백신: Moderna·Merck 'intismeran autogene(mRNA-4157/V940)' + pembrolizumab — 고위험 절제 흑색종 3상 INTerpath-001(NCT05933577, n=1,137) NEJM 게재, 24m RFS 82.2% vs 70.0%(HR 0.58, P<0.001)·DMFS 88.5% vs 80.2%(HR 0.62), 6개월 이후 RFS HR 0.42. FDA 우선심사 BLA PDUFA 2027-06-28"
+          "개인화 mRNA 암백신: Moderna·Merck 'intismeran autogene(mRNA-4157/V940)' + pembrolizumab — 고위험 절제 흑색종 3상 INTerpath-001(NCT05933577, n=1,137) NEJM 게재, 24m RFS 82.2% vs 70.0%(HR 0.58, P<0.001)·DMFS 88.5% vs 80.2%(HR 0.62), 6개월 이후 RFS HR 0.42. FDA 우선심사 BLA PDUFA 2027-06-28",
+          "TfR1 Fab-PMO 접합체: Dyne Therapeutics 'z-rostudirsen(zeleciment rostudirsen, DYNE-251)' — 엑손 51 스키핑 DMD, FDA 우선심사 PDUFA 2027-01-21(가속승인). DELIVER 1/2상 REC(n=32) 6개월차 근육량 보정 디스트로핀 5.46%(p<0.0001)·비보정 2.87%, 기존 비접합 PMO(Eteplirsen Q1W ~0.9%) 대비 전달 효율 개선. 확증 3상 FORZETTO(NCT07608432, N=90, 20mg/kg Q4W 72주) 모집 중, FORCE 플랫폼·TfR1 Fab-올리고 접합체 특허 보유(LOE 미확인)"
         ],
         "figures": [
           {
@@ -526,7 +527,8 @@
           "키트루다 바이오시밀러: Zydus × Formycon 'FYB206' — 유럽 21개국 독점 판매·공급(2027 Q1 유럽 허가 신청), 북미 계약에 이어 확장",
           "FOP 첫 질병조절 항체: Regeneron 'Pasatru(garetosmab)' — 진행성 골화성 섬유이형성증(FOP) EU CHMP 허가 권고",
           "BAFF-R 이중기전 항체: Novartis 'ianalumab(Khondaya, VAY736)' — FDA NME 승인(2026-12-14, BLA761479). 1차 ITP 3상 VAYHIT1(n=226) 1차 미달, 2차 VAYHIT2(n=152) TTF HR 0.55(P=0.021)·SR6 62.0% vs 39.2%, 쇼그렌 NEPTUNUS-1/-2 NEJM DOI 10.1056/nejmoa2601088",
-          "키트루다 바이오시밀러: 삼성바이오에피스 'SB27' — FDA BLA 심사 접수(2026-12-31 확인), 롯데바이오로직스 송도 1공장 ISO 인증 2건 획득"
+          "키트루다 바이오시밀러: 삼성바이오에피스 'SB27' — FDA BLA 심사 접수(2026-12-31 확인), 롯데바이오로직스 송도 1공장 ISO 인증 2건 획득",
+          "CD20×CD3 이중항체: Shanghai Junshi 'JS203' × Fosun Wanbang — 중화권 독점 라이선스(2026-12-31, 선급 RMB 2.18억+로열티 제외 총 약 RMB 19.3억). R/R DLBCL 1상(n=33) ORR 69.7%/CR 39.4%, 안전성(n=66) CRS 27.3%·ICANS 0%로 승인약(glofitamab·epcoritamab CRS ~50%) 대비 안전성 차별화. 3상 NCT07808827(N=282, 1차 OS) 모집 중, 미국 특허출원 US20250154275A1"
         ],
         "figures": [
           {
@@ -610,7 +612,9 @@
           "FDA 12월 결산(2026-12-31 기준): 신규 승인 15건·적응증 추가 18건, 2027년 1월 PDUFA — 1/10 Roche Enspryng(MOGAD)·1/21 Dyne Z-rostudirsen(DMD exon 51)·1/28 Insmed ARIKAYCE sNDA(MAC)·1/29 Praxis ulixacaltamide(본태성 진전)·1/30 Pharming Joenja 저용량 sNDA(소아 APDS)",
           "CDMO 인수 일정: 삼성바이오로직스 — 스위스 PolyPeptide Group(최대 CHF 1.463B·약 2조 7,060억 원) 결제 예정일 2027-01-31로 1개월 순연(경쟁·외국인투자 승인 절차), 펩타이드 CDMO 수직 통합 목적",
           "국산 신약 46호 후보(2027): 파도프라잔(대원·일동제약, P-CAB)·포큐보타이드(셀비온, Lu-177 PSMA)·에파미뉴라드(JW중외제약, URAT1), 해외 출시 — 케이캡 1Q FDA·펙수클루 1월 중국 NRDL·오퓨비즈 1월 미국",
-          "2026 중국 바이오 기술수출: 220+건·약 $190B(선급금 $12B+) 역대 최대 — AstraZeneca×CSPC 최대 $18.5B, Pfizer×Innovent 항암 공동개발(국내 2026년 17건·약 23.2조 원과 대비)"
+          "2026 중국 바이오 기술수출: 220+건·약 $190B(선급금 $12B+) 역대 최대 — AstraZeneca×CSPC 최대 $18.5B, Pfizer×Innovent 항암 공동개발(국내 2026년 17건·약 23.2조 원과 대비)",
+          "EU ACT EU 다국가 임상 사전상담(2024~ 시범) 2027년 1월 상설화 — CTIS 정식 신청 전 관련 회원국의 프로토콜·품질·제출 통합 피드백, 약 30건 시범 사례 반영 표준 템플릿 배포",
+          "중국 NMPA 승인·접수(2026-12-29~31): AstraZeneca Saphnelo(anifrolumab) 중등도~중증 SLE 승인(AZALEA 52주 BICLA 60.3% vs 31.6%), Verona/Nuance ensifentrine COPD 승인(ENHANCE-CHINA), Jiangsu Hengrui HRS-8427 cUTI NDA, Vcare VC005 아토피 NDA"
         ],
         "figures": [
           {
@@ -684,7 +688,8 @@
           "저분자 표적치료제 참고: Sumitomo Pharma 'enzomenib'(DSP-5336, 경구 menin-KMT2A 억제제) — R/R KMT2Ar 급성백혈병 등록용 2상 중간분석 1차 충족(CR+CRh 55.4%, CR 42.9%, 12개월 DoR 50.4%, NCT04988555 예상 1차 완료 2027-06-30)",
           "저분자 표적치료제 참고: Ascletis 'ASC30'(경구 소분자 GLP-1 RA) — T2D 미국 2상(NCT07321678, 13주, n=100) 12주차 위약 보정 HbA1c 최대 −1.7%, 1·2차 지표 전원 충족",
           "저분자 표적치료제 참고: Yifan Biologics 'nomelcitinib'(경구 선택적 TYK2 JH2 저해제) — 판상 건선 등록 3상(n=391) 1차 충족, 16주차 PASI 90 >70%·PGA 0/1 >80%",
-          "규제 AI(식약처 2027 신년사): AI 심사보조시스템으로 의료제품 허가기간 420일→240일 단축 추진, 온라인 부당광고 실시간 감시 AI 에이전트 모니터링센터 운영"
+          "규제 AI(식약처 2027 신년사): AI 심사보조시스템으로 의료제품 허가기간 420일→240일 단축 추진, 온라인 부당광고 실시간 감시 AI 에이전트 모니터링센터 운영",
+          "JPM 2027 AI 신약개발 의제: OpenAI Greg Brockman 기조연설, 2026년 1~3분기 글로벌 AI 딜 93건(DealForma) — AbbVie는 Iambic·Latent Labs AI 협업, argenx는 ML 기반 거대고리 펩타이드 Unnatural Products 인수 완료"
         ],
         "figures": [
           {
@@ -702,9 +707,81 @@
       }
     ],
     "daily": {
-      "label": "2027-01-01 (금) 07:00 업데이트",
+      "label": "2027-01-02 (토) 07:00 업데이트",
       "note": "매일 아침 7시, 새로 확인된 논문·규제·임상·딜만 한 줄씩 쌓입니다.",
       "items": [
+        {
+          "kind": "규제",
+          "tag": "EMA ACT EU 다국가 임상 사전상담 1월 상설화",
+          "text": "EMA·HMA·유럽집행위원회 — 2024년부터 시범 운영한 ACT EU 사전제출(pre-submission) 다국가 자문 절차를 2027년 1월부터 영구 제도로 전환. 약 30건의 시범 사례를 반영한 표준 템플릿을 배포. CTIS 정식 신청 전 관련 회원국의 프로토콜·품질·제출 통합 피드백을 받을 수 있어 글로벌 멀티센터 임상 준비 기간 단축 기대",
+          "url": "https://healthcarequant.com/news/act-eu-permanent-clinical-trial-advice-ctis-jan-2027/"
+        },
+        {
+          "kind": "규제",
+          "tag": "중국 NMPA 승인 — Saphnelo SLE·ensifentrine COPD",
+          "text": "중국 NMPA(2026-12-29~31 반영) — AstraZeneca 'Saphnelo'(anifrolumab) 중등도~중증 SLE 승인(12/29, 3상 AZALEA 52주 BICLA 60.3% vs 위약 31.6%), Verona/Nuance 'ensifentrine'(PDE3/4 억제 흡입제) COPD 승인(12/31, ENHANCE-CHINA 3상)",
+          "url": "https://eastwestbiobrief.com/briefings/2027-01-01/"
+        },
+        {
+          "kind": "규제",
+          "tag": "중국 NMPA NDA 접수 — HRS-8427·VC005",
+          "text": "중국 NMPA 신청 접수 — Jiangsu Hengrui 항생제 'HRS-8427' 복잡성 요로감염 NDA(3상 n=579, 이미페넴-실라스타틴 대비 비열등·우월성), Vcare PharmaTech 'VC005' 중등도~중증 아토피피부염 NDA(3상 16주 EASI-75 저용량 66%·고용량 79%)",
+          "url": "https://eastwestbiobrief.com/briefings/2027-01-01/"
+        },
+        {
+          "kind": "딜",
+          "tag": "Junshi×Fosun Wanbang JS203 중화권 라이선스",
+          "text": "Shanghai Junshi Biosciences — CD20×CD3 이중항체 'JS203' 중화권(중국 본토·홍콩·마카오·대만) 개발·허가·생산·상업화 독점 판권을 Fosun Pharma 자회사 Fosun Wanbang에 라이선스 아웃(2026-12-31 공시). 선급금 RMB 2억 1,800만 + 단기 개발 마일스톤 RMB 5,300만 + 개발·기술이전·판매 마일스톤 최대 RMB 16억 3,770만 + 기존 3상 비용 보전 최대 RMB 2,500만 = 로열티 제외 총 약 RMB 19억 3,000만 + 순매출 두 자릿수 단계별 로열티. R/R DLBCL 3상 OS 확증 임상 진행 중",
+          "url": "https://www.bioreview.com/junshi-licenses-its-lymphoma-bispecific-to-fosun-while-a-phase-3-survival-trial-recruits/"
+        },
+        {
+          "kind": "딜",
+          "tag": "argenx UNP 인수 완료·AbbVie JPM 2027 프리뷰",
+          "text": "argenx — 거대고리 펩타이드(macrocyclic peptide)·ML 플랫폼 보유 미국 Unnatural Products(UNP) 인수 완료(2026-12-16), C2 억제제 'empasiprubart' MMN 3상(EMPASSION, n=154) 긍정 결과 기반 허가 신청 검토. AbbVie — Humira 특허 만료 이후 Halozyme Enhanze(SC 제형)·DISCO(AND-gated 이중항체, 선급 $40M/총 $2.5B)·Iambic·Latent Labs AI 협업으로 재건한 라인업 성과를 JPM 2027에서 강조 전망",
+          "url": "https://www.poppress.de/en/argenx-enters-2027-after-unp-deal-and-positive-mmn-trial-results-58338/"
+        },
+        {
+          "kind": "학회",
+          "tag": "JPM 2027 국내 5사 공식 발표·핵심 키워드",
+          "text": "JPM Healthcare Conference 2027(1/11~14, 샌프란시스코) — 국내 공식 발표 5사: 메인 트랙(그랜드 볼룸, 전 세계 25곳 중 2곳) 삼성바이오로직스(1/12 현지, 록빌 공장·PolyPeptide 인수·누적 수주 30조 원)·셀트리온(1/12 현지, 바이오시밀러·4중 작용 비만 1상 신청·ADC·미국 생산시설), APAC 트랙(1/14 현지) 한미약품(에페 후속·삼중작용 비만·HM17321)·SK바이오팜(엑스코프리 미국 직판·오파칼림·방사성의약품 1상)·롯데바이오로직스(송도·시러큐스 듀얼 생산체계). 글로벌 키워드: 차세대 비만치료제(근손실 최소화·경구/장기지속), AI 신약개발(OpenAI Greg Brockman 기조연설, 2026년 1~3분기 글로벌 AI 딜 93건 — DealForma 집계)",
+          "url": "https://biz.chosun.com/en/en-science/2027/01/01/NICUJEKHMNA3NBFIB6ULGP6HCE/"
+        },
+        {
+          "kind": "임상",
+          "tag": "z-rostudirsen DMD — DELIVER 디스트로핀 5.46%",
+          "text": "Dyne Therapeutics 'z-rostudirsen(zeleciment rostudirsen, DYNE-251)' — TfR1 Fab 항체 조각+엑손 51 스키핑 PMO 접합체(FORCE 플랫폼), 엑손 51 스키핑 가능 DMD, FDA 우선심사 PDUFA 2027-01-21(가속승인 신청·자문위 미개최). DELIVER 1/2상 REC 코호트(n=32, 투약 24/위약 8): 6개월차 근육량 보정 디스트로핀 5.46%(정상 대비, p<0.0001)·비보정 2.87%. 비접합 PMO 경쟁약(eteplirsen Q1W 180주 약 0.9%, golodirsen 1%, casimersen 4.25%, viltolarsen 5.9%) 대비 전달 효율 개선(직접비교 임상 아님). 확증 3상 FORZETTO(NCT07608432, 4~18세 보행 가능 남아 목표 90명, 20mg/kg Q4W 72주, 1차 Week 73 RFF 속도) 모집 중",
+          "url": "https://www.dyne-tx.com/clinical-trials/"
+        },
+        {
+          "kind": "임상",
+          "tag": "JS203 DLBCL 1상 ORR 69.7%·3상 OS 모집",
+          "text": "Junshi 'JS203'(CD20×CD3 이중항체, 2:1 유사 구조) — R/R DLBCL 1상(ASH 2025, RP2D 30mg SUD) 효능평가군 n=33 ORR 69.7%·CR 39.4%(mPFS 미도달), 안전성(B-NHL n=66) CRS 27.3%·ICANS 0%. 승인약 glofitamab(CR 39%·CRS 50%)·epcoritamab(CR 38.9%·CRS 49.7%) 대비 동등한 CR 수준에서 CRS·ICANS 발현율이 절반 가까이 낮음(단일군 소규모 1상). 3상 NCT07808827(JS203+GemOx vs Rituximab+GemOx, 목표 282명, 1차 OS, 2026-10-08 첫 환자 투약) 모집 중",
+          "url": "https://www.bioreview.com/junshi-licenses-its-lymphoma-bispecific-to-fosun-while-a-phase-3-survival-trial-recruits/"
+        },
+        {
+          "kind": "특허",
+          "tag": "z-rostudirsen FORCE 플랫폼·TfR1 Fab-올리고 접합체",
+          "text": "Dyne Therapeutics — FORCE 플랫폼 및 TfR1 Fab-올리고 접합체 관련 특허 라인업 보유. 개별 물질·제형 특허 만료(LOE) 연도 및 분쟁 현황은 공개 검색에서 미확인(승인 시 희귀소아질환·가속승인 독점권 부여 가능성 추후 확인 필요). 3상 FORZETTO NCT07608432 모집 개시",
+          "url": "https://clinicaltrials.gov/study/NCT07608432"
+        },
+        {
+          "kind": "특허",
+          "tag": "JS203 CD20×CD3 이중항체 미국 특허출원",
+          "text": "Shanghai Junshi Biosciences — 미국 특허출원 US20250154275A1 'ANTI-CD3 AND ANTI-CD20 BISPECIFIC ANTIBODY AND USE THEREOF'(출원 2023-01-17, 공개 2025-05-15). 등록 여부·개별 LOE·분쟁 현황은 검색 범위에서 미확인. 3상 NCT07808827(JS203-003-III-DLBCL, 목표 282명, 1차 OS)",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20250154275"
+        },
+        {
+          "kind": "논문",
+          "tag": "DMD 엑손 스키핑 ASO 리뷰 PMC7617802",
+          "text": "Nucleic Acids Research / PMC 리뷰 'Progress and prospects in antisense oligonucleotide-mediated exon skipping therapies for Duchenne muscular dystrophy'(PMC7617802) — TfR1-Fab 접합을 통한 전신·심근 전달 효율 개선이 기존 비접합 PMO의 낮은 디스트로핀 발현 한계를 극복하는 핵심 전략으로 평가",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7617802/"
+        },
+        {
+          "kind": "논문",
+          "tag": "R/R LBCL 이중항체 Trial watch PMC10913711",
+          "text": "OncoImmunology / PMC 리뷰 'Trial watch: bispecific antibodies for the treatment of relapsed or refractory large B-cell lymphoma'(PMC10913711) — CAR-T 이후 및 항CD20 불응 환자군에서도 CD20×CD3 이중항체가 지속적 완전관해(CR 30~39%)를 유도함을 정리",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10913711/"
+        },
         {
           "kind": "규제",
           "tag": "식약처 2027 신년사 — AI 심사보조·RWD·CDMO",
